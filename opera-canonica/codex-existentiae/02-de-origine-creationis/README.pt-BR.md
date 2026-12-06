@@ -32,7 +32,7 @@ Nenhum mortal pode afirmar ter testemunhado os primeiros instantes da criação.
 
 Desse longo esforço de investigação surgiram inúmeras escolas e interpretações. Entre elas, duas correntes filosóficas adquiriram influência particular, moldando durante séculos o pensamento arcano e permanecendo, até os dias atuais, como os principais fundamentos das discussões sobre a origem da criação. É sobre elas que trataremos a seguir. Compreendê-las não significa aceitá-las como definitivas, mas conhecer os alicerces sobre os quais grande parte do pensamento arcano foi construída.
 
-#### 2. Das Duas Grandes Interpretações da Existência
+## 2. Das Duas Grandes Interpretações da Existência
 
 Ao longo das eras, diferentes povos formularam explicações para a origem da criação. Algumas permaneceram restritas às tradições que as conceberam; outras desapareceram com as civilizações que as sustentavam.
 
@@ -100,7 +100,7 @@ Não significa, contudo, que toda maravilha antiga deva ser atribuída a esses s
 
 Ainda assim, permanece difícil negar que a Era Primordial representa um estágio da Criação cuja magnitude excede nossa plena compreensão. Se os vestígios preservados até nossos dias correspondem apenas às suas últimas sombras, pode-se imaginar, ainda que imperfeitamente, a dimensão daqueles primeiros tempos.
 
-#### 3.1. Do Poder dos Primeiros Seres
+### 3.1. Do Poder dos Primeiros Seres
 
 Independentemente da interpretação adotada, poucos estudiosos contestam que os seres da Era Primordial exerciam uma influência sobre a Existência incomparavelmente superior àquela alcançada por qualquer criatura conhecida na atualidade. Os relatos preservados pelas antigas tradições descrevem entidades capazes de alterar continentes, modificar o curso dos mares, erguer montanhas e transformar a própria estrutura dos Dominium sem recorrer àquilo que hoje identificamos como prática mágica.
 
@@ -118,7 +118,7 @@ Foi nesse contexto que ocorreu o acontecimento mais antigo preservado pela memó
 
 Esse acontecimento tornou-se conhecido pela tradição arcana como o Grande Cisma.
 
-#### 3.2. Do Grande Cisma
+### 3.2. Do Grande Cisma
 
 Entre todos os acontecimentos atribuídos à Era Primordial, nenhum exerceu influência tão profunda sobre a história da Criação quanto aquele que a tradição arcana convencionou chamar de Grande Cisma. Curiosamente, trata-se também do episódio sobre o qual menos existe consenso.
 

@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 2. The Dominium of Existence
+# 2. On the Dominium of Existence
 
 Once it is understood that the Logos constitutes the totality of Existence and that Harmony establishes relationships between its different parts, it becomes necessary to determine how this totality is organized. The first misconception to be abandoned is the idea that all of Creation is gathered within a single world or subject to a single spatial structure. A creature that has never left its homeland naturally tends to call everything it can behold a world, and even those who cross seas and mountains often broaden this definition only to include new territories beneath the same sky. Such an understanding may suffice for everyday life, but proves inadequate when faced with cosmographic investigation.
 
