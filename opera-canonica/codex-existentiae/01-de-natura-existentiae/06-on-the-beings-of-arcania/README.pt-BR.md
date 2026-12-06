@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # 6. Dos Seres de Arcania
 
 A compreensão da Existência conduz inevitavelmente ao estudo daqueles que nela habitam. Pois um Dominium não é definido apenas pelas leis que governam sua matéria, pelos ciclos de seus astros ou pelos princípios que sustentam sua realidade, mas também pelas criaturas que encontram nele sua manifestação.

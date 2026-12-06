@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Conclusão
 
 Ao longo deste livro, examinamos a natureza da Existência tal como ela se apresenta à tradição arcana. Partimos da distinção entre existência, essência e manifestação; reconhecemos o Logos como a totalidade que compreende os Dominium e suas relações; e seguimos até a organização cosmográfica de Arcania e os princípios observados em seu funcionamento. Essas matérias não constituem capítulos isolados de um mesmo estudo. Cada uma fornece os fundamentos necessários para compreender as demais.

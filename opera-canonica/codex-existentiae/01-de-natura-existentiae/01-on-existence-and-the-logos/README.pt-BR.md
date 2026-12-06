@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # 1. Da Existência e do Logos
 
 Poucos conceitos ocupam posição tão central na tradição arcana quanto a Existência. Ainda assim, poucos são empregados com tamanha frequência sem que se examine seu verdadeiro significado. Os iniciados desejam aprender a natureza da magia, os princípios que governam os fenômenos arcanos ou os caminhos que conduzem aos diferentes _Dominium_, mas raramente começam pela questão mais fundamental: o que significa existir?

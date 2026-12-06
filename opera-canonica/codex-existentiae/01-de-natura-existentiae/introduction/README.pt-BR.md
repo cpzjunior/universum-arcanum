@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Introdução
 
 Escrito por Asterion Valerius, o Intérprete do Logos, Arquimago Emérito da Ordem Arcana de Aurelion, Mestre da Alta Doutrina Arcana, Preceptor de Arquimagos e Portador do Selo de Aurelion, no ano de 1380 da Quarta Era, durante a revisão final do _Tratado sobre a Existência_, Quinta Edição.

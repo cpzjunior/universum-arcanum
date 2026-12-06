@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # 4. Da Cosmografia e Geografia de Arcania
 
 Até este ponto, examinamos a Existência em seus aspectos gerais, considerando sua manifestação nos Dominium e os princípios observados em Arcania. Resta agora dirigir nossa atenção ao próprio mundo em que esses fenômenos podem ser observados. O estudo de sua estrutura, extensão e organização constitui o fundamento da Cosmografia e da Geografia de Arcania.

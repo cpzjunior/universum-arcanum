@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # 5. Das Relações entre Arcania e os Demais Dominium
 
 Nenhum estudo da Existência pode limitar-se a Arcania. Desde as primeiras Eras, as academias registram manifestações provenientes de outros Dominium, algumas tão discretas que somente puderam ser percebidas após cuidadosa investigação, outras suficientemente intensas para alterar o curso da história de reinos inteiros. Ignorar tais registros seria reduzir a Existência à pequena parcela que nos é imediatamente acessível.
@@ -14,7 +17,7 @@ Talvez por essa razão os antigos mestres repetissem que a maior proteção de u
 
 Antes de examinarmos os povos e entidades que habitam esses mundos, convém compreender de que maneira o contato entre diferentes Dominium pode ocorrer, bem como as limitações que inevitavelmente acompanham qualquer tentativa de transpor as fronteiras da própria Existência.
 
-### 5.1. Das Formas de Contato entre os Dominium
+## 5.1. Das Formas de Contato entre os Dominium
 
 Ao contrário do que sugerem muitas narrativas populares, a comunicação entre diferentes Dominium constitui acontecimento raro e cercado de inúmeras limitações. A própria Existência tende a preservar a integridade de cada realidade, de modo que qualquer interação exige circunstâncias excepcionais ou o emprego de magia de elevada complexidade. Por essa razão, quase todo o conhecimento atualmente preservado pelas academias resulta de poucos contatos bem documentados ao longo de muitas Eras.
 
@@ -32,7 +35,7 @@ Não menos importante é compreender que toda forma de contato produz influênci
 
 Conhecidas as formas pelas quais diferentes Dominium podem relacionar-se, torna-se possível examinar aqueles cuja existência foi demonstrada de maneira suficientemente consistente ao longo das Eras. Convém recordar, entretanto, que toda classificação apresentada neste tratado se limita aos registros atualmente aceitos pelas academias e não deve ser confundida com uma descrição completa da Existência.
 
-### 5.2. Dos Dominium Conhecidos
+## 5.2. Dos Dominium Conhecidos
 
 Embora antigos relatos mencionem a existência de inúmeros Dominium, as academias reconhecem como suficientemente demonstrados apenas oito: Arcania, Faeris, Ersetu, Aetheris, Cristalis, Nereia, Erebos e Stygia. É provável que outros existam além destes; contudo, a prudência exige que um mago diferencie aquilo que foi efetivamente observado daquilo que permanece apenas no campo das conjecturas.
 
@@ -54,7 +57,7 @@ Ainda mais inquietante é Stygia. Embora igualmente classificado como Dominium I
 
 Esses oito Dominium constituem o conjunto atualmente reconhecido pelas academias. Deles, apenas dois pertencem à condição Mortalis; os demais são Immortalis, divididos entre Superioris, Equilibris e Inferioris. Conhecer sua existência representa um dos maiores avanços da magia. Esquecer que todos são habitados por entidades cuja antiguidade, poder e conhecimento excedem incomparavelmente os dos mortais continua sendo, entretanto, uma das causas mais frequentes da ruína daqueles que buscam contato sem a prudência necessária.
 
-### 5.3. Das Passagens entre os Dominium
+## 5.3. Das Passagens entre os Dominium
 
 As formas de contato descritas anteriormente não explicam, por si sós, como diferentes Dominium vieram a conhecer-se. Antes mesmo que os mortais dominassem as artes necessárias para realizar uma Evocatio ou sustentar um Transitus, já existiam registros de viajantes, criaturas e artefatos provenientes de outras realidades. A origem desses encontros encontra-se nas chamadas Passagens, fenômenos naturais pelos quais o Véu da Existência, por razões ainda desconhecidas, torna-se temporariamente permeável.
 

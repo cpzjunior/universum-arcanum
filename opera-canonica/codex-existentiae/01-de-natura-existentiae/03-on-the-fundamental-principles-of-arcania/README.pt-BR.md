@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # 3. Dos Princípios Fundamentais de Arcania
 
 Após compreender que a Existência se manifesta por meio de inúmeros _Dominium_, convém dirigir nossa atenção àquele cuja natureza conhecemos com maior profundidade. Arcania tornou-se, ao longo das Eras, o principal campo de observação para as tradições filosóficas, científicas e arcanas preservadas pela Ordem Arcana. É nesse domínio que se encontram os registros mais extensos sobre a organização da matéria, da vida, da Mana e das demais manifestações conhecidas da Existência, razão pela qual seu estudo constitui o ponto de partida adequado para a formulação dos princípios examinados neste capítulo.
@@ -8,7 +11,7 @@ Os princípios apresentados neste capítulo devem, portanto, ser compreendidos c
 
 Convém ainda observar que esses princípios não devem ser estudados como leis independentes. Os fenômenos de Arcania apresentam relações constantes entre diferentes fundamentos da Existência, de modo que a compreensão adequada de qualquer um deles depende de sua relação com os demais. A análise isolada pode ser necessária para fins de estudo, mas não deve ser confundida com a estrutura efetiva da realidade. Os princípios que serão examinados a seguir constituem, em conjunto, uma ordem coerente de relações que permite compreender como Arcania sustenta sua organização e como nela se manifestam os fenômenos que posteriormente serão relevantes para o estudo das artes arcanas.
 
-### 3.1. O Princípio da Harmonia e do Espelho
+## 3.1. O Princípio da Harmonia e do Espelho
 
 Entre os princípios observados pelos estudiosos de Arcania, a Harmonia ocupa posição fundamental por descrever a maneira pela qual os fenômenos se relacionam. Nenhum fenômeno existe ou atua de maneira completamente isolada. Cada um encontra-se inserido em determinadas condições e relações, de modo que alterações em uma parte podem produzir efeitos sobre outras. A extensão dessas relações depende da natureza dos fenômenos envolvidos, e não implica que toda alteração repercuta sobre toda Arcania.
 
@@ -22,7 +25,7 @@ Essa característica possui consequências diretas para a prática arcana. Mestr
 
 O Princípio da Harmonia e do Espelho descreve, assim, uma propriedade fundamental das relações em Arcania. A Harmonia estabelece a interdependência entre os fenômenos, enquanto o Espelho identifica uma forma particular pela qual essa relação pode produzir influência e transformação. Sua manifestação pode resultar em semelhança, oposição ou outras formas de correspondência, conforme as condições envolvidas. Para o estudo da magia, compreender essa distinção é necessário para não confundir a existência de uma relação com a previsão antecipada de seu resultado.
 
-### 3.2. O Princípio da Transformação e da Causalidade
+## 3.2. O Princípio da Transformação e da Causalidade
 
 A observação das relações que constituem Arcania revelou que elas não permanecem estáticas. Os fenômenos podem sofrer alterações em razão das condições nas quais existem e atuam, e essas alterações podem produzir novas condições para acontecimentos posteriores. A essa regularidade os estudiosos denominaram Princípio da Transformação e da Causalidade. A transformação descreve a alteração de um fenômeno; a causalidade estabelece sua relação com as condições que a produziram e com os efeitos que dela decorrem.
 
@@ -36,7 +39,7 @@ A causalidade também impõe um limite ao conhecimento arcano. Um acontecimento 
 
 O Princípio da Transformação e da Causalidade estabelece, assim, que as relações de Arcania produzem mudanças e que essas mudanças participam da produção de novos acontecimentos. Para a prática arcana, isso significa que nenhuma intervenção deve ser avaliada apenas pelo efeito que pretende produzir. É necessário considerar as condições sobre as quais atua e as transformações que sua ação poderá desencadear.
 
-### 3.3. O Princípio da Liberdade Responsável
+## 3.3. O Princípio da Liberdade Responsável
 
 Entre os princípios observados em Arcania, a liberdade ocupa posição singular por permitir que certas criaturas conscientes participem deliberadamente das transformações que as cercam. Elas não apenas respondem às condições existentes, mas podem reconhecer possibilidades, formar intenções e orientar suas ações segundo decisões próprias. Essa capacidade é denominada, na tradição arcana, Princípio da Liberdade Responsável.
 

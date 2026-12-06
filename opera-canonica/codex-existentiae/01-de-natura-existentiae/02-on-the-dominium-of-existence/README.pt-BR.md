@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # 2. Dos Dominium da Existência
 
 Uma vez compreendido que o Logos constitui a totalidade da Existência e que a Harmonia estabelece relações entre suas diferentes partes, torna-se necessário determinar como essa totalidade se organiza. O primeiro equívoco a ser abandonado é imaginar que toda a Criação se encontra reunida em um único mundo ou submetida a uma única estrutura espacial. A criatura que jamais deixou sua terra tende naturalmente a chamar de mundo tudo aquilo que consegue contemplar, e mesmo aqueles que atravessam mares e montanhas frequentemente ampliam essa definição apenas para incluir novos territórios sob o mesmo céu. Tal compreensão pode bastar à vida cotidiana, mas mostra-se inadequada diante da investigação cosmográfica.

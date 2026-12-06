@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # 7. Do Destino e do Véu da Morte
 
 Entre todos os mistérios estudados pelos filósofos e arcanos, poucos revelam tanto sobre a natureza da Existência quanto aqueles relacionados ao destino e à morte. À primeira vista, ambos parecem tratar de extremos opostos: o destino pertence àquilo que ainda não ocorreu, enquanto a morte pertence àquilo que já terminou. Contudo, para os estudiosos da Harmonia, ambos representam diferentes momentos de um mesmo princípio: o fluxo contínuo pelo qual a Existência se manifesta.
