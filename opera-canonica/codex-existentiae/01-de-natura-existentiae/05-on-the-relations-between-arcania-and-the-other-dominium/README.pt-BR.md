@@ -69,7 +69,7 @@ Com base nas observações acumuladas ao longo das Eras, as academias classifica
 
 As Passagia Constans estabelecem ligação permanente com um único Dominium. São extremamente raras e, quando permanecem estáveis durante longos períodos, tornam-se responsáveis pelo surgimento das mais duradouras relações entre diferentes mundos. O exemplo mais conhecido foi a antiga Passagem entre Arcania e Ersetu, por meio da qual floresceram intensos intercâmbios acadêmicos e comerciais durante muitas Eras. Seu desaparecimento, ocorrido há aproximadamente três milênios, permanece sem explicação satisfatória, constituindo um dos maiores mistérios da história arcana.
 
-As Passagia Cyclica alternam periodicamente o Dominium ao qual se conectam. Embora a duração de seus ciclos varie consideravelmente, alguns padrões já puderam ser identificados. Os registros indicam que as Passagens para Nereia tendem a manifestar-se nas proximidades do Perihelion, enquanto aquelas que conduzem a Cristalis ocorrem com maior frequência durante o Aphelion. Não se sabe se tais fenômenos possuem relação causal ou se constituem apenas diferentes manifestações de um mesmo princípio cosmográfico.
+As Passagia Cyclica alternam periodicamente o Dominium ao qual se conectam. Embora a duração de seus ciclos varie consideravelmente, alguns padrões já puderam ser identificados. Os registros indicam que as Passagens para Nereia tendem a manifestar-se nas proximidades do Periélio, enquanto aquelas que conduzem a Cristalis ocorrem com maior frequência durante o Afélio. Não se sabe se tais fenômenos possuem relação causal ou se constituem apenas diferentes manifestações de um mesmo princípio cosmográfico.
 
 As Passagia Errantia apresentam comportamento muito menos previsível. Sua conexão varia sem que qualquer regularidade tenha sido demonstrada, podendo permanecer séculos inativas e, quando finalmente reaparecem, conduzir a um Dominium inteiramente distinto daquele anteriormente registrado. A maior parte das ocorrências conhecidas envolvendo Erebos pertence a essa categoria. Justamente por sua imprevisibilidade, toda Passagem Errante é tratada pelas Ordens Arcanas como potencial ameaça. Sempre que identificadas, tais manifestações são imediatamente isoladas, estudadas e, sempre que possível, seladas antes que qualquer entidade proveniente do outro lado possa atravessá-las.
 
@@ -78,3 +78,10 @@ Por fim, existem as Passagia Effimera, cuja existência frequentemente não ultr
 Caso singular parece constituir Stygia. Embora suas Passagens não se enquadrem perfeitamente em nenhuma das categorias anteriores, observou-se, desde a Segunda Era, que manifestações atribuídas a esse Dominium tornam-se significativamente mais frequentes durante eclipses envolvendo Helios, Selene ou Lyra. A repetição desse padrão levou diversos estudiosos a suspeitar da existência de um ciclo ainda desconhecido, hipótese que permanece sem demonstração conclusiva.
 
 Convém recordar, entretanto, que toda essa classificação descreve apenas as Passagens atualmente conhecidas. Grande parte de Arcania jamais foi adequadamente explorada, e vastas regiões de seus continentes, oceanos e ilhas permanecem inabitadas ou inacessíveis. Do mesmo modo, pouco ou nada se conhece acerca da maior parte dos Dominium existentes. Não seria prudente supor que a Existência se limite ao reduzido conjunto de Passagens catalogadas pelas academias; ao contrário, tudo indica que aquilo que conhecemos representa apenas uma pequena parcela de uma realidade muito mais vasta do que hoje somos capazes de compreender.
+
+## Síntese
+
+- Manifestatio, Evocatio e Transitus descrevem três formas distintas de contato interdominium.
+- O contato pode alterar percepção, memória e a integridade das realidades envolvidas.
+- Apenas oito Dominium são atualmente considerados suficientemente demonstrados pelas academias.
+- Passagens naturais podem ser constantes, cíclicas, errantes ou efêmeras.

@@ -112,3 +112,10 @@ Um bom mago não busca prolongar sua vida por medo do fim.
 Busca compreender o suficiente para que, quando sua chama finalmente se apagar, possa partir sem arrependimento.
 
 Pois uma chama não é medida pelo tempo durante o qual permanece acesa, mas pela luz que deixa sobre aqueles que continuam a caminhar após ela.
+
+## Síntese
+
+- O destino limita e orienta possibilidades sem anular a liberdade de escolha.
+- As Linea Fati são tendências observáveis, não sentenças inevitáveis.
+- As correções temporais preservam a continuidade da Harmonia.
+- A morte modifica a forma de manifestação sem fornecer certeza sobre toda a essência que permanece.

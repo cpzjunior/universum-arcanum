@@ -150,3 +150,10 @@ As águas de Arcania também abrigam formas complexas de civilização. Diversos
 Importa igualmente recordar que a distribuição atual dos povos representa apenas um momento na longa história de Arcania. Migrações, guerras, catástrofes naturais e transformações ambientais modificaram continuamente a ocupação dos continentes desde as primeiras Eras. A Geografia oferece as condições para o florescimento das civilizações; jamais determina, por si só, o curso de sua história.
 
 Assim se conclui a descrição da organização física de Arcania. Conhecidos os céus que regulam seus ciclos, os mares que separam suas terras, os continentes que sustentam suas civilizações e as regiões naturais que condicionam a distribuição da vida, encontram-se estabelecidos os fundamentos necessários para compreender, nos livros seguintes, tanto a estrutura da sociedade arcana quanto os princípios pelos quais a magia manifesta sua influência sobre a Existência.
+
+## Síntese
+
+- A Cosmografia estudia céus e astros; a Geografia, a superfície e as formas naturais.
+- Helios, Selene e Lyra fornecem os principais marcos celestes de Arcania.
+- Cronometria, Oceanus e Continens constituem sistemas distintos de referência.
+- Mapas representam o conhecimento disponível, não os limites da Criação.

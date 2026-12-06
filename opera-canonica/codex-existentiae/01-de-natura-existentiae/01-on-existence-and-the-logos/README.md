@@ -20,3 +20,9 @@ When these realities are considered in their entirety, the arcane tradition empl
 The nature of the Logos, however, cannot be reduced to that which has already been demonstrated. Different interpretations exist concerning its origin, its structure, and its foundations, some supported by ancient traditions and others by arguments derived from arcane study. The evaluation of these interpretations belongs to cosmology and will be undertaken in the book dedicated to the origin of Creation. In this treatise, it is sufficient to recognize the Logos as the totality within which all realities studied by Cosmography find their place.
 
 For the purposes of this book, it is sufficient to establish the fundamental sequence: that which exists possesses an essence and a manifestation; existing realities may maintain relationships with one another; and the totality of these realities constitutes the Logos. The study of this structure provides the necessary foundation for understanding the *Dominium* and, subsequently, the principles according to which arcane phenomena can act upon Existence.
+
+## Summary
+
+- Existence encompasses every reality, regardless of whether it is material, immaterial, or conscious.
+- Existence, essence, and manifestation are distinct but related concepts.
+- The Logos is the totality of Existence and encompasses all Dominium and their relationships.

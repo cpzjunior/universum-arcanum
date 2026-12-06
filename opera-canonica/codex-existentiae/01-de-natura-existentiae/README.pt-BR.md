@@ -14,3 +14,4 @@
 - [6. Dos Seres de Arcania](06-on-the-beings-of-arcania/README.pt-BR.md)
 - [7. Do Destino e do Véu da Morte](07-on-destiny-and-the-veil-of-death/README.pt-BR.md)
 - [Conclusão](conclusion/README.pt-BR.md)
+- [Glossário dos Conceitos Fundamentais](glossary-of-fundamental-concepts/README.pt-BR.md)

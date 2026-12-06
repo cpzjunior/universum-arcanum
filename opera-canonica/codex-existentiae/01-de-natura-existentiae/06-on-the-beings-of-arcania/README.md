@@ -91,7 +91,7 @@ The mage belongs to a different condition.
 
 He is defined not merely by the phenomenon he produces, but by the knowledge he possesses about what he produces.
 
-The arcane tradition recognizes that only humans can fully attain this condition, for only they unite the ability to manifest magic consciously with the Inner Flame.
+The consolidated arcane doctrine maintains that only humans fully attain this condition, for only they unite the ability to manifest magic consciously with the Inner Flame. A few schools allow, however, that other creatures may develop analogous forms through means that remain poorly understood.
 
 The Inner Flame is the principle that drives men to surpass what they have been given. It is the source of their constant quest, their ambition, and their desire to transform what exists into something greater.
 
@@ -166,3 +166,10 @@ Flame remains flame.
 But man contemplates what exists and asks what could exist.
 
 And from that question, the mage is born.
+
+## Summary
+
+- Existence, consciousness, and power are not equivalent.
+- Magical beings possess a natural affinity with magic; non-magical beings do not.
+- Understanding and responsibility distinguish a mage from mere magical manifestation.
+- The Inner Flame represents human restlessness directed toward knowledge and transformation.

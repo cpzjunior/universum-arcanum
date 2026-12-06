@@ -94,3 +94,10 @@ A prudência possui, nesse contexto, função metodológica. O investigador que 
 Por essa razão, o estudo cosmográfico exige duas disposições complementares. A curiosidade conduz à investigação e permite que novos fenômenos sejam incorporados ao conhecimento arcano. A prudência determina até onde as evidências permitem avançar e impede que aquilo que permanece desconhecido seja preenchido por mera convicção. Nenhuma das duas é suficiente isoladamente. A primeira, sem a segunda, conduz à especulação imprudente; a segunda, sem a primeira, transforma a ciência em mera conservação dos conhecimentos já adquiridos.
 
 O propósito da Cosmografia Arcana não é estabelecer uma descrição definitiva de todos os Dominium, mas construir métodos suficientemente precisos para classificá-los, investigá-los e revisar o conhecimento acerca deles à medida que novas evidências se tornam disponíveis. Cada resposta obtida amplia o conjunto daquilo que pode ser afirmado com segurança e, simultaneamente, delimita com maior precisão aquilo que ainda permanece desconhecido. É nessa distinção entre conhecimento estabelecido e conhecimento ainda não conquistado que reside a utilidade da investigação cosmográfica para o estudo da Existência e, posteriormente, para a compreensão das artes arcanas.
+
+## Síntese
+
+- Os Dominium são manifestações autônomas da Existência, não simples mundos separados por distância.
+- A classificação ontológica distingue Dominium Mortalis e Dominium Immortalis.
+- A classificação filosófica identifica tendências Superioris, Inferioris ou Equilibris.
+- Toda conclusão sobre outro Dominium deve ser limitada pelas evidências disponíveis.

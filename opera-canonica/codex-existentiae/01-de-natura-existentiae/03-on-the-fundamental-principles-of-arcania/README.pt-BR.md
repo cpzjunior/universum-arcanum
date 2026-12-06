@@ -56,3 +56,10 @@ A Chama Interior não é a própria liberdade nem uma propriedade comum às cria
 Na prática arcana, essa distinção possui consequência direta. Quanto maior a capacidade de um mago para alterar as condições existentes, maior deve ser sua compreensão das consequências de suas escolhas. A formação arcana, portanto, não consiste apenas no domínio de técnicas, mas também no desenvolvimento do julgamento necessário para empregá-las.
 
 O Princípio da Liberdade Responsável estabelece, assim, que uma consciência capaz de escolher pode participar deliberadamente da transformação de Arcania e deve responder pelas consequências de suas escolhas na medida de sua capacidade de compreendê-las. Na humanidade, essa capacidade encontra uma expressão própria na Chama Interior, pela qual o humano busca continuamente ultrapassar as condições que recebeu.
+
+## Síntese
+
+- A Harmonia descreve a interdependência dos fenômenos.
+- O Espelho apresenta uma forma particular de influência entre consciências e referências.
+- A Transformação e a Causalidade explicam como uma alteração produz novas condições.
+- A Liberdade Responsável reúne capacidade de escolha e obrigação diante de suas consequências.

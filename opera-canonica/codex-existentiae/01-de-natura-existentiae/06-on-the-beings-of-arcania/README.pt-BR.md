@@ -91,7 +91,7 @@ O mago pertence a uma condição diferente.
 
 Ele não é definido apenas pelo fenômeno que produz, mas pelo conhecimento que possui sobre aquilo que produz.
 
-A tradição arcana reconhece que somente os humanos podem alcançar plenamente essa condição, pois somente eles unem a capacidade de manifestar magia conscientemente à Chama Interior.
+A doutrina arcana consolidada sustenta que somente os humanos alcançam plenamente essa condição, pois somente eles unem a capacidade de manifestar magia conscientemente à Chama Interior. Algumas escolas admitem, porém, que outras criaturas possam desenvolver formas análogas por meios ainda pouco compreendidos.
 
 A Chama Interior é o princípio que leva os homens a ultrapassar aquilo que receberam. É a origem de sua busca constante, de sua ambição e de seu desejo de transformar aquilo que existe em algo maior.
 
@@ -166,3 +166,10 @@ A chama permanece chama.
 Mas o homem contempla aquilo que existe e pergunta aquilo que poderia existir.
 
 E dessa pergunta nasce o mago.
+
+## Síntese
+
+- Existência, consciência e poder não são equivalentes.
+- Seres mágicos possuem afinidade natural com a magia; não mágicos não possuem essa afinidade.
+- A compreensão e a responsabilidade distinguem o mago da mera manifestação mágica.
+- A Chama Interior representa a inquietação humana voltada ao conhecimento e à transformação.
