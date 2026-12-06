@@ -10,6 +10,8 @@ Este tratado não pretende, contudo, oferecer um inventário completo de Arcania
 
 Com essas limitações estabelecidas, iniciaremos pelo estudo dos céus. Foi pela observação dos astros que os primeiros estudiosos encontraram referências suficientemente regulares para medir o tempo, orientar suas jornadas e estabelecer os primeiros registros sistemáticos da ordem celeste. A partir deles, tornou-se possível investigar a posição de Arcania e sua relação com aquilo que se encontra além de seu horizonte.
 
+## 4.1. Da Ordem Celeste
+
 A Cosmografia ocupa-se do estudo dos céus, dos movimentos dos corpos celestes e da posição de Arcania entre os mundos conhecidos. Seu objeto não é determinar a origem última da Existência nem investigar a natureza da magia, mas estabelecer, por meio da observação, a ordem celeste na qual Arcania se encontra inserida. Essa distinção é necessária, pois a regularidade dos astros constitui matéria de observação cosmográfica, enquanto suas causas últimas pertencem a investigações de outra natureza.
 
 As primeiras tradições cosmográficas consideravam o firmamento uma estrutura relativamente simples, na qual os astros descreviam movimentos regulares acima de Arcania. Essa compreensão foi suficiente para a elaboração dos primeiros calendários e métodos de navegação, mas tornou-se inadequada à medida que os observatórios acumularam registros mais precisos. A comparação de observações realizadas ao longo de gerações revelou que Arcania não permanece imóvel, mas percorre uma órbita ao redor de Helios, enquanto Selene e Lyra descrevem suas próprias órbitas ao redor do mundo. A sucessão das estações e diversos ciclos naturais podem ser relacionados a essa ordem celeste.
@@ -92,7 +94,7 @@ Assim como os Oceanus constituem as maiores massas contínuas de água, os Conti
 
 O Continens Aurea, situado predominantemente no hemisfério Borealis, tornou-se o principal centro de desenvolvimento das academias humanas. Seus numerosos Mare interiores, rios navegáveis e planícies férteis favoreceram o intercâmbio entre diferentes reinos, permitindo o florescimento de importantes centros de conhecimento.
 
-A oriente de Aurea encontra-se Sylvandria, conhecido por suas vastas florestas primordiais e equinociais. A abundância de recursos naturais e a estabilidade de seus ecossistemas favoreceram o desenvolvimento das antigas civilizações élficas, cuja presença moldou profundamente a história do continente.
+Ao oriente de Aurea encontra-se Sylvandria, conhecido por suas vastas florestas primordiais e equinociais. A abundância de recursos naturais e a estabilidade de seus ecossistemas favoreceram o desenvolvimento das antigas civilizações élficas, cuja presença moldou profundamente a história do continente.
 
 Ao norte ergue-se Kar-Dur, dominado por extensas Catena montanhosas, planaltos elevados e profundos vales. A riqueza mineral dessas montanhas permitiu o surgimento das grandes fortalezas anãs, muitas delas ligadas por antigas redes subterrâneas cuja verdadeira extensão permanece desconhecida.
 

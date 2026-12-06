@@ -8,6 +8,8 @@ Os princípios apresentados neste capítulo devem, portanto, ser compreendidos c
 
 Convém ainda observar que esses princípios não devem ser estudados como leis independentes. Os fenômenos de Arcania apresentam relações constantes entre diferentes fundamentos da Existência, de modo que a compreensão adequada de qualquer um deles depende de sua relação com os demais. A análise isolada pode ser necessária para fins de estudo, mas não deve ser confundida com a estrutura efetiva da realidade. Os princípios que serão examinados a seguir constituem, em conjunto, uma ordem coerente de relações que permite compreender como Arcania sustenta sua organização e como nela se manifestam os fenômenos que posteriormente serão relevantes para o estudo das artes arcanas.
 
+### 3.1. O Princípio da Harmonia e do Espelho
+
 Entre os princípios observados pelos estudiosos de Arcania, a Harmonia ocupa posição fundamental por descrever a maneira pela qual os fenômenos se relacionam. Nenhum fenômeno existe ou atua de maneira completamente isolada. Cada um encontra-se inserido em determinadas condições e relações, de modo que alterações em uma parte podem produzir efeitos sobre outras. A extensão dessas relações depende da natureza dos fenômenos envolvidos, e não implica que toda alteração repercuta sobre toda Arcania.
 
 Harmonia não significa concordância ou ausência de oposição. Conflitos, destruição e competição também constituem relações entre fenômenos. O princípio estabelece apenas que fenômenos relacionados podem influenciar-se mutuamente. Uma alteração no curso de um rio modifica o ambiente ao seu redor, assim como uma intervenção mágica pode alterar as condições de um sistema e produzir consequências sobre outros fenômenos vinculados a ele.
