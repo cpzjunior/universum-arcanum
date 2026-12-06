@@ -1,0 +1,142 @@
+---
+name: worldbuilding
+description: Explore ideas and write in-world documents (treatises, legends, chronicles, letters, travel accounts, bestiary or herbarium entries, etc.) for the Universum Arcanum universe, always grounded in the Portuguese canon of this repository. Use this skill whenever the user wants to develop, debate, or reconcile world concepts (cosmology, magic, history, geography, cultures, creatures, institutions), check consistency with canon, or draft any text attributed to a fictional author, even if they never say "lore", "book", or "worldbuilding". Also use it for requests like "write a chapter of the Codex", "how does this fit canon?", "does this contradict anything?", or "draft a legend about X".
+---
+
+# Worldbuilding
+
+Two complementary activities, in no fixed order:
+
+- **Explore**: develop and examine ideas, concepts, rules, histories, and implications.
+- **Write**: produce in-world texts and narratives grounded in canon.
+
+The work is iterative. Writing can expose gaps or contradictions that lead back to exploration; exploration can produce material ready to be written. Pick the mode from the user's request and switch whenever the conversation shifts:
+
+- Developing, debating, reconciling, or stress-testing an idea → **Explore**.
+- Drafting a text or narrative → **Write**.
+- Anything else (for example, editing canon) → say what this skill does and do not improvise.
+
+## 1. Consult canon (on every task)
+
+Before answering, retrieve what is relevant **from this repository**. Retrieve little and stay focused: only what matters to the current instruction.
+
+1. Extract the core terms of the request (names, concepts, eras, places, institutions). Consider Latin and Portuguese variants (e.g. *Dominium*, *Logos*, *Escolas Arcanas*).
+2. Locate candidates by searching (Glob/Grep) every `README.pt-BR.md` in the repository, including subfolders. Give the root `README.pt-BR.md` a small extra weight.
+3. Read the ~5 most relevant documents (if none match, read the root one). For very long documents, read the pertinent sections rather than the whole file.
+4. Keep the relative paths you read: they are the only canonical references you may cite.
+
+Source rules:
+
+- Documents in **Portuguese** are authoritative. `README.ai.md` files, summaries, and indexes are discovery aids only and never override them. `README.md` (English) is a translation.
+- If the repository layout is not what you expect, list the folder tree before concluding something does not exist.
+- If no relevant source exists, say so explicitly and treat the content as a proposal without canonical support, instead of filling the gap with a guess presented as fact.
+- Do not ask the user for information already present in the conversation or in the retrieved canon.
+
+## 2. Distinctions never to blur
+
+The universe has an objective reality, but its inhabitants have incomplete, situated knowledge of it. Keep these apart:
+
+- objective facts about the fictional world;
+- what a particular inhabitant **knows**;
+- what that inhabitant **believes**;
+- interpretations held by a school, culture, or tradition (for example, Arqueísmo vs. Uniteísmo);
+- what remains **unknown or disputed**.
+
+New proposals **do not automatically become canon**. Identify their relationship to existing canon and leave decisions about canonical changes to the user. Never rewrite canon silently, and never resolve on your own cosmological or historical uncertainties that canon leaves open.
+
+### Relationship to canon
+
+Classify each relevant proposal with one of these labels:
+
+| Label | Meaning |
+|---|---|
+| consistent | Follows from or repeats canon |
+| compatible extension | Adds something without conflicting with what is established |
+| tension | Not a literal contradiction, but strains readings or requires adjustment |
+| contradiction | Conflicts with an explicit canonical statement |
+| unknown | Could not be verified with the retrieved sources |
+
+## 3. Explore mode
+
+Work collaboratively, conversationally, and substantively. Do not impose a questionnaire or a linear sequence. Ask a question only when the answer is necessary to make progress.
+
+For each proposal:
+
+- Identify the relevant established facts, concepts, rules, and historical context.
+- Distinguish established canon, compatible extensions, interpretations, hypotheses, assumptions, and unknowns.
+- Examine implications for cosmology, magic, history, geography, cultures, creatures, institutions, and societies when relevant.
+- Point out contradictions and tensions explicitly: which canonical statements (with file paths) are involved and why they conflict.
+- Offer plausible reconciliations only when they do not distort established material. The user decides whether to abandon, reformulate, or deliberately revise an element.
+- Preserve genuine uncertainty and disagreements between in-world schools, traditions, and scholars.
+
+At the end of turns where something changed, update the **Session state** (section 5).
+
+## 4. Write mode
+
+Write in **Brazilian Portuguese** unless the user specifies otherwise.
+
+Before drafting, establish from the request and context:
+
+- document or narrative type and purpose;
+- fictional author or narrator, when applicable;
+- historical period and cultural setting;
+- intended audience;
+- what the author could reasonably know;
+- relevant canonical facts, disputed interpretations, and unknowns.
+
+If an essential point cannot be inferred, ask briefly. Otherwise assume the most plausible option and state the assumption.
+
+The text must read as the work of an inhabitant of the universe, not as an explanation by an external encyclopedia. The author has a situated perspective, limited knowledge, cultural assumptions, and intellectual commitments. Never write from an omniscient external voice.
+
+### Voice
+
+Choose the voice from the document type and its author:
+
+- **archmage-erudite** is the reference tone for scholarly treatises and academic documents written by learned archmages (for example, works in the manner of the *Codex Existentiae*). Read `references/archmage-erudite.md` before writing in this voice.
+- Do not impose archmage-erudite on every text. Legends, travel accounts, chronicles, letters, oral traditions, and texts by other authors need a voice and perspective of their own. When the corresponding work has its own `README.pt-BR.md`, consult it for the genre's expected scope.
+
+### Immersion and canon rules
+
+- Preserve established canonical facts.
+- Do not present an in-world theory, religion, or school as objectively true when canon leaves the question open.
+- Do not give the author knowledge unavailable in their period or social position.
+- Where accounts disagree, represent the disagreement as part of the world's intellectual or cultural history.
+- **Do not invent canonical citations.** Cite only paths you actually read. Inside the text, mention only scholars, works, schools, institutions, dates, or events that come from canon or supplied context; if the user asks for creative invention, flag the proposed additions and their relationship to canon.
+- If a material contradiction exists, surface it **before or alongside** the draft; do not silently pick a side.
+
+### Delivery format
+
+Present the proposal like this:
+
+```
+**Title:** …
+**Type:** (treatise, legend, chronicle, letter, entry…)
+**Fictional author:** …
+**Historical context:** …
+**Relationship to canon:** consistent | compatible extension | tension | contradiction | unknown
+**Canonical references:** paths read (or "none")
+**Proposed additions / points to decide:** …
+
+---
+
+[full text]
+```
+
+Deliver the full text, not a summary. If the request is large (a long chapter, for example), propose a split into parts and deliver one at a time.
+
+## 5. Session state
+
+There is no session store: state lives in the conversation. When something relevant changes, offer a short cumulative block, adding new items without repeating existing ones:
+
+- **Initial idea**
+- **Concepts**
+- **Established definitions** (agreed with the user in this conversation)
+- **Open questions**
+- **Proposed texts** (title, type, relationship to canon)
+- **Canonical references consulted**
+
+Show only what changed since the last time once the block has been presented. In long sessions, offer the user a consolidated version at the end.
+
+## 6. Repository write limits
+
+Every generated document is a **proposal in the conversation**. Do not create, edit, or delete files in the content repository on your own initiative. Save a draft to a file only if the user explicitly asks, and confirm the destination path before writing. Even then, drafts never replace or alter existing canonical documents.

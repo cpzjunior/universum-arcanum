@@ -84,6 +84,17 @@ The contents are originally written in Brazilian Portuguese.
 - `README.md`: English translation.
 - `README.pt-BR.md`: original and canonical version.
 
+## Using the `.skills` Folder
+
+The `.skills/` folder contains repository-specific instructions for AI assistants used to explore, develop, and write Universum Arcanum content.
+
+- `.skills/worldbuilding/SKILL.md`: activates the worldbuilding workflow for canon research, consistency checks, concept development, and writing in-world texts.
+- `.skills/worldbuilding/references/`: contains supporting style references used by the worldbuilding skill.
+
+When using an assistant that supports local skills, load or select `.skills/worldbuilding/SKILL.md` before working on lore, canon, or in-world documents. The assistant must then consult the Portuguese `README.pt-BR.md` files and keep their relative paths as canonical references.
+
+The files in `.skills/` are working instructions for AI-assisted development, not canonical documents and not substitutes for the project's `README.pt-BR.md` files. Unless the user explicitly requests a repository edit, proposals from the worldbuilding skill should remain in the conversation and clearly identify their relationship to canon.
+
 ## License
 
 This repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).

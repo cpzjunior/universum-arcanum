@@ -84,6 +84,17 @@ Os conteúdos são originalmente escritos em português brasileiro.
 - `README.md`: tradução para o inglês.
 - `README.pt-BR.md`: versão original e canônica.
 
+## Uso da pasta `.skills`
+
+A pasta `.skills/` contém instruções específicas do repositório para assistentes de IA utilizados na exploração, no desenvolvimento e na redação de conteúdos do Universum Arcanum.
+
+- `.skills/worldbuilding/SKILL.md`: ativa o fluxo de worldbuilding para pesquisa no cânone, verificações de consistência, desenvolvimento de conceitos e redação de textos ficcionais.
+- `.skills/worldbuilding/references/`: reúne referências de estilo utilizadas pela skill de worldbuilding.
+
+Ao usar um assistente compatível com skills locais, carregue ou selecione `.skills/worldbuilding/SKILL.md` antes de trabalhar com lore, cânone ou documentos ficcionais. Em seguida, o assistente deverá consultar os arquivos `README.pt-BR.md` em português e conservar seus caminhos relativos como referências canônicas.
+
+Os arquivos de `.skills/` são instruções de trabalho para desenvolvimento assistido por IA, não documentos canônicos e não substitutos dos arquivos `README.pt-BR.md` do projeto. A menos que o usuário solicite explicitamente uma edição no repositório, as propostas da skill de worldbuilding devem permanecer na conversa e indicar claramente sua relação com o cânone.
+
 ## Licença
 
 Este repositório está licenciado sob [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
