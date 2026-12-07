@@ -3,166 +3,70 @@
 
 # 6. Dos Seres de Arcania
 
-A compreensão da Existência conduz inevitavelmente ao estudo daqueles que nela habitam. Pois um Dominium não é definido apenas pelas leis que governam sua matéria, pelos ciclos de seus astros ou pelos princípios que sustentam sua realidade, mas também pelas criaturas que encontram nele sua manifestação.
+A compreensão da Existência conduz, mais cedo ou mais tarde, ao estudo dos que nela habitam. Um Dominium não se define apenas pelas leis que governam a sua matéria, pelos ciclos dos seus astros ou pelos princípios que lhe sustentam a realidade: define-se também pelas criaturas em que essa realidade encontra manifestação, e que são, em última análise, o único modo pelo qual ela se dá a conhecer a si mesma. Um mundo sem ninguém que o interrogasse existiria, mas permaneceria sem testemunha, e tudo o que os capítulos anteriores estabeleceram teria permanecido sem quem o formulasse.
 
-Arcania é um Dominium de incontável diversidade. Desde as primeiras eras, inúmeras formas de existência surgiram em seus continentes, mares e regiões ocultas, cada uma revelando uma maneira particular pela qual a Harmonia pode manifestar-se.
+Arcania é um Dominium de incontável diversidade. Desde as primeiras Eras surgiram em seus continentes, mares e regiões ocultas inúmeras formas de existência, cada qual revelando uma maneira particular de a Harmonia se manifestar, e a multiplicidade suscitou desde cedo uma das questões fundamentais da filosofia arcana. O que distingue uma criatura comum de uma criatura mágica? O que separa o que possui poder do que o compreende? E por que razão alguns seres alteram a própria realidade, enquanto outros, igualmente dotados de inteligência e de vontade, jamais tocam os fundamentos invisíveis da criação? Cada pergunta parece pedir uma resposta sobre a natureza dos seres, e a experiência mostra que ela pede antes uma resposta sobre a sua relação com o que são.
 
-Essa multiplicidade sempre despertou uma das questões fundamentais da filosofia arcana:
-
-O que diferencia uma criatura comum de uma criatura mágica?
-
-O que distingue aquele que possui poder daquele que compreende o poder?
-
-E por que alguns seres são capazes de alterar a própria realidade enquanto outros, mesmo dotados de inteligência e vontade, permanecem incapazes de tocar os fundamentos invisíveis da criação?
-
-Para responder a essas perguntas, as escolas arcanas desenvolveram diversas classificações dos habitantes de Arcania. Embora existam diferentes interpretações entre as tradições, todas reconhecem uma distinção essencial: a diferença entre aqueles cuja existência possui afinidade natural com a magia e aqueles que, através do conhecimento, aprendem a interagir conscientemente com ela.
+Para responder-lhes, as escolas arcanas elaboraram diversas classificações dos habitantes de Arcania. Divergem em muitos pontos, mas todas reconhecem uma distinção essencial: a que separa os seres cuja existência tem afinidade natural com a magia daqueles que, pelo conhecimento, aprendem a interagir conscientemente com ela. Este capítulo percorre essa distinção e as consequências que dela decorrem, e advirto desde já que a segunda categoria é menor que a primeira, porque o conhecimento custa mais do que a natureza concede.
 
 ## 6.1. Dos Graus da Existência
 
-Antes de compreender a relação dos seres com a magia, é necessário reconhecer que existência, consciência e poder não são equivalentes.
+Antes de examinar a relação dos seres com a magia, é preciso reconhecer que existência, consciência e poder não se equivalem. Um ser pode existir sem ter consciência da própria existência, pode ter consciência sem grande poder, e pode ter grande poder sem compreender a natureza daquilo que manifesta. Tomar uma dessas coisas pela outra é o erro mais antigo da classificação dos viventes, e o mais difícil de extirpar, porque a aparência do poder impressiona e a posse da consciência passa despercebida.
 
-Um ser pode existir sem possuir consciência de sua própria existência. Pode possuir consciência sem possuir grande poder. Pode possuir grande poder sem compreender verdadeiramente a natureza daquilo que manifesta.
+Os antigos estudiosos deram a essa classificação o nome de _Gradus Existentialis_, os graus pelos quais a Existência se manifesta. O primeiro pertence aos seres cuja participação na Harmonia se dá sem reflexão, como as plantas, os animais e inúmeras formas simples de vida. São partes legítimas da criação, mas não contemplam os princípios que lhes sustentam a existência. O segundo pertence aos seres conscientes, capazes de pensamento, memória, linguagem e escolha, categoria a que pertencem sobretudo os povos mortais de Arcania. O terceiro pertence aos seres cuja essência se relaciona diretamente com princípios fundamentais da realidade, criaturas cuja própria natureza manifesta aspectos da Harmonia, e que são com frequência chamadas arcanas ou transcendentais. O Arquimago Anselm Corvane, em _Sobre os Graus do Ser_, observou que “o primeiro grau é, pelo menos, inocente, o segundo é culpável e o terceiro é perigoso”, e dei muitas vezes essa frase a ler a aprendizes como advertência contra a comodidade de achar que subir de grau é sempre subir em dignidade.
 
-Os antigos estudiosos denominaram essa classificação de Gradus Existentialis, os graus pelos quais a Existência se manifesta.
+Os graus não formam, com efeito, uma escala de superioridade. A complexidade de uma existência não determina a sua finalidade: uma criatura simples pode cumprir à perfeição a sua função na criação, e um ser poderoso pode falhar em compreender o significado da sua própria natureza. Do segundo capítulo sabemos que a duração de uma vida não decide a ordem a que ela pertence, e o mesmo se aplica aqui, pois a altura de um grau não decide o valor de quem o ocupa. Convém, aliás, reconhecer que a fronteira entre eles é menos nítida do que o esquema sugere. As escolas discutem onde termina o primeiro grau e começa o segundo, porque há animais que exibem memória, intenção e algo semelhante à escolha, e discutem também se um ser pode ocupar mais de um grau ao mesmo tempo, o que parece inevitável no caso das criaturas de essência arcana que são, além disso, conscientes. Inclino-me a ver nos graus três maneiras de considerar um mesmo ser, e não três compartimentos onde ele se arruma. A questão permanece aberta, e não pretendo resolvê-la neste livro.
 
-O primeiro grau pertence aos seres cuja participação na Harmonia ocorre sem reflexão. Plantas, animais e inúmeras formas simples de vida pertencem a essa ordem. Embora sejam partes legítimas da criação, não contemplam os princípios que sustentam sua própria existência.
-
-O segundo grau pertence aos seres conscientes, capazes de pensamento, memória, linguagem e escolha. Os povos mortais de Arcania pertencem principalmente a essa categoria.
-
-O terceiro grau pertence aos seres cuja essência está diretamente relacionada a princípios fundamentais da realidade. São criaturas cuja própria natureza manifesta aspectos da Harmonia, sendo frequentemente classificadas como seres arcanos ou transcendentais.
-
-Contudo, esses graus não representam uma simples escala de superioridade. A complexidade de uma existência não determina necessariamente sua finalidade. Uma criatura simples pode cumprir perfeitamente sua função dentro da criação, enquanto um ser poderoso pode falhar em compreender o significado de sua própria natureza.
-
-Para os estudiosos arcanos, a verdadeira distinção não está apenas naquilo que um ser é capaz de fazer, mas naquilo que é capaz de compreender.
+O ponto de que os mestres não abrem mão está noutro lugar. Para os estudiosos arcanos, a verdadeira distinção entre os seres não reside apenas no que são capazes de fazer, mas no que são capazes de compreender. A primeira capacidade mede o que um ser pode na ordem das coisas, e a segunda, o que ele pode perante a própria ordem, e é esta que o capítulo terceiro tornou decisiva, quando fez a responsabilidade crescer com o entendimento. Quem mais compreende mais responde, e um ser que nada compreende, por maior que seja a sua força, não responde por nada, o que é, por paradoxal que pareça, uma forma de inocência.
 
 ## 6.2. Dos Seres Mágicos e Não Mágicos
 
-A classificação mais importante para o estudo arcano divide os seres conforme sua relação natural com a magia.
+A classificação mais importante para o estudo arcano divide os seres conforme a sua relação natural com a magia. Chamam-se mágicos aqueles cuja essência tem afinidade espontânea com os princípios arcanos, de modo que a magia não é neles conhecimento adquirido, mas parte integrante da própria manifestação. Podem ser de naturezas extremamente diversas: alguns têm corpos adaptados às forças arcanas, outros trazem na essência a influência direta de certos princípios da Harmonia, e há os que parecem existir como expressões vivas de forças que, para os mortais, permanecem abstratas.
 
-Chamam-se seres mágicos aqueles cuja essência possui afinidade espontânea com os princípios arcanos. Neles, a magia não é um conhecimento adquirido, mas parte integrante de sua própria manifestação.
+Recordo, a propósito, o que o primeiro capítulo estabeleceu: a essência de uma coisa nunca é vista, e é sempre inferida a partir da manifestação. A afinidade com a magia é, portanto, uma propriedade da essência que só se conhece por inferência, e daí que a classificação de um ser como mágico seja sempre uma hipótese bem ou mal sustentada, e nunca uma observação direta. Muitos dos erros que as academias cometeram nesta matéria vieram de tomar por essência o que era manifestação circunstancial, e de recusar a natureza mágica a seres cujo efeito só se produzia em condições que ninguém havia reunido.
 
-Essas criaturas podem apresentar naturezas extremamente diversas. Algumas possuem corpos adaptados às forças arcanas; outras carregam em sua essência a influência direta de determinados princípios da Harmonia; algumas parecem existir como expressões vivas de forças que, para os mortais, permanecem abstratas.
+A afinidade, entretanto, não é compreensão, e esta é considerada uma das primeiras lições ensinadas aos aprendizes. Uma criatura pode manifestar magia sem conhecer a sua estrutura: o dragão domina o fogo sem jamais ter compreendido a chama, e o espírito atravessa fronteiras entre planos sem saber que princípios tornam a passagem possível. A magia pode existir através de um ser sem nunca ser compreendida por ele, e a lira, para recorrer a uma analogia que se afasta pouco, não sabe música, ainda que sem ela a música não se ouvisse. O ser mágico é, nesse sentido, instrumento ou canal, e quem o confunde com o artífice atribui a quem toca o mérito de quem compôs.
 
-Entretanto, possuir natureza mágica não significa possuir compreensão arcana.
-
-Essa distinção é considerada uma das primeiras lições ensinadas aos aprendizes.
-
-Uma criatura pode manifestar magia sem conhecer sua estrutura. Um dragão pode dominar o fogo sem jamais compreender a natureza da chama. Um espírito pode atravessar fronteiras entre planos sem conhecer os princípios que tornam tal passagem possível.
-
-A magia pode existir através de um ser sem jamais ser compreendida por ele.
-
-Por outro lado, os chamados seres não mágicos não são desprovidos de importância ou capacidade. Sua existência apenas não depende de uma afinidade natural com os princípios arcanos. Muitos dos maiores feitos da história mortal foram realizados por aqueles que não possuíam poder mágico, mas transformaram o mundo através de inteligência, esforço e organização.
-
-Ainda assim, entre todos os seres conhecidos de Arcania, poucos desenvolveram uma relação tão singular com a magia quanto os humanos.
+Os seres não mágicos, por seu turno, não carecem de importância nem de capacidade: a sua existência apenas não depende de afinidade natural com os princípios arcanos. Muitos dos maiores feitos da história mortal foram obra de quem nada possuía de mágico e transformou o mundo pela inteligência, pelo esforço e pela organização, e quem desdenha esses feitos por não terem passado pela magia esquece que as academias, as cidades e as rotas de comércio, em que a própria magia se ensina e se difunde, são obra de gente que não a possuía. Entre todos os seres conhecidos de Arcania, poucos, contudo, desenvolveram com a magia uma relação tão singular quanto os humanos, e a eles voltaremos depois de percorrer os outros povos.
 
 ## 6.3. Dos Povos Mortais
 
-Os povos mortais representam diferentes interpretações da Harmonia. Cada raça preserva uma maneira própria de compreender a criação, revelando aspectos que nenhuma tradição isolada poderia alcançar plenamente.
+Os povos mortais representam interpretações diversas da Harmonia, e cada raça preserva uma maneira própria de compreender a criação, o que lhe permite revelar aspectos que nenhuma tradição isolada alcançaria. O que se diz a seguir descreve tendências de tradições, e não essências de raças, e convém lê-lo com a cautela que o quarto capítulo ensinou: a adaptação ao ambiente e o curso das Eras moldam os povos mais do que qualquer natureza inalterável, e em todos eles há indivíduos que contrariam o que deles se afirma. Odalys Thorne, em _Dos Povos e das suas Sabedorias_, escreveu que “nenhum povo é uma ideia, e quem o descreve como tal já o tem por abstração”, e creio que a observação poderia figurar à entrada de todas as academias que se ocupam de etnografia.
 
-Os elfos possuem uma relação profunda com a memória das eras antigas. Sua sabedoria encontra-se na preservação, na contemplação e na compreensão dos padrões que atravessam o tempo. Muitos de seus maiores conhecimentos remontam às primeiras eras da criação, quando os limites entre magia, natureza e existência ainda eram menos definidos.
+Os elfos mantêm uma relação profunda com a memória das eras antigas. A sua sabedoria está na preservação, na contemplação e na compreensão dos padrões que atravessam o tempo, e muitos dos seus conhecimentos remontam às primeiras Eras, quando os limites entre magia, natureza e existência eram menos definidos. A longevidade e a estabilidade das florestas que habitam talvez expliquem a atenção que dedicam ao que perdura, e o que perdura é, em geral, aquilo que um observador breve não alcançaria a ver. Os anões desenvolveram uma compreensão singular da manifestação material da Harmonia. As suas artes de construção, de metalurgia e de feitura de artefatos mostram uma capacidade sem igual de unir princípio e matéria, de modo que fazem permanecer no mundo o que outras culturas deixariam como simples ideia. Há nisso uma filosofia silenciosa, a de que pensar sem obrar é pensar pela metade, e dela as academias humanas aprenderam mais do que gostam de reconhecer. Os orcs edificaram tradições assentes na resistência, na adaptação e na força vital. Os seus saberes concentram-se com frequência na relação entre corpo, espírito e ambiente, e preservam formas de sabedoria que muitos povos civilizados levaram séculos a reconhecer. Em Vargath, onde o mundo é vasto e exigente, essa relação não foi escolha, e sim condição de sobrevivência, e a prática de uma condição converte-se, com os séculos, em doutrina.
 
-Os anões desenvolveram uma compreensão singular da manifestação material da Harmonia. Suas artes de construção, metalurgia e criação de artefatos demonstram uma capacidade incomparável de unir princípio e matéria, fazendo permanecer no mundo aquilo que outras culturas deixariam apenas como ideia.
-
-Os orcs construíram tradições fundamentadas na resistência, adaptação e força vital. Seus conhecimentos frequentemente se concentram na relação entre corpo, espírito e ambiente, preservando formas de sabedoria que muitos povos civilizados demoraram séculos para reconhecer.
-
-Entretanto, os humanos possuem uma característica que os distingue dos demais povos.
-
-Não receberam a maior longevidade.
-
-Não receberam a maior afinidade natural com a magia.
-
-Não receberam a maior força física.
-
-Receberam algo aparentemente mais simples: a inquietação.
-
-Essa inquietação é conhecida como Chama Interior.
+Os humanos têm uma característica que os distingue dos demais. Não receberam a maior longevidade, nem a maior afinidade natural com a magia, nem a maior força física. Receberam algo aparentemente mais simples, a inquietação, a que já demos o nome de Chama Interior. É natural perguntar por que seria a inquietação um dom e não uma carência, e a resposta de alguns mestres, que registro como interpretação e não como doutrina, é que ela é as duas coisas, pois só se inquieta quem sente falta de algo, e só procura quem não se dá por satisfeito. Os povos mais bem dotados pela natureza receberam menos razões para duvidar do que receberam, e os humanos, menos dotados, fizeram da dúvida o seu instrumento. Não afirmo que seja assim. Observo apenas que a hipótese concorda com o que a história dos homens mostra, e que nenhuma outra me pareceu explicá-lo melhor.
 
 ## 6.4. Dos Magos e da Chama Interior
 
-O maior erro dos iniciantes consiste em confundir manifestação mágica com compreensão arcana.
+O maior erro dos iniciantes é confundir manifestação mágica com compreensão arcana. Muitos seres produzem fenômenos que os mortais reconhecem como magia: criaturas antigas, espíritos e entidades arcanas alteram a realidade de modos que excedem o de qualquer homem comum. Possuir poder, contudo, não é compreender o poder. O fogo consome sem conhecer a natureza da chama, o rio percorre o seu leito sem compreender a água, e muitos seres mágicos exprimem aspectos da Harmonia sem nunca contemplar os princípios que tornam possível a sua existência. Todos obedecem à lei e nenhum a conhece, e a obediência sem conhecimento é a condição de tudo o que existe sem o ter pedido.
 
-Muitos seres podem produzir fenômenos que os mortais reconhecem como magia. Criaturas antigas, espíritos e entidades arcanas podem alterar a realidade de formas que ultrapassam aquilo que homens comuns seriam capazes de realizar.
+O mago pertence a outra condição. Define-se menos pelo fenômeno que produz do que pelo conhecimento que tem daquilo que produz, e é por isso que a sua arte exige estudo antes de exigir poder. A doutrina arcana consolidada sustenta que somente os humanos alcançam plenamente tal condição, pois só eles unem a capacidade de manifestar magia conscientemente à Chama Interior, embora algumas escolas admitam que outras criaturas possam desenvolver formas análogas, por meios ainda pouco compreendidos. Convém não ocultar que a terceira lição deste livro afirmou ser a Chama Interior traço exclusivo dos humanos, e que a admissão dessas escolas parece contradizê-la. Resolvo a tensão como a resolvem os mestres: a Chama é propriedade humana, e o que outros desenvolvem por vias diversas é análogo e não idêntico, de modo que a analogia, longe de contrariar a exclusividade, serve para delimitá-la.
 
-Contudo, possuir poder não significa compreender o poder.
+A Chama Interior é o princípio que leva os homens a ultrapassar o que receberam. É a origem da busca constante, da ambição e do desejo de transformar o que existe em algo maior. Em outros povos a magia manifesta-se, com frequência, como herança, ao passo que nos humanos se converteu em investigação, e nos magos a compreensão é o caminho que conduz ao poder. Ora, o poder conquistado por compreensão tem uma natureza que o recebido por herança não tem: obedece às leis que conhece e, por isso, as pode utilizar. O Arquimago Evander Mohr, em _A Chama e o Barro_, resumiu a ideia em frase que se tornou lugar-comum nas escolas e que continua a ser verdadeira por ser dita há tanto tempo: “só comanda a natureza quem lhe aprendeu primeiro a obediência”. O mago não vence as leis: submete-se a elas com tal inteligência que, no fim, elas parecem servi-lo.
 
-O fogo consome sem conhecer a natureza da chama. O rio percorre seu caminho sem compreender a água. Da mesma forma, muitos seres mágicos expressam aspectos da Harmonia sem jamais contemplar os princípios que tornam sua existência possível.
-
-O mago pertence a uma condição diferente.
-
-Ele não é definido apenas pelo fenômeno que produz, mas pelo conhecimento que possui sobre aquilo que produz.
-
-A doutrina arcana consolidada sustenta que somente os humanos alcançam plenamente essa condição, pois somente eles unem a capacidade de manifestar magia conscientemente à Chama Interior. Algumas escolas admitem, porém, que outras criaturas possam desenvolver formas análogas por meios ainda pouco compreendidos.
-
-A Chama Interior é o princípio que leva os homens a ultrapassar aquilo que receberam. É a origem de sua busca constante, de sua ambição e de seu desejo de transformar aquilo que existe em algo maior.
-
-Em outros povos, a magia frequentemente manifesta-se como herança.
-
-Nos humanos, ela tornou-se investigação.
-
-Em outros seres, o poder pode existir antes da compreensão.
-
-Nos magos, a compreensão é o caminho que conduz ao poder.
-
-Por essa razão, os grandes mestres afirmam que a diferença entre uma criatura mágica e um mago não está apenas na capacidade de alterar a realidade, mas na capacidade de compreender as leis que permitem essa alteração.
-
-O dragão domina o fogo porque sua essência pertence à chama.
-
-O mago domina o fogo porque estudou aquilo que faz a chama existir.
+Por isso os grandes mestres afirmam que a diferença entre uma criatura mágica e um mago não está apenas na capacidade de alterar a realidade, mas na de compreender as leis que permitem a alteração. O dragão domina o fogo porque a sua essência pertence à chama, e o mago domina-o porque estudou o que faz a chama existir. O primeiro tem o fogo, e o segundo conhece-o, e a diferença entre ter e conhecer é, em última análise, a que separa o dom do ofício.
 
 ## 6.5. Dos Caminhos da Chama Interior
 
-A presença da Chama Interior não significa que todo humano esteja destinado ao caminho arcano.
+A presença da Chama Interior não significa que todo humano esteja destinado ao caminho arcano. A inquietação humana manifesta-se de diversos modos: alguns dedicam a vida à construção de impérios, outros à arte, à exploração, à ciência ou ao aperfeiçoamento das sociedades, e todos esses caminhos nascem da mesma chama. Seria injusto fazer da magia a única expressão legítima da inquietude, e a tradição arcana jamais o sustentou.
 
-A inquietação humana manifesta-se de diversas formas. Alguns dedicam suas vidas à construção de impérios; outros à arte, à exploração, à ciência ou ao aperfeiçoamento das sociedades.
+Sustenta, no entanto, que nenhuma manifestação da Chama Interior se aproxima mais dos fundamentos da criação do que o estudo da magia. As outras artes transformam o que existe dentro dos limites do mundo conhecido, ao passo que a magia permite ao estudioso investigar diretamente os princípios invisíveis em que a própria realidade se apoia. Reconheço que o juízo é suspeito na boca de quem o emite, pois é fácil a um mago julgar o seu caminho o mais próximo do fundamento das coisas. Tentei verificar a afirmação pelos argumentos dos que a contestam, e confesso que, depois de pesados todos, ela me pareceu resistir melhor do que a de qualquer outra tradição, embora eu não espere que o construtor, o artista ou o explorador a aceitem sem protesto. Um deles dirá, com razão, que a maior de todas as obras humanas é a que cria algo onde nada havia, e não a que investiga o que já havia, e a objeção merece resposta que não me cabe dar neste livro.
 
-Todos esses caminhos possuem origem na mesma chama.
-
-Contudo, a tradição arcana sustenta que nenhuma manifestação da Chama Interior alcança maior proximidade com os fundamentos da criação do que o estudo da magia.
-
-Pois enquanto outras artes transformam aquilo que existe dentro dos limites do mundo conhecido, a magia permite ao estudioso investigar diretamente os princípios invisíveis que sustentam a própria realidade.
-
-Por essa razão, tornar-se mago nunca foi considerado apenas aprender uma técnica. É aceitar a responsabilidade de estudar aquilo que poucos seres possuem capacidade de perceber.
-
-A magia não pertence aos magos porque eles a possuem.
-
-Os magos pertencem à magia porque escolheram compreendê-la.
+Tornar-se mago nunca foi, portanto, aprender uma técnica. É aceitar a responsabilidade de estudar o que poucos seres têm capacidade de perceber, e essa responsabilidade, como se viu, cresce com o saber, de modo que o mago se obriga mais a cada passo que dá em direção à compreensão. A magia não pertence aos magos porque eles a possuem, mas os magos pertencem à magia porque escolheram compreendê-la. A inversão não é retórica. Ninguém é dono da verdade que estuda, e o estudioso que se imagina proprietário do que investiga já deixou de o investigar, ao passo que quem se sabe pertencente ao que estuda mantém o respeito e a vigilância que a investigação exige.
 
 ## 6.6. Das Criaturas Arcanas
 
-Além dos povos mortais, Arcania abriga inúmeras criaturas cuja existência desafia classificações comuns. Essas formas de vida são conhecidas pelas escolas como Creatura Arcana.
+Além dos povos mortais, Arcania abriga inúmeras criaturas cuja existência desafia as classificações comuns, que as escolas conhecem como _Creatura Arcana_. Algumas surgiram naturalmente, pela manifestação de princípios mágicos, outras foram criadas por poderes antigos ou por artes esquecidas das primeiras Eras, e outras ainda parecem trazer na essência fragmentos de forças tão antigas quanto os fundamentos da criação. Dragões, espíritos, seres feéricos, entidades elementais e muitas outras pertencem a esta categoria. Convém recordar que, tratando-se de Arcania, que é Dominium Mortalis, nenhuma delas é imortal, por maior que seja a longevidade ou o poder. A grandeza que as distingue é de grau e de espécie na ordem dos mortais, e não de condição, e quem a atribui a uma natureza imortal erra pelas razões que o segundo capítulo indicou.
 
-Algumas surgiram naturalmente através da manifestação de princípios mágicos. Outras foram criadas por antigos poderes ou por artes esquecidas das primeiras eras. Algumas parecem carregar em sua essência fragmentos de forças tão antigas quanto os próprios fundamentos da criação.
+Também entre elas há uma diferença fundamental. Algumas possuem inteligência e conhecimento comparáveis aos dos povos mortais, e outras exprimem a sua natureza sem reflexão. Há as que podem superar um mago em poder bruto e jamais alcançarão a compreensão consciente que define a tradição arcana. A tentação, diante delas, é julgá-las pelo poder, e é um erro de que as academias se corrigiram a duras penas, porque o poder sem entendimento é apenas manifestação, e a verdadeira arte está em compreender a manifestação. A experiência, por outro lado, ensina uma segunda cautela, a de não tomar por ausência de pensamento a ausência de linguagem reconhecível. Muitas criaturas que tomamos por simples expressões da sua natureza podem pensar de modos que ainda não aprendemos a perceber, e a regra de prudência é a mesma que o quinto capítulo aplicou às _Evocationes_: o que nos chega de um ser diferente é sempre menos do que ele é, e a nossa leitura dele é sempre a nossa.
 
-Dragões, espíritos, seres feéricos, entidades elementais e inúmeras outras criaturas pertencem a essa categoria.
-
-Entretanto, mesmo entre elas existe uma diferença fundamental.
-
-Algumas possuem inteligência e conhecimento comparáveis aos povos mortais. Outras apenas expressam sua natureza sem reflexão. Algumas podem superar um mago em poder bruto, mas jamais alcançarão a compreensão consciente que define a tradição arcana.
-
-Pois poder sem entendimento é apenas manifestação.
-
-A verdadeira arte está em compreender a manifestação.
+Disto decorre uma dificuldade moral que as escolas não resolveram por inteiro. Se a responsabilidade cresce com a compreensão, e se muitas criaturas arcanas agem por natureza e não por deliberação, não é claro que as devamos julgar pelos mesmos critérios com que julgamos os homens, e a questão complica-se quando uma delas é, ao mesmo tempo, perigosa e inocente. Os mestres tendem a recomendar que se proteja de quem pode causar dano sem o imputar a quem não o escolheu, e a mim parece-me a posição mais razoável, embora saiba que a prática raramente a respeita, sobretudo nas regiões onde a sobrevivência dos povos depende de decidir depressa.
 
 ## 6.7. Da Singularidade do Mago
 
-Entre todas as formas de existência encontradas em Arcania, poucas apresentam uma contradição tão extraordinária quanto o mago.
+Entre todas as formas de existência encontradas em Arcania, poucas apresentam contradição tão extraordinária quanto o mago. Nasce de uma criatura breve e limitada, sujeita ao tempo e à fragilidade dos mortais, e consegue, pelo estudo, pela disciplina e pela vontade, alcançar compreensão sobre forças que pertencem aos fundamentos da criação. É nisto que reside a verdadeira singularidade da tradição arcana: o mago não é grandioso por ter nascido acima das outras criaturas, e sim porque, não tendo nascido acima delas, se elevou pela busca do conhecimento.
 
-Ele nasce de uma criatura breve e limitada, sujeita ao tempo e à fragilidade dos mortais. Ainda assim, através do estudo, disciplina e vontade, alcança compreensão sobre forças que pertencem aos fundamentos da criação.
+Os antigos mestres afirmavam que os humanos não receberam a perfeição porque não precisavam dela, e a frase, longe de ser consolação, contém um argumento. A perfeição não questiona, não busca e não evolui, pois nada lhe falta que pudesse desejar. A imperfeição é o que permite desejar algo maior, e é o desejo, mais do que a posse, que dá ao ser a sua direção. A pedra permanece pedra e a chama permanece chama, cada uma plenamente o que é, mas o homem contempla o que existe e pergunta o que poderia existir, e dessa pergunta nasce o mago. Convém, no entanto, não romantizar a carência. A falta, por si só, não faz ninguém sábio, e a história guarda inumeráveis inquietos que se perderam por ausência de método, de paciência ou de sorte. O que distingue o mago do simples inquieto é a disciplina com que submete o desejo ao exame e a humildade com que aceita que a resposta pode ser diferente da que desejava.
 
-Essa é a verdadeira singularidade da tradição arcana.
-
-O mago não é grandioso porque nasceu acima das demais criaturas.
-
-É grandioso porque, mesmo não tendo nascido acima delas, elevou-se através da busca pelo conhecimento.
-
-Os antigos mestres costumavam afirmar que os humanos não receberam a perfeição porque não precisavam dela. A perfeição não questiona, não busca e não evolui.
-
-A imperfeição é aquilo que permite desejar algo maior.
-
-A pedra permanece pedra.
-
-A chama permanece chama.
-
-Mas o homem contempla aquilo que existe e pergunta aquilo que poderia existir.
-
-E dessa pergunta nasce o mago.
+Nada disso faz do mago um ser superior aos demais, e tomar a singularidade por superioridade é o erro de que a tradição mais desconfia nos seus próprios membros. A grandeza do mago é a de uma tarefa, e não a de uma condição, e uma tarefa pode ser abandonada, mal cumprida ou traída, ao passo que uma condição subsiste. Digo-o sem a menor pretensão de quem a tenha cumprido por inteiro, e com a clareza de quem, depois de tantos anos, ainda se reconhece a meio caminho, o que talvez seja o único testemunho confiável que a tradição exija.
