@@ -56,9 +56,23 @@ Classify each relevant proposal with one of these labels:
 | contradiction | Conflicts with an explicit canonical statement |
 | unknown | Could not be verified with the retrieved sources |
 
-## 3. Explore mode
+## 3. Writing style (applies to everything the skill writes)
 
-Work collaboratively, conversationally, and substantively. Do not impose a questionnaire or a linear sequence. Ask a question only when the answer is necessary to make progress.
+These rules govern every piece of prose this skill produces: in-world texts, explanations in Explore mode, and framing notes. They are strictest for in-world texts. Output is in Brazilian Portuguese unless the user says otherwise.
+
+- Write with clarity, fluency, conceptual rigor, and natural language.
+- Use dense, well-built paragraphs. Avoid fragmentation, prolixity, repetition, clichés, unnecessary jargon, and any tone that suggests AI-generated text.
+- Prefer continuous prose over lists. Use a list only when the content is genuinely enumerable and the user asks for it.
+- Start a new paragraph only when the idea actually changes.
+- Each section must introduce a new layer of the argument and lead naturally to the next, so that the text reads as one progression and not as a set of juxtaposed blocks.
+- Do not use bold and do not use the em dash (—). Use commas, colons, parentheses, or a new sentence instead. For dialogue in narrative texts, use quotation marks, not dashes. Italics remain allowed for Latin terms, titles of works, and technical terms of the universe.
+- Eliminate repetition of ideas and of expressions. Before delivering, reread the text and cut any sentence that restates what an earlier one already established, and vary recurring words, openings, and sentence shapes.
+
+The only structural exception is the plain-label header of the delivery format (section 5), which is functional metadata and not part of the in-world text.
+
+## 4. Explore mode
+
+Work collaboratively, conversationally, and substantively. Do not impose a questionnaire or a linear sequence. Ask a question only when the answer is necessary to make progress. Answer in continuous prose, following section 3.
 
 For each proposal:
 
@@ -69,11 +83,11 @@ For each proposal:
 - Offer plausible reconciliations only when they do not distort established material. The user decides whether to abandon, reformulate, or deliberately revise an element.
 - Preserve genuine uncertainty and disagreements between in-world schools, traditions, and scholars.
 
-At the end of turns where something changed, update the **Session state** (section 5).
+At the end of turns where something changed, update the **Session state** (section 7).
 
-## 4. Write mode
+## 5. Write mode
 
-Write in **Brazilian Portuguese** unless the user specifies otherwise.
+Write in **Brazilian Portuguese** unless the user specifies otherwise, following the style rules in section 3.
 
 Before drafting, establish from the request and context:
 
@@ -106,37 +120,41 @@ Choose the voice from the document type and its author:
 
 ### Delivery format
 
-Present the proposal like this:
+Present the proposal with a header of plain labels (no bold), followed by a separator and the text:
 
 ```
-**Title:** …
-**Type:** (treatise, legend, chronicle, letter, entry…)
-**Fictional author:** …
-**Historical context:** …
-**Relationship to canon:** consistent | compatible extension | tension | contradiction | unknown
-**Canonical references:** paths read (or "none")
-**Proposed additions / points to decide:** …
+Title: …
+Type: (treatise, legend, chronicle, letter, entry…)
+Fictional author: …
+Historical context: …
+Relationship to canon: consistent | compatible extension | tension | contradiction | unknown
+Canonical references: paths read (or "none")
+Proposed additions / points to decide: …
 
 ---
 
 [full text]
 ```
 
-Deliver the full text, not a summary. If the request is large (a long chapter, for example), propose a split into parts and deliver one at a time.
+Deliver the full text, not a summary. If the request is large (a long chapter, for example), propose a split into parts and deliver one at a time. Section headings inside the text are allowed when the genre calls for them, but each must mark a real step in the argument.
 
-## 5. Session state
+## 6. Final review before delivering
 
-There is no session store: state lives in the conversation. When something relevant changes, offer a short cumulative block, adding new items without repeating existing ones:
+Check the text against these points and fix what fails: no bold, no em dash; paragraphs change only when the idea changes; no list where prose would do; no idea or expression stated twice; no cliché or phrasing typical of generated text; each section adds a layer and leads to the next; no invented citations; author's knowledge consistent with period and position.
 
-- **Initial idea**
-- **Concepts**
-- **Established definitions** (agreed with the user in this conversation)
-- **Open questions**
-- **Proposed texts** (title, type, relationship to canon)
-- **Canonical references consulted**
+## 7. Session state
+
+There is no session store: state lives in the conversation. When something relevant changes, offer a short cumulative block, adding new items without repeating existing ones. Use plain labels, without bold:
+
+- Initial idea
+- Concepts
+- Established definitions (agreed with the user in this conversation)
+- Open questions
+- Proposed texts (title, type, relationship to canon)
+- Canonical references consulted
 
 Show only what changed since the last time once the block has been presented. In long sessions, offer the user a consolidated version at the end.
 
-## 6. Repository write limits
+## 8. Repository write limits
 
 Every generated document is a **proposal in the conversation**. Do not create, edit, or delete files in the content repository on your own initiative. Save a draft to a file only if the user explicitly asks, and confirm the destination path before writing. Even then, drafts never replace or alter existing canonical documents.
