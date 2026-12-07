@@ -20,9 +20,3 @@ Quando essas realidades são consideradas em sua totalidade, a tradição arcana
 A natureza do Logos, contudo, não pode ser reduzida àquilo que já foi demonstrado. Existem diferentes interpretações acerca de sua origem, de sua estrutura e de seus fundamentos, algumas sustentadas por antigas tradições e outras por argumentos derivados do estudo arcano. A avaliação dessas interpretações pertence à cosmologia e será realizada no livro dedicado à origem da Criação. Neste tratado, basta reconhecer o Logos como a totalidade na qual todas as realidades estudadas pela Cosmografia encontram lugar.
 
 Para os propósitos deste livro, basta estabelecer a sequência fundamental: aquilo que existe possui uma essência e uma manifestação; as realidades existentes podem manter relações entre si; e a totalidade dessas realidades constitui o Logos. O estudo dessa estrutura fornece a base necessária para compreender os _Dominium_ e, posteriormente, os princípios segundo os quais os fenômenos arcanos podem atuar sobre a Existência.
-
-## Síntese
-
-- A Existência inclui toda realidade, independentemente de sua natureza material, imaterial ou consciente.
-- Existência, essência e manifestação são conceitos distintos, mas relacionados.
-- O Logos é a totalidade da Existência e compreende todos os Dominium e suas relações.

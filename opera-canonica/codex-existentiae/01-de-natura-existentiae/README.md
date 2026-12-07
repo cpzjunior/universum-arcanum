@@ -14,4 +14,3 @@
 - [6. On the Beings of Arcania](06-on-the-beings-of-arcania/README.md)
 - [7. On Destiny and the Veil of Death](07-on-destiny-and-the-veil-of-death/README.md)
 - [Conclusion](conclusion/README.md)
-- [Glossary of Fundamental Concepts](glossary-of-fundamental-concepts/readme.md)

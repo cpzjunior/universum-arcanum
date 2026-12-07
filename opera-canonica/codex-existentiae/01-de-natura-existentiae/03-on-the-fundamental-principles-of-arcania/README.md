@@ -56,10 +56,3 @@ The Inner Flame is neither freedom itself nor a property shared by all conscious
 In arcane practice, this distinction has direct consequences. The greater a mage's ability to alter existing conditions, the greater their understanding of the consequences of their choices must be. Arcane training, therefore, does not consist solely of mastering techniques, but also of developing the judgment necessary to employ them.
 
 The Principle of Responsible Freedom thus establishes that a consciousness capable of choosing may deliberately participate in the transformation of Arcania and must answer for the consequences of its choices to the extent of its ability to understand them. In humanity, this capacity finds its own expression in the Inner Flame, through which humans continually seek to transcend the conditions they have inherited.
-
-## Summary
-
-- Harmony describes the interdependence of phenomena.
-- The Mirror presents a particular form of influence between consciousness and a reference.
-- Transformation and Causality explain how change produces new conditions.
-- Responsible Freedom combines the capacity to choose with accountability for the consequences.

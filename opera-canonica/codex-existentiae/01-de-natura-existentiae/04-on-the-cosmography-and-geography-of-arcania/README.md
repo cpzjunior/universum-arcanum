@@ -150,10 +150,3 @@ The waters of Arcania also harbor complex forms of civilization. Several indepen
 It is equally important to remember that the current distribution of peoples represents only one moment in Arcania's long history. Migrations, wars, natural catastrophes, and environmental transformations have continuously altered the occupation of the continents since the earliest Eras. Geography provides the conditions for civilizations to flourish; it never determines, by itself, the course of their history.
 
 Thus concludes the description of Arcania's physical organization. Having examined the heavens that regulate its cycles, the seas that separate its lands, the continents that sustain its civilizations, and the natural regions that shape the distribution of life, the foundations necessary to understand, in the following books, both the structure of arcane society and the principles through which magic manifests its influence upon Existence have now been established.
-
-## Summary
-
-- Cosmography studies the heavens and celestial bodies; Geography studies the surface and natural formations.
-- Helios, Selene, and Lyra provide Arcania's principal celestial reference points.
-- Chronometry, Oceanus, and Continens are distinct systems of reference.
-- Maps represent available knowledge, not the limits of Creation.

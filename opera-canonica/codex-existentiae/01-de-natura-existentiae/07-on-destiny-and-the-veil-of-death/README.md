@@ -112,10 +112,3 @@ A good mage does not seek to prolong his life out of fear of the end.
 He seeks to understand enough so that, when his flame finally goes out, he may depart without regret.
 
 For a flame is not measured by the time it remains alight, but by the light it leaves upon those who continue walking after it.
-
-## Summary
-
-- Destiny limits and directs possibilities without negating freedom of choice.
-- Linea Fati are observable tendencies, not inevitable sentences.
-- Temporal corrections preserve the continuity of Harmony.
-- Death changes the form of manifestation without providing certainty about every part of the essence that remains.

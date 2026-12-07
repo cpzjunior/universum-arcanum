@@ -78,10 +78,3 @@ Por fim, existem as Passagia Effimera, cuja existência frequentemente não ultr
 Caso singular parece constituir Stygia. Embora suas Passagens não se enquadrem perfeitamente em nenhuma das categorias anteriores, observou-se, desde a Segunda Era, que manifestações atribuídas a esse Dominium tornam-se significativamente mais frequentes durante eclipses envolvendo Helios, Selene ou Lyra. A repetição desse padrão levou diversos estudiosos a suspeitar da existência de um ciclo ainda desconhecido, hipótese que permanece sem demonstração conclusiva.
 
 Convém recordar, entretanto, que toda essa classificação descreve apenas as Passagens atualmente conhecidas. Grande parte de Arcania jamais foi adequadamente explorada, e vastas regiões de seus continentes, oceanos e ilhas permanecem inabitadas ou inacessíveis. Do mesmo modo, pouco ou nada se conhece acerca da maior parte dos Dominium existentes. Não seria prudente supor que a Existência se limite ao reduzido conjunto de Passagens catalogadas pelas academias; ao contrário, tudo indica que aquilo que conhecemos representa apenas uma pequena parcela de uma realidade muito mais vasta do que hoje somos capazes de compreender.
-
-## Síntese
-
-- Manifestatio, Evocatio e Transitus descrevem três formas distintas de contato interdominium.
-- O contato pode alterar percepção, memória e a integridade das realidades envolvidas.
-- Apenas oito Dominium são atualmente considerados suficientemente demonstrados pelas academias.
-- Passagens naturais podem ser constantes, cíclicas, errantes ou efêmeras.

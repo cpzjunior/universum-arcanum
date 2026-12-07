@@ -94,10 +94,3 @@ In this context, prudence serves a methodological purpose. An investigator who t
 For this reason, cosmographic study requires two complementary dispositions. Curiosity drives investigation and allows new phenomena to be incorporated into arcane knowledge. Prudence determines how far the evidence permits one to advance and prevents the unknown from being filled with mere conviction. Neither is sufficient on its own. The former, without the latter, leads to reckless speculation; the latter, without the former, transforms science into the mere preservation of knowledge already acquired.
 
 The purpose of Arcane Cosmography is not to establish a definitive description of all Dominium, but to construct methods sufficiently precise to classify and investigate them, and to revise knowledge concerning them as new evidence becomes available. Each answer obtained expands the body of what can be asserted with confidence and, simultaneously, defines with greater precision what remains unknown. It is in this distinction between established knowledge and knowledge yet to be attained that lies the usefulness of cosmographic investigation for the study of Existence and, subsequently, for understanding the arcane arts.
-
-## Summary
-
-- Dominium are self-contained manifestations of Existence, not merely worlds separated by distance.
-- Ontological classification distinguishes Dominium Mortalis from Dominium Immortalis.
-- Philosophical classification identifies Superioris, Inferioris, or Equilibris tendencies.
-- Every conclusion concerning another Dominium must remain limited by the available evidence.

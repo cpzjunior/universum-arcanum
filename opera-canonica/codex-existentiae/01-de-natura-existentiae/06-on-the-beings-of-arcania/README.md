@@ -166,10 +166,3 @@ Flame remains flame.
 But man contemplates what exists and asks what could exist.
 
 And from that question, the mage is born.
-
-## Summary
-
-- Existence, consciousness, and power are not equivalent.
-- Magical beings possess a natural affinity with magic; non-magical beings do not.
-- Understanding and responsibility distinguish a mage from mere magical manifestation.
-- The Inner Flame represents human restlessness directed toward knowledge and transformation.
