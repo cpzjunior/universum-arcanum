@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 5. On the Relations between Arcania and the Other Dominium
+# 7. On the Relations between Arcania and the Other Dominium
 
 No study of Existence can be limited to Arcania. Since the earliest Eras, the academies have recorded manifestations originating from other Dominium, some so subtle that only careful investigation could distinguish them, others intense enough to alter the course of the history of entire kingdoms. To ignore them would be to reduce Existence to the small portion immediately accessible to us, and it would also be convenient, which explains why so many scholars, in every Era, have yielded to the temptation. What we call natural is merely what familiarity has made commonplace to us, and Existence has no obligation whatsoever to remain within the bounds of what is familiar to us.
 
@@ -15,7 +15,7 @@ The Dominium Immortalis Inferioris display the opposite behavior. Their inhabita
 
 The ancient masters say that a mage's greatest protection has never been their power, but their prudence. Knowing other Dominium is one of the great achievements of magic, and forgetting that they belong to realities far older than ours remains one of the quickest paths to ruin. Before examining the peoples and entities that inhabit these worlds, it is worth understanding how contact may occur and what limitations accompany any attempt to cross the boundaries of one's own Existence.
 
-## 5.1. On the Forms of Contact between Dominium
+## 7.1. On the Forms of Contact between Dominium
 
 Contrary to what many popular accounts suggest, communication between Dominium is a rare occurrence, surrounded by limitations. Existence tends to preserve the integrity of each reality, which, as we have seen, has its own laws, structure, and history, such that every interaction requires exceptional circumstances or magic of great complexity. For this reason, almost all the knowledge preserved in the academies today derives from a handful of well-documented contacts, scattered across many Eras. This rarity has an epistemological consequence worth recording: what we know of the other Dominium comes from the contacts that occurred, those that were recorded, and those that survived the preservation of the archives, and no one knows what portion of the actual whole this remnant represents.
 
@@ -33,7 +33,7 @@ All contact, moreover, produces reciprocal influence. Even brief interaction bet
 
 Having established the forms through which Dominium may relate to one another, we can examine those whose existence has been consistently demonstrated over the course of the Eras. I remind the reader, however, that every classification in this treatise is limited to the records currently accepted by the academies and should not be taken as a complete description of Existence.
 
-## 5.2. On the Known Dominium
+## 7.2. On the Known Dominium
 
 Ancient accounts mention countless Dominium, but the academies recognize only eight as sufficiently demonstrated: Arcania, Faeris, Ersetu, Aetheris, Cristalis, Nereia, Erebos, and Stygia. Others probably exist, and prudence requires that a mage distinguish what has been observed from what remains in the realm of conjecture. The number, incidentally, says as much about our ability to verify as it does about the extent of what remains to be verified.
 
@@ -55,7 +55,7 @@ Even more unsettling is Stygia. Although also classified as a Dominium Immortali
 
 These eight Dominium constitute the set currently recognized by the academies. Two are Mortalis, Arcania and Ersetu, and the remaining ones are Immortalis, divided among Superioris, Equilibris, and Inferioris. Knowing of their existence is one of the great advances of magic, and forgetting that all are inhabited by entities whose age, power, and knowledge incomparably exceed those of mortals remains one of the most frequent causes of ruin among those who seek contact without due prudence.
 
-## 5.3. On the Passages between Dominium
+## 7.3. On the Passages between Dominium
 
 The forms of contact described above do not, by themselves, explain how the Dominium came to know one another. Long before mortals mastered the arts required for an _Evocatio_ or learned to sustain a _Transitus_, there were already records of travelers, creatures, and artifacts originating from other realities. The origin of these encounters lies in the so-called Passages, natural phenomena through which the Veil of Existence, for reasons still unknown, temporarily becomes permeable.
 

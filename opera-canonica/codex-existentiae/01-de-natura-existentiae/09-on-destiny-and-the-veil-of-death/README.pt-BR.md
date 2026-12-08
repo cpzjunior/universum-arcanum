@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 7. Do Destino e do Véu da Morte
+# 9. Do Destino e do Véu da Morte
 
 Poucos mistérios estudados pelos filósofos e arcanos revelam tanto sobre a natureza da Existência quanto os que se referem ao destino e à morte. À primeira vista tratam de extremos opostos, pois o destino pertence ao que ainda não ocorreu, e a morte, ao que já terminou. Para os estudiosos da Harmonia, porém, ambos são momentos de um mesmo princípio, o fluxo contínuo pelo qual a Existência se manifesta, e é nele que convém começar, porque quem pensa um dos dois sem o outro raciocina sobre metade do problema. Um ser que não tivesse futuro não conheceria o destino, e um ser que não tivesse fim não conheceria a morte, de modo que ambos nomeiam, de lados diferentes, o fato de que a existência dos seres mortais tem forma, direção e termo.
 
@@ -11,7 +11,7 @@ Daí decorre que o destino não pode ser entendido como sequência inevitável d
 
 Uma criatura pode escolher inúmeros caminhos. Pode dedicar a vida à guerra ou ao conhecimento, à construção ou à destruição, ao isolamento ou ao convívio, e essas escolhas são reais e têm consequências verdadeiras. Nenhuma, contudo, ocorre fora das margens que definem o que a criatura é, e o leitor que recordar o primeiro capítulo reconhecerá nelas a essência, ao passo que o curso, com as suas curvas e os seus desvios, corresponde à manifestação. A essência não escolhe o caminho, mas fixa o que o caminho pode ser para aquele ser, e um rio não se faz mar por mais que o deseje, ainda que possa correr por mil leitos antes de chegar a ele. O rio permite movimento, e não deixa por isso de ser um rio. Registro com algum desconforto a objeção de que, se as margens são a essência e a essência é aquilo que a criatura é, a liberdade se reduziria à variação dentro de um quadro que ela não escolheu. A objeção é séria, e a resposta que as escolas lhe dão, de que a liberdade é a capacidade de percorrer o quadro de modos diversos e não a de o abandonar, parece-me suficiente, ainda que não definitiva.
 
-## 7.1. Das Linhas de Possibilidade
+## 9.1. Das Linhas de Possibilidade
 
 Desse princípio nasceu o estudo das chamadas _Linea Fati_, as Linhas do Destino. Os primeiros estudiosos que investigaram o tempo e a previsão dos acontecimentos acreditavam, com frequência, que o futuro existia como realidade única à espera de ser descoberta. Com o avanço das escolas arcanas a interpretação foi abandonada, porque não conseguia explicar a diversidade das escolhas nem as mudanças que a vontade dos seres provoca. O futuro não é pedra escondida sob a superfície do rio, mas o conjunto de caminhos que podem surgir à medida que a corrente avança.
 
@@ -21,7 +21,7 @@ Isso levanta uma dificuldade que a tradição conhece há muito. A profecia, ao 
 
 O conhecimento do destino não elimina a escolha: torna-a mais consciente. É nisto que reside uma das maiores diferenças entre o sábio e o ignorante. O ignorante julga-se livre porque desconhece as forças que influenciam o seu caminho, e a sua liberdade é, portanto, a de quem escolhe sem saber entre o quê. O sábio compreende as margens do rio e, por isso mesmo, aprende a navegá-lo melhor, e a sua liberdade é a de quem conhece o quadro e age dentro dele com intenção. Reconheço, não sem alguma vaidade, ter passado a maior parte da vida a ensinar esta distinção, e ter visto poucos aprendizes assimilá-la antes de a viverem.
 
-## 7.2. Da Harmonia entre Liberdade e Destino
+## 9.2. Da Harmonia entre Liberdade e Destino
 
 Durante séculos os filósofos perguntaram como pode haver liberdade se a criação tem direção própria. As duas grandes tradições respondem de modos diversos, e é instrutivo observar em que ponto divergem e em que ponto concordam.
 
@@ -29,7 +29,7 @@ Os Filhos do Criador afirmam que a liberdade é uma das mais altas expressões d
 
 A compreensão partilhada converteu-se numa das bases da filosofia arcana: quem desconhece as leis da Existência é conduzido por elas, e quem as compreende aprende a mover-se dentro delas. A distinção explica por que o estudo da magia nunca foi visto como mera aquisição de poder. Conhecer a realidade é conhecer as condições que permitem à vontade manifestar-se, e uma vontade que ignora essas condições é uma vontade que se exerce às cegas, ainda que o pareça ao seu possuidor. O capítulo terceiro disse que a responsabilidade cresce com o entendimento, e este capítulo acrescenta o seu correlato: a liberdade, no sentido que importa ao mago, cresce com o mesmo entendimento, de modo que saber mais é, ao mesmo tempo, poder escolher melhor e responder mais.
 
-## 7.3. Dos Paradoxos Temporais
+## 9.3. Dos Paradoxos Temporais
 
 A doutrina do Rio da Existência oferece também a explicação mais aceita para os paradoxos do tempo. Em períodos antigos, muitos estudiosos acreditaram que qualquer alteração no passado destruiria necessariamente a continuidade da realidade, e a ideia partia de uma representação do tempo como linha única e rígida. Os estudos cronológicos das escolas mostraram, porém, que o tempo participa da mesma natureza dinâmica que os demais aspectos da Existência. Convém recordar o que a Cronometria estabeleceu: o tempo pertence à própria Existência, e os calendários, ao engenho dos homens. Aquilo que se mede com os astros é o ritmo do tempo, e não o tempo em si, e é lícito supor que, sob o ritmo, haja uma natureza que os instrumentos não alcançam.
 
@@ -37,7 +37,7 @@ Esse tempo é uma corrente dentro do grande rio. Uma intervenção temporal não
 
 A doutrina deixa questões abertas, e não seria honesto calá-las. Se o viajante cria nova corrente dentro do rio, a pergunta é o que sucede à anterior, se persiste, se se desfaz ou se simplesmente deixa de ser a que importa. As escolas não concordam, e os registros que poderiam decidir a matéria são escassos e de difícil verificação, pois dependem de testemunhos de quem alterou aquilo que o testemunho deveria preservar. Outra dificuldade diz respeito à identidade: se o passado foi alterado, é lícito dizer que alguma vez foi diferente, ou apenas que há agora um passado novo que se julga continuação do antigo? Inclino-me a pensar que a pergunta, tal como está posta, supõe um observador externo que compare as duas versões, e é justamente ele que a Existência não oferece. Com isto não pretendo resolver o problema, apenas advertir que muito do que se disputa na matéria nasce de formulações que supõem uma posição que ninguém ocupa. O viajante temporal não destrói o rio, e apenas cria uma nova corrente dentro dele, o que já é bastante, e talvez seja mais do que a ele próprio parece.
 
-## 7.4. Do Véu da Morte
+## 9.4. Do Véu da Morte
 
 Se o nascimento representa a entrada de uma manifestação no fluxo da Existência, a morte representa a sua transformação. Para os sentidos mortais, a morte parece ser o desaparecimento de um ser, mas para o estudo arcano é antes uma mudança de estado: a forma pela qual a criatura se manifestava deixa de existir, e daí não se segue que tudo o que a constituía tenha deixado de ser. A distinção é a que o primeiro capítulo estabeleceu entre essência e manifestação, e aplica-se aqui com toda a sua dureza, pois a manifestação é o que vemos desaparecer, e a essência, por definição, nunca foi vista. Segue-se que a morte, tal como a observamos, nos diz muito sobre o que cessa e quase nada sobre o que, se algo, permanece.
 
@@ -49,7 +49,7 @@ Há ainda quem defenda uma terceira possibilidade: a de que algumas consciência
 
 Repare-se que as três doutrinas, tão distintas, partilham um traço que não é de menor monta: nenhuma dispõe de evidência que um estudioso independente possa verificar. Ninguém regressou do Véu com testemunho que as academias aceitassem sem reserva, e os relatos de aparições, os únicos a que a investigação poderia recorrer, vêm de quem tem razões afetivas para os interpretar de certo modo. A Arquimaga Evelith Sarn, nas _Meditações sobre o Véu_, observou que “a morte é o único tema em que todos os doutos afirmam e nenhum viu”. Não creio que a frase seja injusta, e peço que o leitor a tenha presente sempre que alguém lhe exponha com demasiada segurança o que sucede depois. Registro, por honestidade, uma lacuna das duas primeiras doutrinas, a de que falam dos Dominium Superioris e Inferioris e silenciam sobre os Equilibris e os Mortalis, o que não se explica por descuido, mas talvez por não haver quem se atreva a afirmar o que os outros dois não ousam. Atribuo-lhes o benefício da dúvida, e não o da resposta.
 
-## 7.5. Da Chama que Permanece
+## 9.5. Da Chama que Permanece
 
 Apesar das divergências, as tradições concordam num princípio fundamental, a importância da vida antes da travessia do Véu. Quem quer que seja o juiz, ou não haja nenhum, o que se fez antes é o que existe para ser considerado, e a doutrina que fizesse da vida mero preâmbulo acabaria por esvaziá-la. Para o mago, a compreensão tem significado ainda maior. A Chama Interior é o que impulsiona a busca, o aperfeiçoamento e a transformação, e conduz o estudioso através de incontáveis anos de pesquisa, de erros e de descobertas, mantendo viva a vontade de compreender o que permanece oculto.
 

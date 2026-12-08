@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 2. Dos Dominium da Existência
+# 4. Dos Dominium da Existência
 
 Fixado que o Logos é a totalidade da Existência e que a Harmonia estabelece relações entre as suas partes, resta perguntar como essa totalidade se articula. O primeiro equívoco a abandonar é o de supor toda a Criação reunida num único mundo, sob uma única estrutura espacial. A palavra "mundo", no uso comum, mede a extensão do que alguém é capaz de contemplar, e por isso cresce com o observador: a criatura que nunca deixou a sua terra chama mundo ao que enxerga dela, e o viajante que cruza mares e montanhas apenas dilata a definição para abarcar novos territórios sob o mesmo céu. Em ambos os casos, o limite do mundo é o limite da percepção, o que o torna uma medida de quem conhece e não do que há para conhecer. Basta à vida cotidiana, mas a investigação cosmográfica não pode contentar-se com ela.
 
@@ -11,7 +11,7 @@ O termo vem das antigas línguas arcanas e costuma ser traduzido, com alguma fol
 
 À Cosmografia Arcana incumbe distinguir esses domínios, estudar as suas relações com a totalidade e estabelecer critérios para classificá-los, etapa sem a qual nenhuma investigação posterior da Criação se sustenta. Antes de perguntar de onde vem a Criação ou segundo que princípios se organiza, o estudioso precisa admitir que o seu mundo é uma das formas que a Existência assume, e que ela não se esgota nele.
 
-## 2.1. Da Origem dos Dominium
+## 4.1. Da Origem dos Dominium
 
 As tradições mais antigas divergem quanto às causas e à natureza do Grande Cisma, mas concordam quanto à sua importância para a estrutura atual da Criação. Segundo os registros preservados pelas escolas arcanas, a Existência apresentava antes dele uma integração muito maior do que a hoje observada. Depois do Cisma, a continuidade cedeu lugar à multiplicidade de Dominium, cada qual desenvolvendo a sua história, as suas criaturas e as suas formas de manifestar a Harmonia.
 
@@ -23,7 +23,7 @@ Alguns estudiosos defenderam, ao longo das Eras, que tal multiplicidade seria ap
 
 A classificação nunca teve por fim satisfazer a curiosidade dos eruditos. Conhecer a natureza de um Dominium é condição para saber sob que cuidados se podem estudar as suas criaturas, os seus fenômenos e as suas leis, e o mago que ignora essas características antes de contatar outro domínio age com a imprudência do navegador que se faz ao mar sem conhecer ventos, correntes ou perigos de rota. A Ordem Arcana consumiu séculos na elaboração de uma classificação que descrevesse os Dominium conhecidos sem recorrer a conjecturas supérfluas. As escolas empregam terminologias próprias, mas a maior parte dos cosmógrafos aceita dois critérios: a natureza das entidades estabelecidas em cada Dominium e a orientação que essas entidades imprimem à relação do domínio com a Criação. Sobre eles repousa a classificação cosmográfica moderna.
 
-## 2.2. Da Classificação Ontológica dos Dominium
+## 4.2. Da Classificação Ontológica dos Dominium
 
 O primeiro critério procura determinar se há em um Dominium alguma entidade cuja natureza ultrapasse a condição mortal. Aplica-se antes de qualquer outro porque a presença de tal entidade produz consequências históricas e arcanas que não se avaliam pelos parâmetros usados para sociedades e criaturas mortais.
 
@@ -41,7 +41,7 @@ A categoria de um Dominium não muda quando uma entidade o atravessa. Emissário
 
 A simplicidade do critério não lhe diminui a utilidade. Antes de investigar os povos, as tradições ou as instituições de um Dominium desconhecido, o cosmógrafo precisa saber se ali há alguma entidade cuja natureza exija métodos diversos dos aplicados a sociedades exclusivamente mortais.
 
-## 2.3. Da Classificação Filosófica dos Dominium
+## 4.3. Da Classificação Filosófica dos Dominium
 
 Enquanto a classificação ontológica indaga a natureza das entidades estabelecidas num Dominium, a filosófica procura compreender a orientação que essas entidades imprimem à relação do domínio com a Criação. Não mede poder, riqueza ou desenvolvimento civilizacional. Identifica a disposição que, entre as entidades capazes de exercer influência duradoura sobre a história local, se torna predominante ao longo das Eras.
 
@@ -55,7 +55,7 @@ Entre as duas está _Equilibris_, termo que não designa necessariamente paz e t
 
 A classificação filosófica pressupõe, enfim, a ontológica. Só um Dominium onde exista ao menos uma entidade imortal pode ser avaliado segundo a orientação que tal condição imprime à sua história, e os _Dominium Mortalis_ ficam, por isso, fora dela: a ausência de imortais impede que lhes sejam atribuídos, nos termos da Cosmografia, um _Superioris_, um _Inferioris_ ou um _Equilibris_. Daí não se segue que os seus povos sejam moralmente neutros, nem que as suas sociedades careçam de tendências de cooperação, dominação ou conflito. Segue-se apenas que tais tendências não satisfazem o critério desta classificação, o que é um limite do instrumento e não um juízo sobre aqueles a quem ele não se aplica.
 
-## 2.4. Da Comunicação entre os Dominium
+## 4.4. Da Comunicação entre os Dominium
 
 Se a Cosmografia se restringisse a descrever os Dominium, o seu proveito para as artes arcanas seria muito reduzido. Desde os primeiros registros das grandes academias, os magos quiseram saber não apenas que esses domínios existem, mas em que condições se pode contatá-los e transpor as suas fronteiras.
 
@@ -69,7 +69,7 @@ A classificação ontológica não remove essa incerteza. Saber que um Dominium 
 
 Daí que essa investigação peça procedimentos mais severos do que os aplicados ao estudo de sociedades já conhecidas. Antes de estabelecer relações duradouras, o investigador deve verificar a estabilidade da conexão, identificar os riscos da travessia, registrar as características do ambiente encontrado e separar o que foi observado do que chegou por testemunho ou tradição. A cautela deve crescer na razão inversa do conhecimento disponível sobre o domínio de destino, e quanto menos se sabe, mais devagar se deve interpretar.
 
-## 2.5. Da Investigação Cosmográfica
+## 4.5. Da Investigação Cosmográfica
 
 Tudo o que este capítulo expõe resulta de observações acumuladas por incontáveis gerações de estudiosos. Nenhuma das classificações apresentadas nasceu da especulação solitária de um filósofo ou da autoridade de uma só escola: foram construídas pela comparação de relatos, pela investigação de fenômenos recorrentes e pelo exame dos poucos Dominium que puderam ser observados com segurança. A Cosmografia Arcana é, pois, uma disciplina de observação e de comparação sistemática, e é desse fundamento que lhe vem tanto a força quanto o limite.
 

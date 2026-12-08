@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 5. Das Relações entre Arcania e os Demais Dominium
+# 7. Das Relações entre Arcania e os Demais Dominium
 
 Nenhum estudo da Existência pode limitar-se a Arcania. Desde as primeiras Eras, as academias registram manifestações vindas de outros Dominium, algumas tão discretas que só uma investigação cuidadosa as distinguiu, outras bastante intensas para alterar o curso da história de reinos inteiros. Ignorá-las seria reduzir a Existência à pequena parcela que nos é imediatamente acessível, e seria também confortável, o que explica que tantos estudiosos, em todas as Eras, tenham cedido à tentação. O que chamamos de natural é apenas o que nos tornou familiar a convivência, e a Existência não tem o menor compromisso de se manter dentro dos limites do que nos é familiar.
 
@@ -15,7 +15,7 @@ Os Dominium Immortalis Inferioris mostram comportamento oposto. Os seus habitant
 
 Dizem os antigos mestres que a maior proteção de um mago nunca foi o seu poder, mas a sua prudência. Conhecer outros Dominium é uma das grandes realizações da magia, e esquecer que eles pertencem a realidades muito mais antigas do que a nossa continua a ser uma das formas mais rápidas de ruína. Antes de examinarmos os povos e as entidades que habitam esses mundos, convém compreender de que maneira o contato pode ocorrer e quais limitações acompanham qualquer tentativa de transpor as fronteiras da própria Existência.
 
-## 5.1. Das Formas de Contato entre os Dominium
+## 7.1. Das Formas de Contato entre os Dominium
 
 Ao contrário do que sugerem muitas narrativas populares, a comunicação entre Dominium é acontecimento raro e cercado de limitações. A Existência tende a preservar a integridade de cada realidade, que, como se viu, possui leis, estrutura e história próprias, de modo que toda interação exige circunstâncias excepcionais ou magia de elevada complexidade. Por isso quase todo o conhecimento hoje preservado nas academias resulta de poucos contatos bem documentados, espalhados ao longo de muitas Eras. A raridade tem consequência epistemológica que convém registrar: o que sabemos dos outros Dominium provém dos contatos que ocorreram, dos que foram registrados e dos que sobreviveram à guarda dos arquivos, e ninguém sabe que parte do conjunto real esse resíduo representa.
 
@@ -33,7 +33,7 @@ Todo contato, além disso, produz influência recíproca. Mesmo breve, a intera�
 
 Conhecidas as formas pelas quais os Dominium podem relacionar-se, é possível examinar aqueles cuja existência se demonstrou de modo consistente ao longo das Eras. Lembro, no entanto, que toda classificação deste tratado se limita aos registros atualmente aceitos pelas academias e não deve ser tomada por descrição completa da Existência.
 
-## 5.2. Dos Dominium Conhecidos
+## 7.2. Dos Dominium Conhecidos
 
 Antigos relatos mencionam inúmeros Dominium, mas as academias reconhecem como suficientemente demonstrados apenas oito: Arcania, Faeris, Ersetu, Aetheris, Cristalis, Nereia, Erebos e Stygia. É provável que outros existam, e a prudência exige que o mago diferencie o que foi observado do que se mantém no campo da conjectura. O número, aliás, diz tanto da nossa capacidade de verificar quanto da extensão do que há por verificar.
 
@@ -55,7 +55,7 @@ Ainda mais inquietante é Stygia. Embora também classificado como Dominium Immo
 
 Esses oito Dominium constituem o conjunto hoje reconhecido pelas academias. Dois são Mortalis, Arcania e Ersetu, e os restantes são Immortalis, repartidos entre Superioris, Equilibris e Inferioris. Conhecer a sua existência é um dos grandes avanços da magia, e esquecer que todos são habitados por entidades cuja antiguidade, poder e conhecimento excedem incomparavelmente os dos mortais continua a ser uma das causas mais frequentes da ruína dos que buscam contato sem a devida prudência.
 
-## 5.3. Das Passagens entre os Dominium
+## 7.3. Das Passagens entre os Dominium
 
 As formas de contato anteriormente descritas não explicam, por si sós, como os Dominium vieram a conhecer-se. Muito antes de os mortais dominarem as artes exigidas por uma _Evocatio_ ou de saberem sustentar um _Transitus_, já havia registros de viajantes, criaturas e artefatos vindos de outras realidades. A origem desses encontros está nas chamadas Passagens, fenômenos naturais pelos quais o Véu da Existência, por razões ainda desconhecidas, se torna temporariamente permeável.
 

@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 6. Dos Seres de Arcania
+# 8. Dos Seres de Arcania
 
 A compreensão da Existência conduz, mais cedo ou mais tarde, ao estudo dos que nela habitam. Um Dominium não se define apenas pelas leis que governam a sua matéria, pelos ciclos dos seus astros ou pelos princípios que lhe sustentam a realidade: define-se também pelas criaturas em que essa realidade encontra manifestação, e que são, em última análise, o único modo pelo qual ela se dá a conhecer a si mesma. Um mundo sem ninguém que o interrogasse existiria, mas permaneceria sem testemunha, e tudo o que os capítulos anteriores estabeleceram teria permanecido sem quem o formulasse.
 
@@ -9,7 +9,7 @@ Arcania é um Dominium de incontável diversidade. Desde as primeiras Eras surgi
 
 Para responder-lhes, as escolas arcanas elaboraram diversas classificações dos habitantes de Arcania. Divergem em muitos pontos, mas todas reconhecem uma distinção essencial: a que separa os seres cuja existência tem afinidade natural com a magia daqueles que, pelo conhecimento, aprendem a interagir conscientemente com ela. Este capítulo percorre essa distinção e as consequências que dela decorrem, e advirto desde já que a segunda categoria é menor que a primeira, porque o conhecimento custa mais do que a natureza concede.
 
-## 6.1. Dos Graus da Existência
+## 8.1. Dos Graus da Existência
 
 Antes de examinar a relação dos seres com a magia, é preciso reconhecer que existência, consciência e poder não se equivalem. Um ser pode existir sem ter consciência da própria existência, pode ter consciência sem grande poder, e pode ter grande poder sem compreender a natureza daquilo que manifesta. Tomar uma dessas coisas pela outra é o erro mais antigo da classificação dos viventes, e o mais difícil de extirpar, porque a aparência do poder impressiona e a posse da consciência passa despercebida.
 
@@ -19,7 +19,7 @@ Os graus não formam, com efeito, uma escala de superioridade. A complexidade de
 
 O ponto de que os mestres não abrem mão está noutro lugar. Para os estudiosos arcanos, a verdadeira distinção entre os seres não reside apenas no que são capazes de fazer, mas no que são capazes de compreender. A primeira capacidade mede o que um ser pode na ordem das coisas, e a segunda, o que ele pode perante a própria ordem, e é esta que o capítulo terceiro tornou decisiva, quando fez a responsabilidade crescer com o entendimento. Quem mais compreende mais responde, e um ser que nada compreende, por maior que seja a sua força, não responde por nada, o que é, por paradoxal que pareça, uma forma de inocência.
 
-## 6.2. Dos Seres Mágicos e Não Mágicos
+## 8.2. Dos Seres Mágicos e Não Mágicos
 
 A classificação mais importante para o estudo arcano divide os seres conforme a sua relação natural com a magia. Chamam-se mágicos aqueles cuja essência tem afinidade espontânea com os princípios arcanos, de modo que a magia não é neles conhecimento adquirido, mas parte integrante da própria manifestação. Podem ser de naturezas extremamente diversas: alguns têm corpos adaptados às forças arcanas, outros trazem na essência a influência direta de certos princípios da Harmonia, e há os que parecem existir como expressões vivas de forças que, para os mortais, permanecem abstratas.
 
@@ -29,7 +29,7 @@ A afinidade, entretanto, não é compreensão, e esta é considerada uma das pri
 
 Os seres não mágicos, por seu turno, não carecem de importância nem de capacidade: a sua existência apenas não depende de afinidade natural com os princípios arcanos. Muitos dos maiores feitos da história mortal foram obra de quem nada possuía de mágico e transformou o mundo pela inteligência, pelo esforço e pela organização, e quem desdenha esses feitos por não terem passado pela magia esquece que as academias, as cidades e as rotas de comércio, em que a própria magia se ensina e se difunde, são obra de gente que não a possuía. Entre todos os seres conhecidos de Arcania, poucos, contudo, desenvolveram com a magia uma relação tão singular quanto os humanos, e a eles voltaremos depois de percorrer os outros povos.
 
-## 6.3. Dos Povos Mortais
+## 8.3. Dos Povos Mortais
 
 Os povos mortais representam interpretações diversas da Harmonia, e cada raça preserva uma maneira própria de compreender a criação, o que lhe permite revelar aspectos que nenhuma tradição isolada alcançaria. O que se diz a seguir descreve tendências de tradições, e não essências de raças, e convém lê-lo com a cautela que o quarto capítulo ensinou: a adaptação ao ambiente e o curso das Eras moldam os povos mais do que qualquer natureza inalterável, e em todos eles há indivíduos que contrariam o que deles se afirma. Odalys Thorne, em _Dos Povos e das suas Sabedorias_, escreveu que “nenhum povo é uma ideia, e quem o descreve como tal já o tem por abstração”, e creio que a observação poderia figurar à entrada de todas as academias que se ocupam de etnografia.
 
@@ -37,7 +37,7 @@ Os elfos mantêm uma relação profunda com a memória das eras antigas. A sua s
 
 Os humanos têm uma característica que os distingue dos demais. Não receberam a maior longevidade, nem a maior afinidade natural com a magia, nem a maior força física. Receberam algo aparentemente mais simples, a inquietação, a que já demos o nome de Chama Interior. É natural perguntar por que seria a inquietação um dom e não uma carência, e a resposta de alguns mestres, que registro como interpretação e não como doutrina, é que ela é as duas coisas, pois só se inquieta quem sente falta de algo, e só procura quem não se dá por satisfeito. Os povos mais bem dotados pela natureza receberam menos razões para duvidar do que receberam, e os humanos, menos dotados, fizeram da dúvida o seu instrumento. Não afirmo que seja assim. Observo apenas que a hipótese concorda com o que a história dos homens mostra, e que nenhuma outra me pareceu explicá-lo melhor.
 
-## 6.4. Dos Magos e da Chama Interior
+## 8.4. Dos Magos e da Chama Interior
 
 O maior erro dos iniciantes é confundir manifestação mágica com compreensão arcana. Muitos seres produzem fenômenos que os mortais reconhecem como magia: criaturas antigas, espíritos e entidades arcanas alteram a realidade de modos que excedem o de qualquer homem comum. Possuir poder, contudo, não é compreender o poder. O fogo consome sem conhecer a natureza da chama, o rio percorre o seu leito sem compreender a água, e muitos seres mágicos exprimem aspectos da Harmonia sem nunca contemplar os princípios que tornam possível a sua existência. Todos obedecem à lei e nenhum a conhece, e a obediência sem conhecimento é a condição de tudo o que existe sem o ter pedido.
 
@@ -47,7 +47,7 @@ A Chama Interior é o princípio que leva os homens a ultrapassar o que recebera
 
 Por isso os grandes mestres afirmam que a diferença entre uma criatura mágica e um mago não está apenas na capacidade de alterar a realidade, mas na de compreender as leis que permitem a alteração. O dragão domina o fogo porque a sua essência pertence à chama, e o mago domina-o porque estudou o que faz a chama existir. O primeiro tem o fogo, e o segundo conhece-o, e a diferença entre ter e conhecer é, em última análise, a que separa o dom do ofício.
 
-## 6.5. Dos Caminhos da Chama Interior
+## 8.5. Dos Caminhos da Chama Interior
 
 A presença da Chama Interior não significa que todo humano esteja destinado ao caminho arcano. A inquietação humana manifesta-se de diversos modos: alguns dedicam a vida à construção de impérios, outros à arte, à exploração, à ciência ou ao aperfeiçoamento das sociedades, e todos esses caminhos nascem da mesma chama. Seria injusto fazer da magia a única expressão legítima da inquietude, e a tradição arcana jamais o sustentou.
 
@@ -55,7 +55,7 @@ Sustenta, no entanto, que nenhuma manifestação da Chama Interior se aproxima m
 
 Tornar-se mago nunca foi, portanto, aprender uma técnica. É aceitar a responsabilidade de estudar o que poucos seres têm capacidade de perceber, e essa responsabilidade, como se viu, cresce com o saber, de modo que o mago se obriga mais a cada passo que dá em direção à compreensão. A magia não pertence aos magos porque eles a possuem, mas os magos pertencem à magia porque escolheram compreendê-la. A inversão não é retórica. Ninguém é dono da verdade que estuda, e o estudioso que se imagina proprietário do que investiga já deixou de o investigar, ao passo que quem se sabe pertencente ao que estuda mantém o respeito e a vigilância que a investigação exige.
 
-## 6.6. Das Criaturas Arcanas
+## 8.6. Das Criaturas Arcanas
 
 Além dos povos mortais, Arcania abriga inúmeras criaturas cuja existência desafia as classificações comuns, que as escolas conhecem como _Creatura Arcana_. Algumas surgiram naturalmente, pela manifestação de princípios mágicos, outras foram criadas por poderes antigos ou por artes esquecidas das primeiras Eras, e outras ainda parecem trazer na essência fragmentos de forças tão antigas quanto os fundamentos da criação. Dragões, espíritos, seres feéricos, entidades elementais e muitas outras pertencem a esta categoria. Convém recordar que, tratando-se de Arcania, que é Dominium Mortalis, nenhuma delas é imortal, por maior que seja a longevidade ou o poder. A grandeza que as distingue é de grau e de espécie na ordem dos mortais, e não de condição, e quem a atribui a uma natureza imortal erra pelas razões que o segundo capítulo indicou.
 
@@ -63,7 +63,7 @@ Também entre elas há uma diferença fundamental. Algumas possuem inteligência
 
 Disto decorre uma dificuldade moral que as escolas não resolveram por inteiro. Se a responsabilidade cresce com a compreensão, e se muitas criaturas arcanas agem por natureza e não por deliberação, não é claro que as devamos julgar pelos mesmos critérios com que julgamos os homens, e a questão complica-se quando uma delas é, ao mesmo tempo, perigosa e inocente. Os mestres tendem a recomendar que se proteja de quem pode causar dano sem o imputar a quem não o escolheu, e a mim parece-me a posição mais razoável, embora saiba que a prática raramente a respeita, sobretudo nas regiões onde a sobrevivência dos povos depende de decidir depressa.
 
-## 6.7. Da Singularidade do Mago
+## 8.7. Da Singularidade do Mago
 
 Entre todas as formas de existência encontradas em Arcania, poucas apresentam contradição tão extraordinária quanto o mago. Nasce de uma criatura breve e limitada, sujeita ao tempo e à fragilidade dos mortais, e consegue, pelo estudo, pela disciplina e pela vontade, alcançar compreensão sobre forças que pertencem aos fundamentos da criação. É nisto que reside a verdadeira singularidade da tradição arcana: o mago não é grandioso por ter nascido acima das outras criaturas, e sim porque, não tendo nascido acima delas, se elevou pela busca do conhecimento.
 

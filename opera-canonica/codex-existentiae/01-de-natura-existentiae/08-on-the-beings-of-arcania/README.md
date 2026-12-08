@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 6. On the Beings of Arcania
+# 8. On the Beings of Arcania
 
 The understanding of Existence leads, sooner or later, to the study of those who inhabit it. A Dominium is not defined solely by the laws governing its matter, the cycles of its celestial bodies, or the principles that sustain its reality: it is also defined by the creatures in which that reality finds expression, and which are, ultimately, the only means through which it comes to know itself. A world without anyone to question it would exist, but would remain without witness, and everything established in the previous chapters would have remained without anyone to formulate it.
 
@@ -9,7 +9,7 @@ Arcania is a Dominium of incalculable diversity. Since the earliest Eras, countl
 
 To answer these questions, the arcane schools developed various classifications of the inhabitants of Arcania. They differ on many points, but all recognize an essential distinction: that which separates beings whose existence has a natural affinity with magic from those who, through knowledge, learn to interact with it consciously. This chapter explores that distinction and its consequences, and I shall warn from the outset that the second category is smaller than the first, because knowledge costs more than nature grants.
 
-## 6.1. The Degrees of Existence
+## 8.1. The Degrees of Existence
 
 Before examining the relationship between beings and magic, it is necessary to recognize that existence, consciousness, and power are not equivalent. A being may exist without being aware of its own existence, may possess awareness without great power, and may possess great power without understanding the nature of what it manifests. Mistaking one of these things for another is the oldest error in the classification of living beings, and the most difficult to eradicate, because the appearance of power is impressive while the possession of consciousness goes unnoticed.
 
@@ -19,7 +19,7 @@ The degrees do not, in fact, form a scale of superiority. The complexity of an e
 
 The point on which the masters will not yield lies elsewhere. For arcane scholars, the true distinction between beings does not reside merely in what they are capable of doing, but in what they are capable of understanding. The first capacity measures what a being can do within the order of things, and the second, what it can do in relation to the order itself, and it is the latter that the third chapter made decisive, when it established that responsibility grows with understanding. The more one understands, the more one is accountable, and a being that understands nothing, however great its strength, is accountable for nothing, which is, paradoxical as it may seem, a form of innocence.
 
-## 6.2. Magical and Non-Magical Beings
+## 8.2. Magical and Non-Magical Beings
 
 The most important classification for arcane study divides beings according to their natural relationship with magic. Those whose essence has a spontaneous affinity with arcane principles are called magical, meaning that magic is not acquired knowledge within them, but an integral part of their very manifestation. They may have extremely diverse natures: some have bodies adapted to arcane forces, others bear within their essence the direct influence of certain principles of Harmony, and there are those who seem to exist as living expressions of forces that, to mortals, remain abstract.
 
@@ -29,7 +29,7 @@ Affinity, however, is not understanding, and this is considered one of the first
 
 Non-magical beings, in turn, lack neither importance nor ability: their existence simply does not depend on a natural affinity with arcane principles. Many of the greatest achievements in mortal history were the work of those who possessed nothing magical and transformed the world through intelligence, effort, and organization, and anyone who disdains these achievements because they did not involve magic forgets that the academies, cities, and trade routes, through which magic itself is taught and disseminated, are the work of people who did not possess it. Among all the known beings of Arcania, however, few have developed such a singular relationship with magic as humans, and we shall return to them after examining the other peoples.
 
-## 6.3. The Mortal Peoples
+## 8.3. The Mortal Peoples
 
 The mortal peoples represent diverse interpretations of Harmony, and each race preserves its own way of understanding creation, allowing it to reveal aspects that no isolated tradition could reach. What follows describes tendencies within traditions, not the essences of races, and it should be read with the caution taught by the fourth chapter: adaptation to the environment and the passage of the Eras shape peoples more than any unchanging nature, and among all of them are individuals who contradict what is said about them. Odalys Thorne, in _On Peoples and Their Wisdoms_, wrote that “no people is an idea, and whoever describes them as such has already reduced them to an abstraction”, and I believe this observation could stand at the entrance of every academy concerned with ethnography.
 
@@ -37,7 +37,7 @@ The elves maintain a profound relationship with the memory of ancient eras. Thei
 
 Humans have a characteristic that distinguishes them from the others. They were not granted the greatest longevity, nor the greatest natural affinity with magic, nor the greatest physical strength. They were granted something apparently simpler: restlessness, which we have already named the Inner Flame. It is natural to ask why restlessness should be a gift rather than a deficiency, and the answer given by some masters, which I record as an interpretation rather than doctrine, is that it is both, for only those who feel the lack of something become restless, and only those who are dissatisfied seek. The peoples most richly endowed by nature received fewer reasons to doubt what they had been given, while humans, less endowed, made doubt their instrument. I do not claim that this is so. I merely observe that the hypothesis agrees with what the history of humanity reveals, and that no other explanation has seemed better to me.
 
-## 6.4. Mages and the Inner Flame
+## 8.4. Mages and the Inner Flame
 
 The greatest mistake made by beginners is to confuse magical manifestation with arcane understanding. Many beings produce phenomena that mortals recognize as magic: ancient creatures, spirits, and arcane entities alter reality in ways that exceed anything an ordinary man can achieve. Possessing power, however, is not the same as understanding power. Fire consumes without knowing the nature of the flame, the river follows its course without understanding water, and many magical beings express aspects of Harmony without ever contemplating the principles that make their existence possible. All obey the law, and none know it, and obedience without knowledge is the condition of everything that exists without having asked to do so.
 
@@ -47,7 +47,7 @@ The Inner Flame is the principle that drives humans to transcend what they have 
 
 That is why the great masters assert that the difference between a magical creature and a mage lies not merely in the ability to alter reality, but in the ability to understand the laws that make such alteration possible. The dragon commands fire because its essence belongs to the flame, and the mage commands it because they have studied what makes the flame exist. The first possesses fire, and the second knows it, and the difference between possessing and knowing is, ultimately, the difference between a gift and a craft.
 
-## 6.5. The Paths of the Inner Flame
+## 8.5. The Paths of the Inner Flame
 
 The presence of the Inner Flame does not mean that every human is destined for the arcane path. Human restlessness manifests itself in various ways: some devote their lives to building empires, others to art, exploration, science, or the improvement of societies, and all these paths arise from the same flame. It would be unjust to make magic the only legitimate expression of restlessness, and arcane tradition has never upheld such a claim.
 
@@ -55,7 +55,7 @@ It does, however, maintain that no manifestation of the Inner Flame comes closer
 
 To become a mage has therefore never meant learning a technique. It means accepting the responsibility of studying what few beings are capable of perceiving, and that responsibility, as we have seen, grows with knowledge, so that the mage becomes more accountable with every step taken toward understanding. Magic does not belong to mages because they possess it; rather, mages belong to magic because they have chosen to understand it. This reversal is not rhetorical. No one owns the truth they study, and the scholar who imagines themselves the owner of what they investigate has already ceased to investigate it, whereas those who know themselves to belong to what they study maintain the respect and vigilance that investigation demands.
 
-## 6.6. Arcane Creatures
+## 8.6. Arcane Creatures
 
 Beyond the mortal peoples, Arcania is home to countless creatures whose existence defies ordinary classifications, which the schools know as _Creatura Arcana_. Some arose naturally through the manifestation of magical principles, others were created by ancient powers or by forgotten arts of the earliest Eras, and still others seem to bear within their essence fragments of forces as ancient as the foundations of creation. Dragons, spirits, fae beings, elemental entities, and many others belong to this category. It is worth remembering that, being part of Arcania, which is a Dominium Mortalis, none of them is immortal, however great their longevity or power may be. The greatness that distinguishes them is one of degree and kind within the order of mortals, not of condition, and anyone who attributes it to an immortal nature is mistaken for the reasons indicated in the second chapter.
 
@@ -63,7 +63,7 @@ There is also a fundamental difference among them. Some possess intelligence and
 
 From this arises a moral difficulty that the schools have not entirely resolved. If responsibility grows with understanding, and if many arcane creatures act by nature rather than deliberation, it is not clear that we should judge them by the same criteria by which we judge humans, and the question becomes more complicated when one of them is both dangerous and innocent. The masters tend to recommend protecting oneself from those who can cause harm without holding accountable those who did not choose to do so, and this seems to me the most reasonable position, although I know that practice rarely respects it, especially in regions where the survival of peoples depends on making decisions quickly.
 
-## 6.7. The Uniqueness of the Mage
+## 8.7. The Uniqueness of the Mage
 
 Among all the forms of existence found in Arcania, few present a contradiction as extraordinary as the mage. A mage is born as a brief-lived and limited creature, subject to time and the fragility of mortals, yet through study, discipline, and will, manages to attain an understanding of forces belonging to the foundations of creation. This is where the true uniqueness of the arcane tradition lies: the mage is not remarkable because they were born above other creatures, but because, having not been born above them, they rose through the pursuit of knowledge.
 

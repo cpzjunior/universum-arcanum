@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 2. On the Dominium of Existence
+# 4. On the Dominium of Existence
 
 Having established that the Logos is the totality of Existence and that Harmony establishes relations among its parts, we are left to ask how this totality is structured. The first misconception to abandon is the assumption that all Creation is gathered within a single world, under a single spatial structure. The word "world," in common usage, measures the extent of what someone is capable of contemplating, and therefore grows with the observer: a creature that has never left its homeland calls what it can see of it the world, while the traveler who crosses seas and mountains merely expands the definition to encompass new territories beneath the same sky. In both cases, the limit of the world is the limit of perception, making it a measure of the one who knows rather than of what there is to know. This suffices for everyday life, but cosmographic investigation cannot be satisfied with it.
 
@@ -11,7 +11,7 @@ The term comes from the ancient arcane languages and is usually translated, some
 
 The task of Arcane Cosmography is to distinguish these domains, study their relations with the totality, and establish criteria for classifying them, a step without which no subsequent investigation of Creation can be sustained. Before asking where Creation comes from or according to what principles it is organized, the scholar must acknowledge that their world is one of the forms assumed by Existence, and that Existence is not exhausted by it.
 
-## 2.1. On the Origin of the Dominium
+## 4.1. On the Origin of the Dominium
 
 The most ancient traditions disagree regarding the causes and nature of the Great Schism, but agree on its importance to the current structure of Creation. According to the records preserved by the arcane schools, Existence exhibited a far greater degree of integration before it. After the Schism, continuity gave way to a multiplicity of Dominium, each developing its own history, creatures, and ways of manifesting Harmony.
 
@@ -23,7 +23,7 @@ Over the Ages, some scholars have argued that such multiplicity is merely the re
 
 Classification has never been intended to satisfy the curiosity of scholars. Knowing the nature of a Dominium is a prerequisite for understanding under what precautions its creatures, phenomena, and laws may be studied, and the mage who ignores these characteristics before contacting another domain acts with the recklessness of a navigator who puts to sea without knowing the winds, currents, or dangers along the route. The Arcane Order spent centuries developing a classification that would describe the known Dominium without resorting to superfluous conjecture. The schools employ their own terminologies, but most cosmographers accept two criteria: the nature of the entities established in each Dominium and the orientation those entities impart to the domain's relationship with Creation. Modern cosmographic classification rests upon these criteria.
 
-## 2.2. On the Ontological Classification of the Dominium
+## 4.2. On the Ontological Classification of the Dominium
 
 The first criterion seeks to determine whether a Dominium contains any entity whose nature transcends the mortal condition. It is applied before any other because the presence of such an entity produces historical and arcane consequences that cannot be assessed using the parameters applied to mortal societies and creatures.
 
@@ -41,7 +41,7 @@ The category of a Dominium does not change when an entity passes through it. Emi
 
 The simplicity of the criterion does not diminish its usefulness. Before investigating the peoples, traditions, or institutions of an unknown Dominium, the cosmographer must know whether it contains any entity whose nature requires methods different from those applied to exclusively mortal societies.
 
-## 2.3. On the Philosophical Classification of the Dominium
+## 4.3. On the Philosophical Classification of the Dominium
 
 While ontological classification investigates the nature of the entities established in a Dominium, philosophical classification seeks to understand the orientation those entities impart to the domain's relationship with Creation. It does not measure power, wealth, or civilizational development. It identifies the disposition that, among the entities capable of exerting lasting influence on local history, becomes predominant over the course of the Ages.
 
@@ -55,7 +55,7 @@ Between the two lies _Equilibris_, a term that does not necessarily designate pe
 
 Philosophical classification, finally, presupposes ontological classification. Only a Dominium in which at least one immortal entity exists can be assessed according to the orientation that such a condition imparts to its history, and _Dominium Mortalis_ are therefore excluded from it: the absence of immortals prevents them from being assigned, in cosmographic terms, a _Superioris_, an _Inferioris_, or an _Equilibris_. It does not follow that their peoples are morally neutral, nor that their societies lack tendencies toward cooperation, domination, or conflict. It follows only that such tendencies do not satisfy the criterion of this classification, which is a limitation of the instrument and not a judgment about those to whom it does not apply.
 
-## 2.4. On Communication Between the Dominium
+## 4.4. On Communication Between the Dominium
 
 If Cosmography were limited to describing the Dominium, its usefulness to the arcane arts would be very limited. Since the earliest records of the great academies, mages have wanted to know not only that these domains exist, but also under what conditions they may be contacted and their boundaries crossed.
 
@@ -69,7 +69,7 @@ Ontological classification does not eliminate this uncertainty. Knowing that a D
 
 This investigation therefore requires more rigorous procedures than those applied to the study of already known societies. Before establishing lasting relations, the investigator must verify the stability of the connection, identify the risks of crossing, record the characteristics of the environment encountered, and distinguish what was directly observed from what arrived through testimony or tradition. Caution must increase in inverse proportion to the available knowledge about the destination domain, and the less one knows, the more slowly one should interpret.
 
-## 2.5. On Cosmographic Investigation
+## 4.5. On Cosmographic Investigation
 
 Everything presented in this chapter results from observations accumulated over countless generations of scholars. None of the classifications presented originated from the solitary speculation of a philosopher or the authority of a single school: they were constructed through the comparison of accounts, the investigation of recurring phenomena, and the examination of the few Dominium that could be observed safely. Arcane Cosmography is therefore a discipline of observation and systematic comparison, and it is from this foundation that both its strength and its limitations arise.
 

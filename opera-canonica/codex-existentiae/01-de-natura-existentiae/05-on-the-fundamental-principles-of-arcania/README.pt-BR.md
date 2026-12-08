@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 3. Dos Princípios Fundamentais de Arcania
+# 5. Dos Princípios Fundamentais de Arcania
 
 Compreendido que a Existência se manifesta por meio de inúmeros _Dominium_, convém voltar a atenção para aquele que conhecemos com maior profundidade. Arcania tornou-se, ao longo das Eras, o principal campo de observação das tradições filosóficas, científicas e arcanas que a Ordem Arcana preserva, e é nela que se acham os registros mais extensos sobre a organização da matéria, da vida, da Mana e das demais manifestações conhecidas da Existência. Por isso o seu estudo é o ponto de partida natural para os princípios que este capítulo examina. Seria injusto, porém, atribuir a preferência ao mérito do objeto, pois ela se deve em boa medida à nossa posição: conhecemos Arcania melhor porque somos dela, e quem observa de dentro vê com mais minúcia e com menos distância.
 
@@ -11,7 +11,7 @@ Os princípios que seguem devem ser lidos como fundamentos observados na organiz
 
 Por fim, os princípios não devem ser estudados como leis independentes. Os fenômenos de Arcania mantêm relações constantes entre os seus fundamentos, de modo que nenhum se compreende bem sem os outros. A análise isolada é necessária ao ensino, porque ninguém consegue pensar tudo ao mesmo tempo, mas é um recurso do pensamento e não uma propriedade do real, e o estudante que o esquecer acabará por tomar a divisão dos capítulos pela divisão das coisas. O que se apresenta a seguir como três princípios é, na realidade, uma só ordem de relações vista de três ângulos.
 
-## 3.1. O Princípio da Harmonia e do Espelho
+## 5.1. O Princípio da Harmonia e do Espelho
 
 Entre os princípios de Arcania, a Harmonia ocupa posição fundamental porque descreve o modo como os fenômenos se relacionam. Nenhum existe ou atua em completo isolamento: cada um se insere em condições e relações determinadas, de modo que a alteração de uma parte pode repercutir em outras. A extensão dessa repercussão depende da natureza dos fenômenos envolvidos, e não se segue dela que toda mudança se faça sentir em toda Arcania. Teodric Marvane, que dedicou a esse ponto a maior parte de _Da Trama das Coisas_, já advertia contra o exagero oposto ao do isolamento, ao escrever que “quem vê fios em toda parte acaba por não distinguir o tecido”. Seria mais exato dizer que nada é inteiramente indiferente a tudo o mais, o que é uma afirmação muito mais modesta e, por isso mesmo, muito mais segura.
 
@@ -23,7 +23,7 @@ Não se exige, no entanto, que o resultado se pareça com a referência. Arcania
 
 As consequências para a prática arcana são diretas. Mestres, disciplinas e métodos de estudo concorrem para formar um aprendiz não só pelo conhecimento que transmitem, mas pela influência prolongada que exercem sobre as suas disposições. Quem ensina é, nesse sentido, uma referência, e responde por mais do que ensina. Reconheço que o pensamento me ocorre sem desconforto, porque a responsabilidade de ser referência me pareceu sempre menos pesada do que a de ser ignorado, e porque os meus discípulos, ao longo das décadas, deram-me razões de sobra para zelar por ela. Fora da sala de aula, as relações mágicas podem igualmente produzir manifestações semelhantes ou inversas ao que lhes serve de referência. Daí o preceito que se impõe ao estudioso: antes de presumir a forma do resultado, considerar a natureza da relação.
 
-## 3.2. O Princípio da Transformação e da Causalidade
+## 5.2. O Princípio da Transformação e da Causalidade
 
 A observação das relações de Arcania mostrou que elas não permanecem imóveis. Os fenômenos mudam segundo as condições em que existem e atuam, e as mudanças criam, por sua vez, condições novas para o que vem depois. A esta regularidade os estudiosos chamam Princípio da Transformação e da Causalidade: a transformação descreve a alteração de um fenômeno, e a causalidade, o laço que o prende às condições que o produziram e aos efeitos que dele decorrem.
 
@@ -35,7 +35,7 @@ Para o mago, a distinção tem peso particular. Um encantamento não produz um e
 
 A causalidade impõe também um limite ao saber. Um acontecimento pode ter causas que o estudioso ainda não identificou, e a ausência de explicação não é prova de ausência de causa: o que não se explica pode estar apenas por explicar. Corvin Halmer, em _Sobre as Causas Ocultas_, resumiu a regra de prudência com a secura que o caracterizava: “chamar acaso ao que se ignora é confessar a ignorância com ar de teoria”. Do mesmo modo, um efeito observado não revela de pronto a sua origem, já que condições diversas podem concorrer para o mesmo resultado, e a mesma consequência pode brotar de raízes distintas. A investigação deve por isso separar o que foi observado, o que se estabeleceu por recorrência e o que permanece como hipótese, e a disciplina de manter esses três registros distintos é, na minha experiência, o que mais diferencia o estudioso do simples erudito. Daí a regra prática que decorre do princípio: nenhuma intervenção se avalia só pelo efeito que pretende, e importa pesar também as condições sobre as quais incide e as transformações que a sua ação poderá desencadear.
 
-## 3.3. O Princípio da Liberdade Responsável
+## 5.3. O Princípio da Liberdade Responsável
 
 Entre os princípios de Arcania, a liberdade ocupa lugar singular porque permite a certas criaturas conscientes participar deliberadamente das transformações que as cercam. Elas não se limitam a responder às condições existentes: reconhecem possibilidades, formam intenções e orientam a ação segundo decisões próprias. A tradição arcana dá a essa capacidade o nome de Princípio da Liberdade Responsável.
 

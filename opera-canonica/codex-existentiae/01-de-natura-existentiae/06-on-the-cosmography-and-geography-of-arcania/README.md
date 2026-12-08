@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 4. On the Cosmography and Geography of Arcania
+# 6. On the Cosmography and Geography of Arcania
 
 Thus far, we have examined Existence in its general aspects, its manifestation in the Dominium, and the principles observed in Arcania. It is now time to turn our attention to the world in which these phenomena take place, and I ask the reader to adopt a different frame of mind in doing so. The preceding chapters advanced through reasoning, whereas this one advances through a journey: what is known of Arcania has almost always been ascertained by those who traversed it, and the journey was rarely a benign one. The world I shall describe was not made to welcome us. We were the ones who, over the course of the Eras, learned to live in the few parts of it that permitted us to do so.
 
@@ -11,7 +11,7 @@ Cosmography is devoted to the heavens, the celestial bodies, and Arcania's posit
 
 This treatise does not, however, seek to inventory Arcania. Some regions are only partially known, while others have never been reached by any expedition whose records can be considered reliable, and the academies' maps represent the current state of knowledge, not the limits of Creation. The cartographer Brannoch Veyl, in _Diary of a Cautious Cartographer_, defined a map as “the promise made by one who has returned to one who has not yet departed”. The formula is beautiful and, in my view, more accurate than its author suspected, because a promise can only be made by someone who survived to make it. Maps record the paths of those who returned, and those who did not return left no charts. It is worth remembering, finally, that Arcania contains Passages to other Dominium, natural ones and not all of them discovered, and that even the most careful map does not record them in their entirety. I shall address them in due order, after traversing the heavens, seas, lands, and the regions in which they lie hidden.
 
-## 4.1. On the Celestial Order
+## 6.1. On the Celestial Order
 
 Cosmography studies the heavens, the movements of celestial bodies, and Arcania's position among the known worlds. It is not its task to determine the ultimate origin of Existence or investigate the nature of magic: its subject is the celestial order in which Arcania is situated, as established through observation, while the ultimate causes of that order belong to investigations of another kind. This distinction matters because the regularity of the celestial bodies is a fact that can be attested to, whereas its reason remains an open question.
 
@@ -25,7 +25,7 @@ Other bodies follow trajectories around the central star, some visible for much 
 
 The observation of other worlds has raised a question that remains unanswered. Almost all those that could be studied, through direct observation or interdominium connections, display characteristics comparable to those of Arcania: regular movements, similar gravity, and conditions compatible with complex forms of life. It is unknown whether this similarity is inherent to the Dominium Mortalis or merely results from the means by which these worlds can be reached. From this arose the Hypothesis of Cosmographic Affinity, according to which structurally similar Dominium would establish connections more easily than realities of profoundly different constitution. The hypothesis would explain why accessible worlds resemble one another, but current methods do not confirm it, and the reason is almost comical: a Dominium incapable of any connection with Arcania would also be incapable of providing proof of its own existence. It therefore remains a plausible interpretation, not an established principle. Cosmography must distinguish what has been observed, what is inferred from the recurrence of records, and what lies beyond current possibilities, and its celestial maps represent the reach of knowledge, not the proven extent of Creation.
 
-## 4.2. On Chronometry
+## 6.2. On Chronometry
 
 Few disciplines of Cosmography have shaped civilizations as much as Chronometry. Through patient observation of celestial movements, it ordered the succession of seasons, made it possible to record events, plan harvests, improve navigation, and create a common language among scholars separated by great distances. If Geography teaches where phenomena occur, Chronometry teaches when they occur, and in an adverse world, knowing when is often the difference between crossing a mountain pass and remaining there. Mountain passes close with the snow, straits become impassable in certain seasons, and the traveler who departs a fortnight too early or too late receives no pardon from the world, which rarely pardons anyone.
 
@@ -41,7 +41,7 @@ Selene and Lyra have not lost their importance with the solar calendar. Their cy
 
 Chronometry also provides an argument dear to the defenders of the Hypothesis of Affinity. All known Dominium display celestial cycles sufficiently regular to support calendars comparable to ours. Some see this as a trait common to the Dominium Mortalis, while others regard it as the effect of the affinity required for stable connections. If the latter interpretation is correct, the way we measure the passage of time would be a consequence of the limits of what we can observe, rather than a universal property of Creation, which strikes me as a healthy humiliation for a discipline that tends to consider itself the most exact of all.
 
-## 4.3. On the Geography of Arcania
+## 6.3. On the Geography of Arcania
 
 Geography is the branch of Cosmography devoted to the surface of Arcania. Its subject encompasses observable natural features and the criteria by which they are described uniformly, and while Cosmography investigates Arcania's position among the celestial bodies, Geography is responsible for organizing the world itself.
 
@@ -53,7 +53,7 @@ It must be said that the list of formations is as much a list of obstacles as it
 
 Every geographical representation is limited by the knowledge available. Some regions have been mapped repeatedly, with a high degree of precision, while others are known only through isolated expeditions or accounts whose authenticity remains uncertain, and maps are continually revised as new observations correct them. The permanent features of the landscape make this revision possible. There are, however, phenomena in Arcania that are not permanent and therefore do not belong in the ordinary record of a map. I shall speak of them at the proper time, and first it is necessary to understand how the surface is distributed, beginning with the waters.
 
-## 4.4. On the Oceanus of Arcania
+## 6.4. On the Oceanus of Arcania
 
 Cosmographers divide the great masses of salt water into five Oceanus, a classification that considers predominant natural characteristics rather than merely their extent or position. Numerous Mare, Fretum, and Sinus are distributed among them, whose importance to navigation often exceeds that of the oceans themselves.
 
@@ -63,7 +63,7 @@ Oceanus Abyssalis is the deepest known basin. Its waters are usually relatively 
 
 Mare are generally enclosed by land and offer more sheltered waters, and many communicate through Fretum, natural straits of frequent strategic importance to trade between continents. Sinus, coastal inlets, often serve as shelters for natural harbors. The interaction of Oceanus, Mare, Fretum, and Sinus determines much of Arcania's maritime routes, and no cosmographer considers it possible to understand the history of civilizations without knowing the organization of their seas. I would add that it is understood even better when one knows the seas no one crosses, because civilizations are defined as much by what they have reached as by what the ocean has denied them.
 
-## 4.5. On the Continens of Arcania
+## 6.5. On the Continens of Arcania
 
 The Continens are the largest continuous expanses of solid land, and their classification is based on the natural configuration of the terrain and coastlines, not on the distribution of peoples or political borders. The academies currently recognize seven.
 
@@ -77,7 +77,7 @@ Separated from the others by vast oceanic expanses, Nemoris has its geographical
 
 No Continens should be associated exclusively with a single race or civilization. The historical predominance of certain peoples in certain regions results from adaptation to the environment and the course of the Eras, not from any quality inherent to the lands, and the borders of peoples are always changing, while the Continens remain the structure upon which history unfolds.
 
-## 4.6. On the Great Natural Regions
+## 6.6. On the Great Natural Regions
 
 Although the Continens are the largest geographical division of Arcania, their surface displays a diversity that no classification can exhaust. The combination of terrain, altitude, proximity to the Oceanus, wind patterns, and position relative to the Equinoctial Line produces natural regions, each with its own conditions of climate, soil, and forms of life, and almost all exacting some toll from the traveler.
 
@@ -87,7 +87,7 @@ Forests are classified by position and predominant characteristics. Boreal fores
 
 No region exists in isolation. Forests give way to steppes, which in turn give way to desert or plain, mountain ranges give rise to fertile valleys, and rivers connect environments of opposite natures. The transition from one region to another is often abrupt, and in these border zones the traveler's conditions change within a few leagues, while equipment chosen for one region fails in the other. Phenomena that the description of natural regions does not anticipate also occur there, and it is to their nature that we must now turn.
 
-## 4.7. On the Passages in Arcania
+## 6.7. On the Passages in Arcania
 
 Among the geographical features of Arcania, there is one that no map records in its entirety and that the study of the Dominium compels us to consider: the Passages, natural phenomena through which the Veil of Existence temporarily becomes permeable and allows passage between Arcania and another Dominium. They belong to the Interdominium Connections discussed in the second chapter and constitute the part of them that depends neither on ritual nor on the will of any entity. They are found in Arcania just as one finds a river or a cave, although they obey rules that no river knows. The classification of their forms and the examination of the Dominium to which they lead belong to the next chapter, and here what matters is only what Geography can tell us about them, that is, the way they fit into the surface of the world.
 
@@ -101,7 +101,7 @@ The Hypothesis of Cosmographic Affinity finds its most natural testing ground in
 
 To any apprentice contemplating crossing a Passage out of curiosity, I recommend another form of curiosity: waiting. I am not guided here by timidity, which has never characterized me, but by the observation that the cosmographers who know the most about the Passages are, almost without exception, those who have crossed the fewest of them.
 
-## 4.8. On the Distribution of Peoples in Arcania
+## 6.8. On the Distribution of Peoples in Arcania
 
 The peoples did not spread across Arcania at random. Just as plant species thrive in particular environments, civilizations tend to settle where conditions favor their way of life. The result is a long process of adaptation, which should not be confused with any inherent limitation of the races, and it is from adaptation, not nature, that the interests of each people arise, interests that matter more to the traveler than the landscapes themselves.
 

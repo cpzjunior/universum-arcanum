@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 7. Of Destiny and the Veil of Death
+# 9. Of Destiny and the Veil of Death
 
 Few mysteries studied by philosophers and arcanists reveal as much about the nature of Existence as those concerning destiny and death. At first glance, they seem to concern opposite extremes, for destiny belongs to what has not yet occurred, and death to what has already ended. To scholars of Harmony, however, both are moments of the same principle, the continuous flow through which Existence manifests itself, and it is there that we must begin, because anyone who considers one without the other reasons about only half the problem. A being without a future would know no destiny, and a being without an end would know no death, so both name, from different sides, the fact that the existence of mortal beings has form, direction, and an end.
 
@@ -11,7 +11,7 @@ It follows that destiny cannot be understood as an inevitable sequence of events
 
 A creature may choose countless paths. It may devote its life to war or knowledge, construction or destruction, isolation or companionship, and these choices are real and have genuine consequences. None, however, occurs outside the banks that define what the creature is, and readers who recall the first chapter will recognize in them the essence, while the course, with its bends and deviations, corresponds to manifestation. Essence does not choose the path, but determines what the path can be for that being, and a river does not become the sea simply because it wishes to, even though it may flow through a thousand channels before reaching it. The river allows movement, yet does not cease to be a river. I record with some discomfort the objection that, if the banks are the essence and the essence is what the creature is, freedom would be reduced to variation within a framework it did not choose. The objection is serious, and the answer the schools give it, namely that freedom is the ability to traverse the framework in different ways rather than abandon it, seems sufficient to me, though not definitive.
 
-## 7.1. The Lines of Possibility
+## 9.1. The Lines of Possibility
 
 From this principle arose the study of the so-called _Linea Fati_, the Lines of Destiny. The first scholars who investigated time and the prediction of events often believed that the future existed as a single reality waiting to be discovered. With the advancement of the arcane schools, this interpretation was abandoned because it could not explain the diversity of choices or the changes brought about by the will of beings. The future is not a stone hidden beneath the river's surface, but the set of paths that may emerge as the current advances.
 
@@ -21,7 +21,7 @@ This raises a difficulty that tradition has long known. Once a prophecy becomes 
 
 Knowledge of destiny does not eliminate choice: it makes it more conscious. This is where one of the greatest differences between the wise and the ignorant lies. The ignorant consider themselves free because they do not know the forces influencing their path, and their freedom is therefore that of someone who chooses without knowing what they are choosing between. The wise understand the banks of the river and, for that very reason, learn to navigate it better, and their freedom is that of someone who knows the framework and acts within it with intention. I acknowledge, not without some vanity, that I have spent most of my life teaching this distinction, and that I have seen few apprentices assimilate it before experiencing it for themselves.
 
-## 7.2. The Harmony Between Freedom and Destiny
+## 9.2. The Harmony Between Freedom and Destiny
 
 For centuries, philosophers have asked how freedom can exist if creation has a direction of its own. The two great traditions answer in different ways, and it is instructive to observe where they diverge and where they agree.
 
@@ -29,7 +29,7 @@ The Children of the Creator assert that freedom is one of the highest expression
 
 This shared understanding became one of the foundations of arcane philosophy: whoever is ignorant of the laws of Existence is guided by them, while whoever understands them learns to move within them. The distinction explains why the study of magic has never been regarded as a mere acquisition of power. To know reality is to know the conditions that allow the will to manifest itself, and a will that ignores these conditions is a will that acts blindly, even if it seems otherwise to its possessor. The third chapter stated that responsibility grows with understanding, and this chapter adds its counterpart: freedom, in the sense that matters to the mage, grows with the same understanding, so that knowing more means, at the same time, being able to choose better and being more accountable.
 
-## 7.3. Temporal Paradoxes
+## 9.3. Temporal Paradoxes
 
 The doctrine of the River of Existence also offers the most widely accepted explanation for temporal paradoxes. In ancient times, many scholars believed that any alteration of the past would necessarily destroy the continuity of reality, and this idea arose from a representation of time as a single, rigid line. The chronological studies of the schools showed, however, that time shares the same dynamic nature as the other aspects of Existence. It is worth recalling what Chronometry established: time belongs to Existence itself, while calendars belong to human ingenuity. What is measured through the celestial bodies is the rhythm of time, not time itself, and it is reasonable to suppose that beneath this rhythm lies a nature that instruments cannot reach.
 
@@ -37,7 +37,7 @@ This time is a current within the great river. A temporal intervention does not 
 
 The doctrine leaves questions unanswered, and it would not be honest to remain silent about them. If the traveler creates a new current within the river, the question is what happens to the previous one, whether it persists, dissolves, or simply ceases to be the one that matters. The schools disagree, and the records that could settle the matter are scarce and difficult to verify, since they depend on the testimony of those who altered what the testimony was supposed to preserve. Another difficulty concerns identity: if the past has been altered, is it legitimate to say that it was ever different, or is there merely a new past that is now considered a continuation of the old one? I am inclined to think that the question, as it is framed, presupposes an external observer who can compare the two versions, and that is precisely what Existence does not provide. By this, I do not intend to resolve the problem, but merely to warn that much of what is disputed on the subject arises from formulations that presuppose a position no one occupies. The temporal traveler does not destroy the river, but merely creates a new current within it, which is already considerable, and perhaps more than it seems to the traveler themselves.
 
-## 7.4. The Veil of Death
+## 9.4. The Veil of Death
 
 If birth represents the entry of a manifestation into the flow of Existence, death represents its transformation. To mortal senses, death appears to be the disappearance of a being, but to arcane study it is instead a change of state: the form through which the creature manifested itself ceases to exist, and it does not follow that everything that constituted it has ceased to be. This is the distinction the first chapter established between essence and manifestation, and it applies here in all its severity, for manifestation is what we see disappear, while essence, by definition, has never been seen. It follows that death, as we observe it, tells us much about what ceases and almost nothing about what, if anything, remains.
 
@@ -49,7 +49,7 @@ There are also those who defend a third possibility: that some consciousnesses r
 
 It should be noted that the three doctrines, so distinct from one another, share a trait that is far from insignificant: none possesses evidence that an independent scholar can verify. No one has returned from the Veil with testimony that the academies would accept without reservation, and accounts of apparitions, the only evidence to which investigation could turn, come from those who have emotional reasons to interpret them in a particular way. Archmage Evelith Sarn, in _Meditations on the Veil_, observed that “death is the only subject on which all the learned make claims and none have seen”. I do not believe the statement is unfair, and I ask the reader to keep it in mind whenever someone explains with excessive certainty what happens afterward. For the sake of honesty, I record an omission in the first two doctrines: they speak of the Dominium Superioris and Inferioris and remain silent about the Equilibris and Mortalis, which cannot be explained by oversight, but perhaps by the absence of anyone willing to assert what the other two do not dare. I grant them the benefit of the doubt, not the benefit of an answer.
 
-## 7.5. The Flame That Remains
+## 9.5. The Flame That Remains
 
 Despite their disagreements, the traditions agree on one fundamental principle: the importance of life before crossing the Veil. Whoever the judge may be, or whether there is one at all, what was done beforehand is what exists to be considered, and any doctrine that made life a mere preamble would ultimately empty it of meaning. For the mage, understanding has even greater significance. The Inner Flame is what drives the pursuit, improvement, and transformation, and guides the scholar through countless years of research, mistakes, and discoveries, keeping alive the will to understand what remains hidden.
 

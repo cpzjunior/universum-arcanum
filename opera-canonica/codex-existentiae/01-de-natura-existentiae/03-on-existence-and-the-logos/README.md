@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 1. On Existence and the Logos
+# 3. On Existence and the Logos
 
 Few concepts occupy as central a place in the arcane tradition as Existence, and few circulate so freely among scholars without ever being examined. Initiates wish to understand the nature of magic, the laws of arcane phenomena, the paths leading to the different _Dominium_, and rarely begin with the question that underpins all others: what does it mean to exist? This neglect is attributed to the impatience of youth, but I suspect a more respectable cause. Nothing seems more self-evident to us than the fact that things are, and what seems self-evident is precisely what we cease to question. A child knows, without effort, that the flame before them exists. The scholar who asks what the child knows by knowing this soon discovers how little of that knowledge truly belongs to them.
 

@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 1. Da Existência e do Logos
+# 3. Da Existência e do Logos
 
 Poucos conceitos ocupam lugar tão central na tradição arcana quanto a Existência, e poucos circulam com tanta desenvoltura entre os estudiosos sem jamais serem examinados. Os iniciados querem conhecer a natureza da magia, as leis dos fenômenos arcanos, os caminhos que levam aos diferentes _Dominium_, e raramente começam pela pergunta que sustenta todas as outras: o que significa existir? Atribui-se o descuido à impaciência da juventude, mas suspeito de causa mais respeitável. Nada nos parece mais evidente do que o fato de as coisas serem, e o que nos parece evidente é justamente o que deixamos de interrogar. Uma criança sabe, sem esforço, que a chama diante dela existe. O estudioso que lhe pergunte o que ela sabe ao saber isso descobre depressa quão pouco o seu saber lhe pertence.
 

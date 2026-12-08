@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# 3. On the Fundamental Principles of Arcania
+# 5. On the Fundamental Principles of Arcania
 
 Having understood that Existence manifests itself through countless _Dominium_, it is appropriate to turn our attention to the one we know most deeply. Over the Ages, Arcania has become the principal field of observation for the philosophical, scientific, and arcane traditions preserved by the Arcane Order, and it is there that the most extensive records concerning the organization of matter, life, Mana, and the other known manifestations of Existence can be found. Its study is therefore the natural starting point for the principles examined in this chapter. It would be unfair, however, to attribute this preference to the merit of the subject itself, for it is due in large measure to our position: we know Arcania better because we belong to it, and those who observe from within see in greater detail and with less distance.
 
@@ -11,7 +11,7 @@ The principles that follow should be read as foundations observed in the organiz
 
 Finally, these principles should not be studied as independent laws. The phenomena of Arcania maintain constant relations among their foundations, so that none can be properly understood without the others. Isolated analysis is necessary for teaching, because no one can think about everything at once, but it is an instrument of thought, not a property of reality, and the student who forgets this will eventually mistake the division of chapters for the division of things. What is presented below as three principles is, in reality, a single order of relations viewed from three different angles.
 
-## 3.1. The Principle of Harmony and the Mirror
+## 5.1. The Principle of Harmony and the Mirror
 
 Among the principles of Arcania, Harmony occupies a fundamental position because it describes how phenomena relate to one another. None exists or acts in complete isolation: each is embedded in specific conditions and relations, so that a change in one part may reverberate through others. The extent of this reverberation depends on the nature of the phenomena involved, and it does not follow that every change makes itself felt throughout all of Arcania. Teodric Marvane, who devoted most of _On the Weave of Things_ to this subject, had already warned against the exaggeration opposite to that of isolation, writing that “whoever sees threads everywhere eventually fails to distinguish the fabric”. It would be more accurate to say that nothing is entirely indifferent to everything else, which is a far more modest assertion and, for that very reason, a much safer one.
 
@@ -23,7 +23,7 @@ The result, however, need not resemble the reference. Arcania offers phenomena i
 
 The consequences for arcane practice are direct. Masters, disciplines, and methods of study all contribute to shaping an apprentice, not only through the knowledge they transmit, but also through the prolonged influence they exert on their dispositions. Whoever teaches is, in this sense, a reference, and is responsible for more than what they teach. I acknowledge that this thought comes to me without discomfort, because the responsibility of being a reference has always seemed less burdensome to me than that of being ignored, and because my disciples, over the decades, have given me ample reason to safeguard it. Outside the classroom, magical relations may likewise produce manifestations similar or opposite to whatever serves as their reference. Hence the precept imposed upon the scholar: before presuming the form of the result, consider the nature of the relationship.
 
-## 3.2. The Principle of Transformation and Causality
+## 5.2. The Principle of Transformation and Causality
 
 The observation of Arcania's relations has shown that they do not remain motionless. Phenomena change according to the conditions in which they exist and act, and these changes, in turn, create new conditions for what follows. Scholars call this regularity the Principle of Transformation and Causality: transformation describes the alteration of a phenomenon, while causality describes the bond that connects it to the conditions that produced it and the effects that follow from it.
 
@@ -35,7 +35,7 @@ For the mage, this distinction carries particular weight. An enchantment does no
 
 Causality also imposes a limit on knowledge. An event may have causes that the scholar has not yet identified, and the absence of an explanation is not proof of the absence of a cause: what cannot be explained may simply remain unexplained for now. Corvin Halmer, in _On Hidden Causes_, summarized the rule of prudence with the dryness that characterized him: “calling what one does not understand chance is to confess ignorance with the air of a theory”. Likewise, an observed effect does not immediately reveal its origin, since different conditions may contribute to the same result, and the same consequence may spring from different roots. Investigation must therefore distinguish what has been observed, what has been established through recurrence, and what remains a hypothesis, and the discipline of keeping these three records distinct is, in my experience, what most clearly distinguishes the scholar from the mere erudite. Hence the practical rule that follows from the principle: no intervention should be assessed solely by the effect it intends to produce; the conditions upon which it acts and the transformations its action may trigger must also be weighed.
 
-## 3.3. The Principle of Responsible Freedom
+## 5.3. The Principle of Responsible Freedom
 
 Among the principles of Arcania, freedom occupies a singular place because it allows certain conscious creatures to participate deliberately in the transformations around them. They do not merely respond to existing conditions: they recognize possibilities, form intentions, and direct their actions according to their own decisions. The arcane tradition gives this capacity the name Principle of Responsible Freedom.
 
