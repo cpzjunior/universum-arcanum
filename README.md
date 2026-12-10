@@ -11,7 +11,7 @@ The project's guiding principle is immersion. To achieve this, the documents tha
 
 ## Main Characteristics
 
-The cosmology begins with the Logos, understood as the totality of Existence, which encompasses multiple Dominium, each with its own identity, cosmological structure, natural laws, and history. Arcania is the principal domain developed within the project, but it does not represent the entirety of the Logos. Faeris, Ersetu, Aetheris, Cristalis, Nereia, Erebos, and Stygia are among the other known Dominium.
+The cosmology begins with the Logos, understood as the totality of Existence, which encompasses multiple Dominium, each with its own identity, cosmological structure, natural laws, and history. Arcania is the principal domain developed within the project, but it does not represent the entirety of the Logos. Faeris, Kissatu, Aetheris, Cristalis, Nereia, Erebos, and Stygia are among the other known Dominium.
 
 The cosmological structure distinguishes between Existence, essence, and manifestation. Dominium are classified as Mortalis and Immortalis according to the presence of established immortal entities. Immortalis receive an additional classification: Superioris, Inferioris, or Equilibris, according to the predominant disposition of these entities.
 

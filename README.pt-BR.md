@@ -11,7 +11,7 @@ O projeto tem como princípio a imersão. Para isso, os documentos que compõem 
 
 ## Principais Características
 
-A cosmologia parte do Logos, entendido como a totalidade da Existência, que compreende múltiplos Dominium, cada qual com identidade, estrutura cosmológica, leis naturais e história próprias. Arcania é o principal domínio desenvolvido no projeto, mas não representa a totalidade do Logos. Faeris, Ersetu, Aetheris, Cristalis, Nereia, Erebos e Stygia são alguns dos outros Dominium conhecidos.
+A cosmologia parte do Logos, entendido como a totalidade da Existência, que compreende múltiplos Dominium, cada qual com identidade, estrutura cosmológica, leis naturais e história próprias. Arcania é o principal domínio desenvolvido no projeto, mas não representa a totalidade do Logos. Faeris, Kissatu, Aetheris, Cristalis, Nereia, Erebos e Stygia são alguns dos outros Dominium conhecidos.
 
 A estrutura cosmológica distingue Existência, essência e manifestação. Os Dominium são classificados em Mortalis e Immortalis conforme a presença de entidades imortais estabelecidas. Os Immortalis recebem uma classificação adicional: Superioris, Inferioris ou Equilibris, de acordo com a orientação predominante dessas entidades.
 
