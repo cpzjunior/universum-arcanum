@@ -25,7 +25,7 @@ Entre os mecanismos de interação social e resolução de conflitos estão os D
 
 A dimensão filosófica e religiosa é marcada por duas grandes correntes de pensamento: o Arqueísmo e o Uniteísmo. A primeira sustenta que a Existência se fundamenta em uma pluralidade de Arquétipos Primordiais, princípios eternos e impessoais dos quais derivam as diferentes manifestações da realidade. A segunda defende uma única Fonte Primordial consciente, o Criador, da qual procede toda a Existência. Essas interpretações moldaram profundamente o pensamento humano e o desenvolvimento da tradição arcana. Os antigos panteões, outrora utilizados por diversos povos para explicar os fenômenos da existência, pertencem à história dessas tradições. Com o desenvolvimento da observação e do pensamento filosófico, perderam gradualmente sua função como explicação fundamental da realidade. O cenário não adota grandes panteões como estrutura de sua cosmologia, mantendo o foco nessas duas grandes interpretações sem estabelecer uma delas como verdade definitiva.
 
-A história é organizada em quatro eras: a Era Primordial, marcada pelos acontecimentos da Criação e pelo Grande Cisma; a Era dos Imortais, caracterizada pela ascensão das entidades imortais e pelo Crepúsculo dos Imortais; a Era dos Reis, marcada pelo desenvolvimento das civilizações mortais e pela ascensão e queda de Aurelion; e a atual Era dos Magos, definida pelo amadurecimento do conhecimento arcano e pela consolidação de instituições dedicadas ao estudo da magia.
+A história é organizada em quatro eras: a Era Primordial, marcada pelos acontecimentos da Criação e pelo Grande Cisma; a Era dos Imortais, caracterizada pela ascensão das entidades imortais e pelo Crepúsculo dos Imortais; a Era dos Reis, marcada pelo desenvolvimento das civilizações mortais, pela ascensão e queda do Império de Aurelion e pelo nascimento da tradição arcana; e a atual Era dos Magos, marcada pela fundação da Ordem Arcana, pelo amadurecimento do conhecimento arcano e pelo surgimento da Ciência, que passa a desafiar a ordem fundada nesse conhecimento.
 
 O conhecimento sobre Universum Arcanum está sujeito às evidências e interpretações disponíveis em cada época. Registros podem apresentar lacunas, tradições podem divergir e teorias podem ser revistas. A realidade do universo não se confunde com aquilo que seus habitantes conhecem ou acreditam conhecer. Essa distinção permite que o próprio acervo revele diferentes perspectivas sobre os mesmos acontecimentos e fenômenos, sem exigir uma narrativa única ou definitiva.
 
@@ -39,7 +39,7 @@ Concebido e redigido pelo Arquimago Asterion Valerius ao longo de mais de seis d
 
 - [I. De Natura Existentiae (Sobre a Natureza da Existência)](./opera-canonica/codex-existentiae/01-de-natura-existentiae/README.pt-BR.md): origem das grandes questões; Arqueísmo e Uniteísmo e os Arquétipos Primordiais; Logos e a natureza da Existência; essência e manifestação; estrutura e classificação dos Dominium, incluindo as entidades imortais; princípios fundamentais que sustentam Arcania; relações, contatos e Passagens entre Arcania e os demais Dominium; cosmografia e geografia de Arcania; povos e criaturas de Arcania; destino e Véu da Morte.
 
-- II. De Origine Creationis (Sobre a Origem da Criação): origem da Criação; acontecimentos da Era Primordial; Grande Cisma; principais interpretações sobre a origem de todas as coisas; fundamentos das diferentes concepções sobre a Criação e sua relação com a Existência. (trabalho em andamento)
+- [II. De Origine Creationis (Sobre a Origem da Criação)](./opera-canonica/codex-existentiae/02-de-origine-creationis/README.pt-BR.md): fontes, registros e interpretações sobre a origem da Criação; Era Primordial e Grande Cisma; Era dos Imortais e Guerra da Dominação; Era dos Reis, ascensão e queda de Aurelion e nascimento da tradição arcana; Era dos Magos, Ordem Arcana, Cidades Arcanas e surgimento da Ciência.
 
 - III. Ars Magica (A Arte da Magia): natureza e origem da magia; Harmonia, Transformação, Causalidade, Conhecimento e Poder, Liberdade Responsável e Chama Interior; aptidão mágica e suas manifestações; fundamentos teóricos e leis arcanas; disciplinas e escolas de magia; métodos de aprendizado e transmissão do conhecimento; técnicas, feitiços e encantamentos; rituais e cerimônias; instrumentos e artefatos mágicos; custos, riscos, limitações e consequências do uso da magia; afinidades e incompatibilidades arcanas; influência do ambiente sobre a prática mágica; resíduos arcanos e alterações provocadas pela magia; Duelos Ritualizados e seus contratos; tradições, métodos e divergências entre praticantes. (trabalho em andamento)
 
@@ -47,35 +47,7 @@ Concebido e redigido pelo Arquimago Asterion Valerius ao longo de mais de seis d
 
 ## Opera Complementaria (Obras Complementares)
 
-Reúnem documentos que aprofundam aspectos específicos do universo, ampliam seu contexto e apresentam perspectivas particulares. Incluem estudos, relatos, correspondências, crônicas e registros que enriquecem o acervo, sem necessariamente representar conhecimento consolidado ou consensual.
-
-### Manualia et Tractatus (Manuais e Tratados)
-
-- Ars Scribendi (A Arte da Escrita): caligrafia, composição textual, gramática, retórica, estilos literários, estrutura de documentos, correspondência formal, manuscritos, registros acadêmicos e convenções da escrita erudita arcana. (trabalho em andamento)
-
-- Manuale Artificiorum (Manual dos Ofícios): técnicas, ferramentas, materiais e práticas de diferentes ofícios, incluindo forja, carpintaria, construção, artesanato e outras atividades profissionais. (trabalho em andamento)
-
-- Manuale Adventoris (Manual do Aventureiro): sobrevivência, exploração, orientação, rastreamento, preparação de expedições, primeiros socorros e experiências práticas de viajantes e aventureiros. (trabalho em andamento)
-
-- De Arte Alchimiae (Sobre a Arte da Alquimia): reagentes, preparados, poções, procedimentos, instrumentos, fórmulas conhecidas e experiências alquímicas. (trabalho em andamento)
-
-### Compendia et Catalogi (Compêndios e Catálogos)
-
-- Bestiarium Arcaniae (Bestiário de Arcania): descrições, hábitos, habitats, comportamentos, características e relatos de encontros com criaturas conhecidas pelo autor ou por suas fontes. (trabalho em andamento)
-
-- Herbarium Arcaniae (Herbário de Arcania): identificação, características, habitats e usos conhecidos de plantas, ervas e fungos, incluindo aplicações medicinais, alquímicas e arcanas. (trabalho em andamento)
-
-- Codex Artificiorum (Códice dos Artefatos): registros e descrições de objetos, instrumentos, armas, relíquias e mecanismos de interesse histórico, artesanal ou mágico. (trabalho em andamento)
-
-### Opera Narrativa (Obras Narrativas)
-
-- Fabulae Arcaniae (Contos de Arcania): coletâneas de histórias ficcionais ou inspiradas em acontecimentos, personagens e experiências do cotidiano de Arcania. (trabalho em andamento)
-
-- Legendae Arcaniae (Lendas de Arcania): narrativas tradicionais, lendas regionais, heróis populares, criaturas lendárias e histórias transmitidas entre gerações. (trabalho em andamento)
-
-- Chronicae Minoris (Pequenas Crônicas): relatos de acontecimentos locais, episódios históricos, disputas, descobertas, viagens e experiências pessoais registrados por seus autores. (trabalho em andamento)
-
-- Itineraria Arcaniae (Jornadas por Arcania): diários de viagem, relatos de exploração e descrições de lugares, povos, costumes e experiências vividas por viajantes.
+Reúnem documentos que aprofundam aspectos específicos do universo, ampliam seu contexto e apresentam perspectivas particulares. Incluem lendas, crônicas, relatos de viagem, correspondências, estudos e outros registros que enriquecem o acervo, sem necessariamente representar conhecimento consolidado ou consensual. Diferentemente das obras canônicas, não seguem um plano prévio de títulos: o acervo cresce conforme os textos são escritos, e cada um é apresentado como obra de seu próprio autor, com a voz, os interesses e os limites que lhe são próprios.
 
 ## Idiomas
 

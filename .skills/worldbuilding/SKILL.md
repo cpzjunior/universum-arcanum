@@ -1,6 +1,6 @@
 ---
 name: worldbuilding
-description: Explore ideas and write in-world documents (treatises, legends, chronicles, letters, travel accounts, bestiary or herbarium entries, etc.) for the Universum Arcanum universe, always grounded in the Portuguese canon of this repository. Use this skill whenever the user wants to develop, debate, or reconcile world concepts (cosmology, magic, history, geography, cultures, creatures, institutions), check consistency with canon, or draft any text attributed to a fictional author, even if they never say "lore", "book", or "worldbuilding". Also use it for requests like "write a chapter of the Codex", "how does this fit canon?", "does this contradict anything?", or "draft a legend about X".
+description: Explore ideas and write in-world documents (treatises, legends, chronicles, letters, travel accounts, etc.) for the Universum Arcanum universe, always grounded in the Portuguese canon of this repository. Use this skill whenever the user wants to develop, debate, or reconcile world concepts (cosmology, magic, history, geography, cultures, creatures, institutions), check consistency with canon, or draft any text attributed to a fictional author, even if they never say "lore", "book", or "worldbuilding". Also use it for requests like "write a chapter of the Codex", "how does this fit canon?", "does this contradict anything?", or "draft a legend about X".
 ---
 
 # Worldbuilding
