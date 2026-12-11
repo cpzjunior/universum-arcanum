@@ -58,7 +58,7 @@ Classify each relevant proposal with one of these labels:
 
 ## 3. Writing style (applies to everything the skill writes)
 
-These rules govern every piece of prose this skill produces: in-world texts, explanations in Explore mode, and framing notes. They are strictest for in-world texts. Output is in Brazilian Portuguese unless the user says otherwise.
+These rules govern every piece of prose this skill produces: in-world texts, explanations in Explore mode, and framing notes. They are strictest for in-world texts. Output is in Brazilian Portuguese unless the user says otherwise. Use Brazilian forms throughout: gerund constructions ("morrendo", not "a morrer"), Brazilian spelling ("fato", "autônomo", "gênero"), and verb placement and address that a Brazilian reader finds natural ("invoque", not "invocares").
 
 - Write with clarity, fluency, conceptual rigor, and natural language.
 - Use dense, well-built paragraphs. Avoid fragmentation, prolixity, repetition, clichés, unnecessary jargon, and any tone that suggests AI-generated text.
@@ -66,6 +66,8 @@ These rules govern every piece of prose this skill produces: in-world texts, exp
 - Start a new paragraph only when the idea actually changes.
 - Each section must introduce a new layer of the argument and lead naturally to the next, so that the text reads as one progression and not as a set of juxtaposed blocks.
 - Do not use bold and do not use the em dash (—). Use commas, colons, parentheses, or a new sentence instead. For dialogue in narrative texts, use quotation marks, not dashes. Italics remain allowed for Latin terms, titles of works, and technical terms of the universe.
+- Refer to other parts of a work by theme, never by number or position. Write "quando se examinaram as relações entre Arcania e os demais Dominium", not "no capítulo 6", "no capítulo anterior" or "no próximo capítulo". Numbered references break whenever chapters are reordered.
+- Do not end didactic in-world works with a summary list or a glossary unless canon calls for one. A conclusion may show the shape the parts form, in prose, without recapitulating chapter by chapter.
 - Eliminate repetition of ideas and of expressions. Before delivering, reread the text and cut any sentence that restates what an earlier one already established, and vary recurring words, openings, and sentence shapes.
 
 The only structural exception is the plain-label header of the delivery format (section 5), which is functional metadata and not part of the in-world text.
@@ -106,7 +108,7 @@ The text must read as the work of an inhabitant of the universe, not as an expla
 
 Choose the voice from the document type and its author:
 
-- **archmage-erudite** is the reference tone for scholarly treatises and academic documents written by learned archmages (for example, works in the manner of the *Codex Existentiae*). Read `references/archmage-erudite.md` before writing in this voice.
+- **archmage-erudite** is the reference tone for scholarly treatises and academic documents written by learned archmages (for example, works in the manner of the *Codex Existentiae*). Its signature is veiled arrogance, always implicit: the author never evaluates his own merit, and his superiority shows only in how he places others (rival treatises err through haste, the attentive reader has already noticed, the elementary is explained as a courtesy). Read `references/archmage-erudite.md` before writing in this voice.
 - Do not impose archmage-erudite on every text. Legends, travel accounts, chronicles, letters, oral traditions, and texts by other authors need a voice and perspective of their own. When the corresponding work has its own `README.pt-BR.md`, consult it for the genre's expected scope.
 
 ### Immersion and canon rules
@@ -115,6 +117,9 @@ Choose the voice from the document type and its author:
 - Do not present an in-world theory, religion, or school as objectively true when canon leaves the question open.
 - Do not give the author knowledge unavailable in their period or social position.
 - Where accounts disagree, represent the disagreement as part of the world's intellectual or cultural history.
+- When the user chooses to leave a question open (the fate of souls, whether one Veil is the same as another), state it in the text as an open question treated philosophically, with the competing readings and the absence of verifiable evidence, instead of closing it by invention.
+- **Quote exactly.** When the user or canon supplies a quotation, reproduce it word for word, with its author and work. Never paraphrase a supplied quotation, and never put new words in the mouth of a canonical author or attribute to such an author deeds canon does not record.
+- **Do not collide with established terms.** Before coining a name, term, or institution, search canon for anything that already occupies that role (for example, "Passagens" must not be renamed or split by an invented synonym). A new term that duplicates or displaces an existing one is a tension to report, not a detail to settle silently.
 - **Do not invent canonical citations.** Cite only paths you actually read. Inside the text, mention only scholars, works, schools, institutions, dates, or events that come from canon or supplied context; if the user asks for creative invention, flag the proposed additions and their relationship to canon.
 - If a material contradiction exists, surface it **before or alongside** the draft; do not silently pick a side.
 
@@ -140,7 +145,7 @@ Deliver the full text, not a summary. If the request is large (a long chapter, f
 
 ## 6. Final review before delivering
 
-Check the text against these points and fix what fails: no bold, no em dash; paragraphs change only when the idea changes; no list where prose would do; no idea or expression stated twice; no cliché or phrasing typical of generated text; each section adds a layer and leads to the next; no invented citations; author's knowledge consistent with period and position.
+Check the text against these points and fix what fails: no bold, no em dash; paragraphs change only when the idea changes; no list where prose would do; no idea or expression stated twice; no cliché or phrasing typical of generated text; each section adds a layer and leads to the next; no invented citations; supplied quotations reproduced word for word; no cross-reference by chapter number or position; no summary list or glossary where the genre does not call for one; Brazilian Portuguese forms; no new term that displaces an established one; author's knowledge consistent with period and position.
 
 ## 7. Session state
 
