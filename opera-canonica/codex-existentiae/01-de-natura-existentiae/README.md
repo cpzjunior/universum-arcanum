@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# I. On the Nature of Existence
+# I. De Natura Existentiae (On the Nature of Existence)
 
 ## Index
 

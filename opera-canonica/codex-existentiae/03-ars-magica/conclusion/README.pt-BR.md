@@ -1,0 +1,12 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
+# Conclusão
+
+Percorridas as bases da arte e as fronteiras que a contêm, resta a quem escreve a obrigação de dizer o que ficou por dizer, e que é, de longe, o mais importante. A arte que estas páginas descrevem não existe no abstrato. Pratica-a um homem de cada vez, com a sua afinidade, o seu corpo e a sua vontade, mas o que ele faz com ela raramente se esgota na sua pessoa, porque toda conjuração acontece num mundo povoado, e o resíduo que deixa na Harmonia deixa-o também na vida dos outros. O mago que estuda só aprende a arte. O que vive entre os homens descobre, mais tarde, o que a arte lhes faz.
+
+Pouco me ocupei até aqui das casas, das escolas e das cidades, e foi por escolha minha e não por esquecimento. Quem pretende explicar o que os magos fazem em conjunto deve antes ter explicado o que cada um pode fazer sozinho, sob pena de atribuir às instituições o que pertence à natureza, e à natureza o que pertence às instituições. Fica assim estabelecido o terreno sobre o qual as ordens se erguem e os costumes se firmam: um terreno de afinidades que dividem, de corpos que se esgotam, de vontades que se impõem e de limites que ninguém, por mais que se diga, ultrapassa. Resta ver como os homens lidaram com essas circunstâncias quando precisaram de as repartir entre si, de as ensinar uns aos outros, de as proteger dos que as ambicionavam e de as vigiar nos que as podiam perverter.
+
+É esse o assunto que o estudo seguinte reclama, e creio que o leitor que me acompanhou até aqui o encontrará menos estranho do que supõe. Descobrirá que muitas das instituições que a arte criou nasceram de uma das limitações aqui descritas, e que várias das desgraças que a arte conheceu nasceram da tentativa de as ignorar. Sobre isso não me alongarei, porque a história tem o hábito de ensinar melhor do que qualquer prefácio, e é antes aos fatos que o leitor deve ir.
+
+Quanto a mim, só acrescentarei o que me parece honesto. Ensinei a muitos o que aqui escrevi, e vi alguns aproveitá-lo e outros desprezá-lo, e não tenho a pretensão de ter convencido todos. Sei, contudo, que a arte, tal como a descrevi, resiste melhor aos que a respeitam do que aos que a admiram, e que os dois se distinguem mais cedo do que supõem pelo que fazem diante dos seus limites.

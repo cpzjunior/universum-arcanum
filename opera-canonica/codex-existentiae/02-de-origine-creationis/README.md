@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# II. On the Origin of Creation
+# II. De Origine Creationis (On the Origin of Creation)
 
 ## Index
 

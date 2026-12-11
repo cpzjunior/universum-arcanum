@@ -1,0 +1,12 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
+# Conclusion
+
+Having covered the foundations of the art and the boundaries that contain it, the writer is left with the obligation to say what has yet to be said, and which is by far the most important thing. The art described in these pages does not exist in the abstract. It is practiced by one man at a time, with his own affinity, body, and will, but what he does with it rarely ends with him, because every conjuration takes place in a populated world, and the residue it leaves in Harmony also leaves its mark on the lives of others. The mage who studies learns only the art. The one who lives among men eventually discovers what the art does to them.
+
+I have said little thus far about the houses, schools, and cities, and this was by choice, not by omission. Anyone who intends to explain what mages do together must first explain what each can do alone, lest they attribute to institutions what belongs to nature, and to nature what belongs to institutions. Thus, the ground upon which the orders rise and customs take root has been established: a ground of affinities that divide, bodies that grow exhausted, wills that impose themselves, and limits that no one, however much they may claim otherwise, can surpass. What remains is to see how men dealt with these circumstances when they needed to divide them among themselves, teach them to one another, protect them from those who coveted them, and keep watch over those who might pervert them.
+
+This is the subject demanded by the next study, and I believe the reader who has accompanied me thus far will find it less unfamiliar than they might suppose. They will discover that many of the institutions created by the art arose from one of the limitations described here, and that several of the calamities the art has known arose from attempts to ignore them. I shall not dwell on this, for history has a habit of teaching better than any preface, and it is to the facts that the reader should turn.
+
+As for myself, I shall add only what I consider honest. I have taught many what I have written here, and have seen some put it to good use and others dismiss it, and I do not pretend to have convinced everyone. I know, however, that the art, as I have described it, withstands those who respect it better than those who admire it, and that the difference between the two becomes apparent sooner than they imagine, in what they do when faced with its limits.
