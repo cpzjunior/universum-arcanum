@@ -1,5 +1,5 @@
-| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
-|---|---|
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
 
 # 1. Dos Arquimagos e dos seus Ofícios
 
