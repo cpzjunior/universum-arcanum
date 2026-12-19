@@ -49,6 +49,17 @@ Conceived and written by Archmage Asterion Valerius over the course of more than
 
 - [IV. De Societate Arcana (On Arcane Society)](./opera-canonica/codex-existentiae/04-de-societate-arcana/README.md): archmages and their offices (Guardianship, Magisterium, and Pontificate); traditions, schools, ranks, and training; Arcane Houses, fortresses, and familiars; arcane cities, diplomacy, the Arcane Balance, and relations with dwarves, elves, orcs, and Blood Houses; contracts, oaths, contracts with the Dominium, justice, and penalties; arcane societies, arcane virtues, and forbidden societies; duties, protections, customs, and the public memory of the arcane community.
 
+#### PDF and EPUB Editions
+
+The four books are available in English for download:
+
+| Book | PDF | EPUB |
+|---|---|---|
+| I. De Natura Existentiae | [PDF](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-en.epub) |
+| II. De Origine Creationis | [PDF](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-en.epub) |
+| III. Ars Magica | [PDF](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-en.epub) |
+| IV. De Societate Arcana | [PDF](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-en.epub) |
+
 ## Opera Complementaria (Complementary Works)
 
 These bring together documents that explore specific aspects of the universe in greater depth, expand its context, and present particular perspectives. They include legends, chronicles, travel accounts, correspondence, studies, and other records that enrich the collection, without necessarily representing established or consensual knowledge. Unlike the canonical works, they do not follow a predetermined plan of titles: the collection grows as texts are written, and each is presented as the work of its own author, with a voice, interests, and limitations of its own.

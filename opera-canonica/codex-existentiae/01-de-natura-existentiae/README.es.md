@@ -5,6 +5,8 @@
 
 ## Índice
 
+- [Metadata](metadata/es.yaml)
+- [Portada](cover/es.jpg)
 - [Introducción](introduction/README.es.md)
 - [1. Del Origen de las Grandes Cuestiones](01-on-the-origin-of-the-great-questions/README.es.md)
 - [2. De las Dos Grandes Interpretaciones de la Existencia](02-of-the-two-great-interpretations-of-existence/README.es.md)

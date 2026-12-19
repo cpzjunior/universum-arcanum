@@ -5,6 +5,8 @@
 
 ## Índice
 
+- [Metadata](metadata/pt-BR.yaml)
+- [Capa](cover/pt-BR.jpg)
 - [Introdução](introduction/README.pt-BR.md)
 - [1. Primeira Era: A Era Primordial](01-the-first-age-the-primordial-age/README.pt-BR.md)
 - [2. Segunda Era: A Era dos Imortais](02-second-age-the-age-of-the-immortals/README.pt-BR.md)

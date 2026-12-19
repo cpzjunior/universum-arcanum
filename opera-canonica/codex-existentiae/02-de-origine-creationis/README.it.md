@@ -5,6 +5,8 @@
 
 ## Indice
 
+- [Metadata](metadata/it.yaml)
+- [Copertina](cover/it.jpg)
 - [Introduzione](introduction/README.it.md)
 - [1. Prima Era: L'Era Primordiale](01-the-first-age-the-primordial-age/README.it.md)
 - [2. Seconda Era: L'Era degli Immortali](02-second-age-the-age-of-the-immortals/README.it.md)

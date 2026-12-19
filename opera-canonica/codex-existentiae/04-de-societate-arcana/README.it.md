@@ -5,6 +5,8 @@
 
 ## Indice
 
+- [Metadata](metadata/it.yaml)
+- [Copertina](cover/it.jpg)
 - [Introduzione](introduction/README.it.md)
 - [1. Degli Arcimaghi e dei loro Uffici](01-on-archmages-and-their-professions/README.it.md)
 - [2. Delle Tradizioni e delle Scuole](02-on-traditions-and-schools/README.it.md)

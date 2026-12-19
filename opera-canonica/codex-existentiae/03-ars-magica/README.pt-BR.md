@@ -5,6 +5,8 @@
 
 ## Índice
 
+- [Metadata](metadata/pt-BR.yaml)
+- [Capa](cover/pt-BR.jpg)
 - [Introdução](introduction/README.pt-BR.md)
 - [1. Da Natureza da Mana](01-on-the-nature-of-mana/README.pt-BR.md)
 - [2. Do Vigor](02-on-vigor/README.pt-BR.md)

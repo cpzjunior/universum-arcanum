@@ -49,6 +49,17 @@ Concebido y redactado por el Archimago Asterion Valerius a lo largo de más de s
 
 - [IV. De Societate Arcana (Sobre la Sociedad Arcana)](./opera-canonica/codex-existentiae/04-de-societate-arcana/README.es.md): archimagos y sus oficios (Guardia, Magisterio y Pontificado); tradiciones, escuelas, grados y formación; Casas Arcanas, fortalezas y familiares; ciudades arcanas, diplomacia, Equilibrio Arcano y relaciones con enanos, elfos, orcos y Casas de la Sangre; contratos, juramentos, contratos con los Dominium, justicia y penas; sociedades arcanas, virtudes arcanas y sociedades prohibidas; deberes, protecciones, costumbres y memoria pública de la comunidad arcana.
 
+#### Ediciones en PDF y EPUB
+
+Los cuatro libros están disponibles para descarga en español:
+
+| Libro | PDF | EPUB |
+|---|---|---|
+| I. De Natura Existentiae | [PDF](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-es.pdf) | [EPUB](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-es.epub) |
+| II. De Origine Creationis | [PDF](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-es.pdf) | [EPUB](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-es.epub) |
+| III. Ars Magica | [PDF](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-es.pdf) | [EPUB](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-es.epub) |
+| IV. De Societate Arcana | [PDF](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-es.pdf) | [EPUB](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-es.epub) |
+
 ## Opera Complementaria (Obras Complementarias)
 
 Reúnen documentos que profundizan en aspectos específicos del universo, amplían su contexto y presentan perspectivas particulares. Incluyen leyendas, crónicas, relatos de viaje, correspondencias, estudios y otros registros que enriquecen el acervo, sin representar necesariamente un conocimiento consolidado o consensuado. A diferencia de las obras canónicas, no siguen un plan previo de títulos: el acervo crece a medida que se escriben los textos, y cada uno se presenta como obra de su propio autor, con la voz, los intereses y los límites que le son propios.

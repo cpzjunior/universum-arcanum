@@ -5,6 +5,8 @@
 
 ## Índice
 
+- [Metadata](metadata/pt-BR.yaml)
+- [Capa](cover/pt-BR.jpg)
 - [Introdução](introduction/README.pt-BR.md)
 - [1. Dos Arquimagos e dos seus Ofícios](01-on-archmages-and-their-professions/README.pt-BR.md)
 - [2. Das Tradições e das Escolas](02-on-traditions-and-schools/README.pt-BR.md)

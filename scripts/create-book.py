@@ -17,7 +17,6 @@ LANGUAGES = ["pt-BR", "es", "en", "it"]
 
 # Project directories.
 PROJECT_DIR = Path(__file__).resolve().parent.parent
-OUTPUT_DIR = PROJECT_DIR / "output"
 BOOKS_DIR = PROJECT_DIR / "opera-canonica" / "codex-existentiae"
 
 # Output filename prefix.
@@ -84,11 +83,14 @@ BOOKS = {
 
 def get_language_paths(book, language):
     """Build all file paths for a language edition of a book."""
+    book_dir = BOOKS_DIR / book
+    output_dir = book_dir / "output"
+
     return {
-        "metadata": PROJECT_DIR / "metadata" / book / f"{language}.yaml",
-        "cover": PROJECT_DIR / "cover" / book / f"{language}.jpg",
-        "pdf": OUTPUT_DIR / f"{PROJECT_NAME}-{book}-{language}.pdf",
-        "epub": OUTPUT_DIR / f"{PROJECT_NAME}-{book}-{language}.epub",
+        "metadata": book_dir / "metadata" / f"{language}.yaml",
+        "cover": book_dir / "cover" / f"{language}.jpg",
+        "pdf": output_dir / f"{PROJECT_NAME}-{book}-{language}.pdf",
+        "epub": output_dir / f"{PROJECT_NAME}-{book}-{language}.epub",
     }
 
 
@@ -125,10 +127,10 @@ def get_cover_path(metadata, book, language):
     """Resolve and validate the cover image path."""
     cover_value = metadata.get(
         "cover-image",
-        f"cover/{book}/{language}.jpg"
+        f"cover/{language}.jpg"
     )
 
-    cover_path = (PROJECT_DIR / cover_value).resolve()
+    cover_path = (BOOKS_DIR / book / cover_value).resolve()
 
     if not cover_path.is_file():
         raise FileNotFoundError(
@@ -301,7 +303,7 @@ def create_pdf_header(cover_path, destination):
 def build_pdf(metadata_file, chapter_paths, cover_path, output_file):
     """Generate the PDF edition."""
     with tempfile.TemporaryDirectory(
-        dir=OUTPUT_DIR,
+        dir=output_file.parent,
         prefix="pdf-"
     ) as temp_dir:
 
@@ -352,7 +354,7 @@ def build_pdf(metadata_file, chapter_paths, cover_path, output_file):
 def build_epub(metadata_file, chapter_paths, cover_path, output_file):
     """Generate the EPUB edition."""
     with tempfile.TemporaryDirectory(
-        dir=OUTPUT_DIR,
+        dir=output_file.parent,
         prefix="epub-"
     ) as temp_dir:
 
@@ -399,6 +401,8 @@ def build_language_edition(book, language):
     print(f"\nBuilding book edition: {book} ({language})")
 
     paths = get_language_paths(book, language)
+
+    paths["pdf"].parent.mkdir(parents=True, exist_ok=True)
 
     metadata = load_metadata(paths["metadata"])
     cover_path = get_cover_path(metadata, book, language)
@@ -452,8 +456,6 @@ def main():
     arguments = parse_arguments()
 
     check_dependencies()
-
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     for book in arguments.book:
         for language in arguments.lang:

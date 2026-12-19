@@ -5,6 +5,8 @@
 
 ## Index
 
+- [Metadata](metadata/en.yaml)
+- [Cover](cover/en.jpg)
 - [Introduction](introduction/README.md)
 - [1. On Archmages and Their Professions](01-on-archmages-and-their-professions/README.md)
 - [2. On Traditions and Schools](02-on-traditions-and-schools/README.md)

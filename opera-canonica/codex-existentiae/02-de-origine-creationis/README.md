@@ -5,6 +5,8 @@
 
 ## Index
 
+- [Metadata](metadata/en.yaml)
+- [Cover](cover/en.jpg)
 - [Introduction](introduction/README.md)
 - [1. First Age: The Primordial Age](01-the-first-age-the-primordial-age/README.md)
 - [2. Second Age: The Age of the Immortals](02-second-age-the-age-of-the-immortals/README.md)

@@ -5,6 +5,8 @@
 
 ## Indice
 
+- [Metadata](metadata/it.yaml)
+- [Copertina](cover/it.jpg)
 - [Introduzione](introduction/README.it.md)
 - [1. Della Natura del Mana](01-on-the-nature-of-mana/README.it.md)
 - [2. Del Vigore](02-on-vigor/README.it.md)

@@ -5,6 +5,8 @@
 
 ## Index
 
+- [Metadata](metadata/en.yaml)
+- [Cover](cover/en.jpg)
 - [Introduction](introduction/README.md)
 - [1. On the Nature of Mana](01-on-the-nature-of-mana/README.md)
 - [2. On Vigor](02-on-vigor/README.md)

@@ -49,6 +49,17 @@ Concepito e redatto dall'Arcimago Asterion Valerius nel corso di oltre sei decen
 
 - [IV. De Societate Arcana (Sulla Società Arcana)](./opera-canonica/codex-existentiae/04-de-societate-arcana/README.it.md): arcimaghi e i loro uffici (Guardia, Magistero e Pontificato); tradizioni, scuole, gradi e formazione; Case Arcane, fortezze e famigli; città arcane, diplomazia, Equilibrio Arcano e relazioni con nani, elfi, orchi e Case del Sangue; contratti, giuramenti, contratti con i Dominium, giustizia e pene; società arcane, virtù arcane e società proibite; doveri, protezioni, costumi e memoria pubblica della comunità arcana.
 
+#### Edizioni in PDF ed EPUB
+
+I quattro libri sono disponibili per il download in italiano:
+
+| Libro | PDF | EPUB |
+|---|---|---|
+| I. De Natura Existentiae | [PDF](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-it.pdf) | [EPUB](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-it.epub) |
+| II. De Origine Creationis | [PDF](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-it.pdf) | [EPUB](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-it.epub) |
+| III. Ars Magica | [PDF](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-it.pdf) | [EPUB](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-it.epub) |
+| IV. De Societate Arcana | [PDF](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-it.pdf) | [EPUB](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-it.epub) |
+
 ## Opera Complementaria (Opere Complementari)
 
 Riuniscono documenti che approfondiscono aspetti specifici dell'universo, ne ampliano il contesto e presentano prospettive particolari. Includono leggende, cronache, resoconti di viaggio, corrispondenze, studi e altri documenti che arricchiscono il patrimonio, senza rappresentare necessariamente una conoscenza consolidata o condivisa. A differenza delle opere canoniche, non seguono un piano prestabilito di titoli: il patrimonio cresce man mano che i testi vengono scritti, e ciascuno è presentato come opera del proprio autore, con la voce, gli interessi e i limiti che gli sono propri.
