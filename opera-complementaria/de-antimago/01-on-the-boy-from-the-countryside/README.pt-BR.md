@@ -72,9 +72,7 @@ Nos dias que passei em Orvel, a família falou de Alden menino sempre que lhe pe
 
 A condecoração de 1421 estava na prateleira da cozinha. A ordem que se preparava em Veridion obrigaria a recolhê-la, e Joren, que me viu olhar para ela, talvez o tenha adivinhado.
 
-"Essa ele ganhou", disse.
-
-Não a levei.
+"Essa ele ganhou", disse, sem se voltar para mim. Deixei-a onde estava, e nenhum de nós tornou a olhar para a prateleira enquanto durou a conversa.
 
 Com Nessa conversei pouco. Tinha o trigo por recolher, o pai envelhecido e um irmão a menos, e não escondia que eu a atrasava. Perguntei-lhe se atribuía o que acontecera à vida que haviam levado naquela casa. Respondeu que não sabia. Como eu insistisse, disse que a vida tinha sido a mesma para os dois, e voltou ao trabalho.
 
