@@ -1,6 +1,6 @@
 # 3. Do Pacto
 
-Chego à parte deste relato em que disponho de menos provas, e o leitor fará bem em redobrar a atenção que, espero, já vinha concedendo. Do que se passou no fundo daquele Hypogeum existe uma única testemunha humana, que tinha interesse em ser compreendida e cuja memória esteve depois, por quinze anos, em companhia suspeita. Verifiquei tudo quanto se podia verificar, até a porta da última sala, que encontrei fechada. O restante apoia-se no segundo e no quinto dias do depoimento, em que pedi a Alden que contasse a mesma história em ordem inversa, artifício que ele próprio ensinava aos novatos e que suportou com paciência. As duas versões coincidem, salvo num ponto, que indicarei.
+Chego à parte deste relato em que disponho de menos provas, e o leitor fará bem em redobrar a atenção que, espero, já vinha concedendo. Do que se passou no fundo daquele Avernum existe uma única testemunha humana, que tinha interesse em ser compreendida e cuja memória esteve depois, por quinze anos, em companhia suspeita. Verifiquei tudo quanto se podia verificar, até a porta da última sala, que encontrei fechada. O restante apoia-se no segundo e no quinto dias do depoimento, em que pedi a Alden que contasse a mesma história em ordem inversa, artifício que ele próprio ensinava aos novatos e que suportou com paciência. As duas versões coincidem, salvo num ponto, que indicarei.
 
 ## 3.1. Do lugar
 
@@ -8,7 +8,7 @@ Não direi onde fica. A localização acompanha cada exemplar em folha separada 
 
 A sua má reputação era antiga. Encontrei notícia de três expedições enviadas por escolas diferentes, a primeira delas há mais de dois séculos, e todas redigiram o mesmo relatório com palavras diversas: a mana escasseava à medida que se descia, os conjuradores perdiam a clareza, depois a força, e o grupo regressava por prudência. Um dos mestres passou um mês sem conseguir acender uma vela e publicou um estudo em que atribuía o fenômeno à qualidade da rocha. O estudo teve três edições. A nenhum dos autores ocorreu enviar alguém que não precisasse da arte, embora um deles registre, a título de curiosidade, que os carregadores não sentiram coisa alguma.
 
-O Hypogeum ficou desde então entregue aos aventureiros, que lá não achavam o que vender, e aos moradores da aldeia próxima, que evitavam o vale sem se recordarem do motivo. O estalajadeiro que hospedou Alden em 1416 ainda vive e lembrava-se dele, por lhe ter pago adiantado. Contou-me que o rapaz perguntou pelos que haviam entrado antes, tomou notas, comprou corda e azeite e dormiu bem.
+O Avernum ficou desde então entregue aos aventureiros, que lá não achavam o que vender, e aos moradores da aldeia próxima, que evitavam o vale sem se recordarem do motivo. O estalajadeiro que hospedou Alden em 1416 ainda vive e lembrava-se dele, por lhe ter pago adiantado. Contou-me que o rapaz perguntou pelos que haviam entrado antes, tomou notas, comprou corda e azeite e dormiu bem.
 
 ## 3.2. Da descida
 
@@ -64,7 +64,7 @@ Não houve sangue, círculo nem assinatura. Sentiu frio, depois fome, uma fome c
 
 ## 3.7. Das contas do estalajadeiro
 
-Alden declarou que passara três dias no Hypogeum. Como todo depoente honesto se engana em alguma coisa, e o engano costuma ser mais informativo que o resto, perguntei ao estalajadeiro. Ele conserva os livros da casa desde a mocidade, por desconfiança dos cobradores, e mostrou-me a página do primeiro mês da primavera de 1416. O hóspede saíra na manhã do dia sete, com provisões para quatro dias, e deixara a mula em depósito. No dia doze, por se presumir que estava morto, combinou-se a venda do animal a um mercador. No dia treze Alden reapareceu, fraco e faminto, pediu pão e perguntou pela mula.
+Alden declarou que passara três dias no Avernum. Como todo depoente honesto se engana em alguma coisa, e o engano costuma ser mais informativo que o resto, perguntei ao estalajadeiro. Ele conserva os livros da casa desde a mocidade, por desconfiança dos cobradores, e mostrou-me a página do primeiro mês da primavera de 1416. O hóspede saíra na manhã do dia sete, com provisões para quatro dias, e deixara a mula em depósito. No dia doze, por se presumir que estava morto, combinou-se a venda do animal a um mercador. No dia treze Alden reapareceu, fraco e faminto, pediu pão e perguntou pela mula.
 
 Faltam três dias. Comuniquei a Alden o resultado, e ele examinou a conta sem contestá-la. Não tinha explicação e pediu-me que deixasse o assunto registrado, para o caso de alguém vir a tê-la. Registro-o. As suposições que me ocorreram são três, e nenhuma me agrada. A de que a memória falhou é a melhor delas, com a condição de não perguntarmos quem a fez falhar.
 

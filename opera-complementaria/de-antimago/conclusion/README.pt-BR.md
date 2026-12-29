@@ -6,7 +6,7 @@ Não sei de onde veio a criatura, nem o que são, para ela, um pacto e um preço
 
 Não sei, por fim, se a criatura morreu. Sobre esse ponto, posso ao menos dizer o que observei.
 
-Estive no Hypogeum quatro vezes. Na primeira, quando encontramos o corpo, a mana começou a faltar ao fim de uma hora de descida, no lugar exato que Alden assinalara em 1416. Na segunda, seis meses depois, faltou-me no primeiro degrau. Na terceira, senti-a diminuir no meio do vale, ao ar livre, num dia de sol, entre as ovelhas. Na quarta, neste outono, não consegui acender o fogo na lareira da estalagem, e o dono, que nunca precisou da arte para isso, emprestou-me os seus fósforos e observou que os senhores magos andavam muito resfriados.
+Estive no Avernum quatro vezes. Na primeira, quando encontramos o corpo, a mana começou a faltar ao fim de uma hora de descida, no lugar exato que Alden assinalara em 1416. Na segunda, seis meses depois, faltou-me no primeiro degrau. Na terceira, senti-a diminuir no meio do vale, ao ar livre, num dia de sol, entre as ovelhas. Na quarta, neste outono, não consegui acender o fogo na lareira da estalagem, e o dono, que nunca precisou da arte para isso, emprestou-me os seus fósforos e observou que os senhores magos andavam muito resfriados.
 
 Da porta direi o seguinte. A assinatura que Hedda e eu lemos era a mais nítida que Alden deixou. Na segunda visita, já não se distinguia nela a escola. Na terceira, eu não saberia afirmar se pertencia a um homem ou a uma mulher. Na última, Hedda ficou muito tempo com as mãos na pedra e disse que o reconhecia, mas que talvez fosse porque sabia quem procurava. A laje continua inteira. Não apresenta fenda, desgaste nem sinal de violência.
 
