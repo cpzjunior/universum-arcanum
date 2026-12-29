@@ -36,7 +36,7 @@ Não havia no arranjo malícia que se pudesse apontar. Os postos eram perigosos,
 
 ## 2.4. Do Ascendente
 
-Os colegas de Alden praticavam a arte desde os oito ou nove anos. Ele chegou aos dezenove, com três lições de respiração, e foi posto numa turma de crianças durante o primeiro semestre. Dormia pouco e lia nos corredores, junto das lâmpadas que a casa mantém acesas à noite. Em dois anos cobriu a matéria de seis, o que os mestres registraram com espanto e os colegas com menos entusiasmo.
+Os colegas de Alden praticavam a arte desde os oito ou nove anos. Ele chegou aos dezenove, com três lições de respiração, e foi posto numa turma de crianças durante os primeiros meses. Dormia pouco e lia nos corredores, junto das lâmpadas que a casa mantém acesas à noite. Em dois anos cobriu a matéria de seis, o que os mestres registraram com espanto e os colegas com menos entusiasmo.
 
 Deram-lhe um apelido, o Ascendente. Agradou-lhe, a princípio, e chegou a usá-lo numa carta para casa, que a mãe conservou. Helena Caul, filha de um comerciante de panos e hoje mestra na mesma Academia, foi quem me explicou o que os outros entendiam pela palavra. Na presença dele, dizia-se de quem subiu. Quando saía da sala, continuava-se a frase, e o Ascendente passava a ser o que se agarra à parede, o que sobe pelas costas alheias, o que ainda traz terra nas botas. Helena contou-me também o que nenhuma outra testemunha contou, a saber, que ela própria inventara uma das versões, e das mais aplaudidas, por ser filha de comerciante e temer que o apelido seguinte fosse o seu. Entrevistei onze antigos colegas de Alden. Dez recordavam que o apelido era afetuoso.
 
