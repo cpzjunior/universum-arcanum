@@ -1,0 +1,91 @@
+# 9. Da Entrega
+
+Chego à noite em que este caso começou para mim. O leitor traz do que leu uma vantagem que eu não tinha, e peço-lhe que a ponha de lado por algumas páginas, a fim de avaliar com justiça o que se passou numa sala onde somente um dos dois homens sabia do que se falava. Até então eu possuía mortes sem autor, um amigo afogado e um colega de quem me orgulhava. Não me ocorrera reuni-los na mesma frase.
+
+## 9.1. Da porta dos fundos
+
+A casa dos investigadores tem duas entradas. Pela da frente chegam as famílias que perderam uma joia ou um herdeiro, e pela dos fundos o resto de Veridion, com o chapéu sobre os olhos. O porteiro desta última, Bento Ulm, ocupa o posto há mais tempo do que eu o meu e tem por princípio não reconhecer ninguém. Numa noite de chuva, no fim do verão de 1431, reconheceu um arquimago, sem capa, encharcado, que lhe pediu desculpas pelo horário.
+
+Alden solicitou que me chamassem, que ninguém mais entrasse na sala e que lhe atassem as mãos. Bento riu. O outro estendeu os pulsos e ficou assim até que ele parasse. Como não havia corda na portaria, usou-se o cordão da cortina, com um nó que qualquer criança desfaria. Perguntei mais tarde a Bento por que obedecera a um pedido tão extravagante, e respondeu-me que o homem parecia aliviado.
+
+Eu não dormia. Naqueles meses dormia-se pouco em Veridion, e os que tinham cargo dormiam menos. O mensageiro disse-me que o arquimago Alden me esperava na sala dos interrogatórios, e entendi, naturalmente, que ele trazia um preso.
+
+## 9.2. Da lista
+
+Encontrei-o na cadeira dos interrogados. Conhecia bem a sala, por ter ocupado durante anos a cadeira oposta. Mantinha as mãos atadas sobre a mesa, bem à vista, como mandamos que os suspeitos façam. Sentei-me no lugar que tinha sido o dele e perguntei quem lhe fizera aquilo.
+
+"Eu pedi", respondeu. "Matei nove pessoas. Emeric foi uma delas. Preciso que o senhor escreva isso antes que eu mude de ideia."
+
+Escrevi. A mão obedece ao ofício mesmo quando o resto da pessoa ainda está na porta. Tenho a folha diante de mim, e a letra das primeiras linhas é perfeitamente firme. Alden disse os nomes devagar, na ordem das mortes, esperando que a minha pena o alcançasse, e o leitor já os conhece. Chegado ao nono, explicou-me que não sabia por que matara aquela mulher, e que as contas dela eram muito boas. Perguntei se eram todos. Disse que eram os que sabia dizer.
+
+Anotei a resposta como me foi dada, e só dois dias depois me dei conta de que não era uma evasiva. Mandei rever, nos meses seguintes, os registros de óbito dos últimos três anos, à procura de mortes sem explicação. São cento e quatorze. Uma cidade grande produz esse número sem o auxílio de ninguém, e não sei dizer mais do que isso.
+
+## 9.3. Do valor de uma confissão
+
+Uma confissão vale menos do que se imagina. Em dezessete anos de chefia, eu ouvira treze homens confessarem crimes que não haviam cometido, por medo, por dinheiro, por loucura e, uma vez, por amor. A prudência manda, por isso, procurar na boca do confesso alguma coisa que somente o culpado saiba, e com Alden a prudência não servia de nada. Lera os autos de quase todas aquelas mortes, e alguns fora ele quem os escrevera. Podia descrever cada porta e cada testemunha sem ter estado em nenhum dos lugares. Era o único homem em Veridion cujo conhecimento perfeito dos crimes não significava coisa alguma.
+
+Reparei em mim, e registro-o, uma pressa considerável de o desmentir. Podia estar doente. Podia estar sob coação de uma Casa, ou sofrer de uma dessas maldições que põem na memória de um homem lembranças de outro. Apresentei-lhe as hipóteses uma a uma, sob a forma de perguntas. Deixou-me terminar e observou, com brandura, que eu as fazia na ordem errada, pois começava pelas que o inocentavam. Eu lhe ensinara a regra. A observação irritou-me o bastante para que eu voltasse a trabalhar.
+
+Restava Emeric, e nos autos de Emeric faltava uma coisa que só eu sabia que faltava. Perguntei-lhe o que era.
+
+Demorou a responder. Durante aquela noite, falou dos outros mortos com voz igual, e foi somente nesse ponto que a voz lhe falhou.
+
+"O caderno. O senhor nunca escreveu que faltava. Procurei nos autos todos os meses, durante um ano, para ver se escrevia."
+
+Estava na casa dele, atrás da terceira tábua do armário de livros. Mandei dois homens, que não sabiam o que buscavam nem de quem era a casa, e voltaram em menos de uma hora com o caderno dentro de um lenço. O barbante conservava o nó, um nó de pescador que Emeric aprendera com o pai. Alden nunca o desatara, ou aprendera a refazê-lo. Desatei-o eu. Li a lista, contei as catorze linhas, li a frase que estava embaixo e tornei a dar o nó, que me saiu malfeito, e assim está.
+
+Não sei quanto tempo passou. Quando levantei os olhos, ele continuava com as mãos sobre a mesa, e percebi que esperava, sem impaciência, que eu fizesse a pergunta seguinte. Ocorreu-me que Emeric nos ensinara isso, a ele e a mim.
+
+## 9.4. Da vela
+
+Ignorávamos ainda como nove mortes podiam não ter deixado uma assinatura. A justiça das cidades arcanas descansa há mais de mil anos sobre a certeza de que todo mago se inscreve no que faz, e perguntei a Alden como a contornara. Esperava ouvir falar de um artefato ou de um leitor comprado. Pediu uma vela e um leitor.
+
+Respondi que não aceitaria menos de três, e que nenhum saberia dos outros. Mandei acordá-los, distribuí-os por salas diferentes e desatei-lhe as mãos, contra a vontade dele, para observar tudo o que fizesse com elas. Não fez nada. Olhou para o pavio, a dois passos de distância, e o pavio acendeu-se. Vi mil velas acesas daquele modo, e em todas senti o que sente quem está habituado a viver entre magos, um leve repuxar no ar, como quando alguém passa por trás da nossa cadeira. Dessa vez não passou ninguém. Havia uma vela apagada, e depois havia uma vela acesa.
+
+O primeiro leitor, jovem e sonolento, disse que fora acesa com fósforo e perguntou se era só isso. O segundo não encontrou nada, repetiu duas vezes a leitura e sugeriu que talvez estivesse adoecendo. A terceira era Hedda Lorne. Ficou muito tempo com a mão perto da chama, e depois limpou-a na saia, embora não houvesse o que limpar. Disse que um fósforo deixa sempre alguma coisa, a mão de quem o riscou, a caixa de onde veio, e que aquilo parecia ter sido lavado. Então perguntou, sem olhar para mim, quem tinha morrido.
+
+A regra das três leituras foi criada para que não se condenasse um inocente. Naquela noite, as três concordavam, e o que atestavam era que ninguém havia feito aquilo. Pensei nas sentenças que eu ajudara a escrever com a frase "não há resíduo que indique autoria", e na quantidade de portas que a frase havia fechado. Alden saiu de trás do biombo e estendeu os pulsos. Refiz o nó com o cordão da cortina, sabendo os dois que não prendia nada.
+
+## 9.5. Do motivo
+
+Só então falou do pacto, e contou-me em poucas palavras o que o leitor conhece com mais vagar. Perguntei-lhe por que viera naquela noite, e não um ano antes, nem depois da primeira morte, nem depois da sétima. Descreveu-me a mesa, o pão, a estrebaria e a tranca.
+
+"O senhor precisa me manter longe deles", disse. "Não me importa como."
+
+Notei que não pedia clemência, e que tampouco pedia castigo. Em nenhum momento dos dias seguintes falou de expiação, palavra de que os culpados gostam muito. Falava de si como de um cão que tivesse mordido, com pesar e sem ilusões, e a sua única preocupação era a altura da cerca.
+
+Perguntei-lhe se, ao aceitar a oferta, se lembrava do que as academias ensinam. Respondeu que lera Asterion no primeiro ano, que se lembrava perfeitamente e que achara que o preço seria dele. Muita gente a quem repeti essa resposta se comoveu com ela. Eu tinha ao lado do tinteiro o caderno de Emeric e considerei-a a pior frase do depoimento. Disse-lhe isso com menos cuidado do que emprego agora. Alden não se defendeu e perguntou se eu lhe podia dar água.
+
+## 9.6. Do selo
+
+Havia uma dificuldade que me ocorreu tarde. Eu não tinha autoridade para prendê-lo. Um arquimago somente pode ser julgado pelos pares e encarcerado por ordem do conselho, e o conselho não se reúne de madrugada. Se o retivesse, cometeria uma falta grave. Se o mandasse para casa enquanto as Casas discutiam o procedimento, devolvia-o à estrada de Orvel.
+
+Ele pensara nisso antes de mim. Pediu-me que tirasse do bolso interno do seu casaco um embrulho, e achei o selo de arquimago envolto em papel, e no papel uma renúncia ao grau, datada da véspera, por incapacidade. Sem o selo, era um cidadão que confessara nove assassinatos, e um cidadão eu podia prender. Procurei um erro na redação e não encontrei. Haviam sido precisos quase vinte anos para que o filho de um arrendatário chegasse àquele pedaço de metal, e ele o deixou sobre a minha mesa, entre o tinteiro e o caderno, como quem devolve uma ferramenta emprestada.
+
+## 9.7. Do presidente
+
+Aurelius chegou com o dia. Eu lhe mandara uma única linha, e ele a entendera como eu entendera o mensageiro, de modo que entrou exigindo os nomes de quem ousara ameaçar o seu amigo. Mostrei-lhe a renúncia. Declarou que era falsa. Mostrei-lhe a lista dos mortos, e respondeu que Alden estava doente e que eu devia envergonhar-me de ter posto por escrito os delírios de um doente. Dirigia-se a mim e olhava para ele, à espera de que me desmentisse.
+
+"Leia a outra", disse Alden.
+
+A outra era a dos incêndios. Li o primeiro endereço e depois o segundo. Aurelius reconheceu, uma por uma, as suas propriedades, e a certa altura procurou com a mão o encosto da cadeira. Quando cheguei à casa da colina, pediu-me que parasse.
+
+Alden disse que esperara até que todos saíssem. Aurelius respondeu que o menino tinha catorze anos e ainda dormia calçado.
+
+Isso Alden não sabia. Vi a informação chegar. Abriu a boca, e o que quer que fosse dizer ficou por ali. O velho contemplou-o por algum tempo, sem cólera, com uma espécie de curiosidade cansada, e perguntou-lhe se era verdade que a família vivia em Orvel. Era. Perguntou-lhe então de quem eram as terras, e Alden disse que eram dele.
+
+Aurelius não fez outras perguntas. Saiu apoiando-se ao batente, e dali em diante, pelo que sei, nunca mais pronunciou aquele nome, muito antes de alguém lhe ordenar que o esquecesse. Alguns dias mais tarde mandou buscar o livro de rendas do ano de 1405, e disseram-me que procurou nele, durante uma tarde inteira, um homem de quem não se lembrava.
+
+## 9.8. De Marta Stroud
+
+Alden desceu para a cela por vontade própria, entre quatro magos que tinham mais medo do que ele. Fechei o corredor e saí para fazer a única visita que não podia ser adiada.
+
+Marta mora em cima de uma encadernação, na rua que desce para o canal. Escolheu continuar ali. Quando abriu a porta e me viu com a roupa da véspera, mandou a filha descer para a oficina. Durante três anos eu lhe repetira que o caso permanecia aberto, e ela tivera a delicadeza de fingir que acreditava. Disse-lhe que havia um culpado, que confessara e estava preso. Perguntou o nome. Quando o ouviu, sentou-se.
+
+"Ele jantou aqui na semana do aniversário da menina", disse.
+
+Contou-me que Alden não faltara a nenhum, desde o enterro. Trazia livros. Consertara o telhado no inverno anterior. A bolsa que lhe entregara no cemitério, em nome dos colegas, ela gastara no aprendizado da filha, e queria saber se era obrigada a devolvê-la. Respondi que não. Quis saber também se o marido tinha sofrido, e respondi que não, embora ainda não houvesse feito essa pergunta.
+
+Eu levara o caderno para lhe mostrar. Era prova, e tive de trazê-lo de volta. Marta segurou-o durante algum tempo, sem o abrir, passou o dedo sobre o barbante e observou que aquele nó não era dele. Disse-lhe que era meu.
+
+Voltei à casa dos investigadores no meio da tarde para ordenar os papéis. A lâmpada da sala, das que a escola carrega de mana e que duram uma estação inteira, estava quase apagada, e terminei o registro à luz da vela que Alden havia acendido. Na manhã seguinte pedi ao zelador que trocasse a lâmpada. Respondeu-me que a trocara na véspera.
