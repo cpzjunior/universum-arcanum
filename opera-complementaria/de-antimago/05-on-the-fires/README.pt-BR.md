@@ -32,7 +32,7 @@ Dormiu naquela noite doze horas seguidas.
 
 ## 5.4. Do Justiceiro Piromante
 
-Seguiram-se, em menos de quatro meses, dois celeiros, um entreposto no porto, uma casa de barcos, uma fiação e um depósito de vinhos. O método não variou. Alden vigiava o lugar, assegurava-se de que estivesse vazio, entrava e saía, e pela manhã apresentava-se ao serviço. Num dos celeiros achou dois viajantes dormindo, retirou-se sem os acordar e só voltou na semana seguinte, quando o lugar estava vazio. Tinha orgulho desse cuidado, que os seus defensores ainda hoje invocam.
+Seguiram-se, em menos de quatro meses, dois celeiros, um entreposto no porto, uma casa de barcos, uma fiação e um depósito de vinhos. O método não variou. Alden vigiava o lugar, assegurava-se de que estivesse vazio, entrava e saía, e, de volta à cidade, apresentava-se ao serviço. Num dos celeiros achou dois viajantes dormindo, retirou-se sem os acordar e só voltou na semana seguinte, quando o lugar estava vazio. Tinha orgulho desse cuidado, que os seus defensores ainda hoje invocam.
 
 Os nossos leitores nada encontravam. Como o mesmo dono era atingido em toda parte, supôs-se uma guerra entre Casas, conduzida por mercenários estrangeiros com alguma técnica nova de ocultação. A hipótese era elegante e explicava tudo. Interrogamos os inimigos de Aurelius, que eram muitos e que se declararam todos inocentes com a mesma satisfação mal contida. Dos incêndios, eu próprio assinei o relatório em que se recomendava vigiar a fronteira.
 

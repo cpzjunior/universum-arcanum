@@ -1,6 +1,6 @@
 # Introdução
 
-Escrito por Osmund Kerr, Arquimago da Ordem Arcana de Aurelion, Investigador-Chefe de Veridion e Mestre da Leitura de Assinaturas, no ano de 1433 da Quarta Era, em três exemplares, nenhum dos quais deveria existir.
+Escrito por Marcian Corvinus, Arquimago da Ordem Arcana de Aurelion, Investigador-Chefe de Veridion e Mestre da Leitura de Assinaturas, no ano de 1433 da Quarta Era, em três exemplares, nenhum dos quais deveria existir.
 
 O homem de quem trata este livro chamava-se Alden. Começo pelo nome porque recebi ordem de suprimi-lo, e parece-me honesto que o leitor saiba, desde a primeira página, que espécie de documento tem nas mãos. No outono de 1431, poucas semanas depois de encontrado o seu corpo, o conselho das Casas de Veridion condenou-o à pena que as cidades arcanas reservam a quem emprega para o crime a capacidade de romper o laço entre o ato e o seu autor. O condenado é retirado dos anais, das genealogias e dos arquivos, e a sentença, concluída a tarefa, desaparece com ele. Coube-me executá-la, por ser eu quem melhor conhecia os papéis. Executei-a com o zelo que se esperava de mim e, antes de entregar os autos ao fogo, copiei-os. Não ignoro o nome que os meus pares dariam a esse procedimento, e poupo-lhes o trabalho de o procurar: é desobediência, e foi cometida com método.
 

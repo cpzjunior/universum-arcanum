@@ -4,9 +4,9 @@ Chego à noite em que este caso começou para mim. O leitor traz do que leu uma 
 
 ## 9.1. Da porta dos fundos
 
-A casa dos investigadores tem duas entradas. Pela da frente chegam as famílias que perderam uma joia ou um herdeiro, e pela dos fundos o resto de Veridion, com o chapéu sobre os olhos. O porteiro desta última, Bento Ulm, ocupa o posto há mais tempo do que eu o meu e tem por princípio não reconhecer ninguém. Numa noite de chuva, no fim do verão de 1431, reconheceu um arquimago, sem capa, encharcado, que lhe pediu desculpas pelo horário.
+A casa dos investigadores tem duas entradas. Pela da frente chegam as famílias que perderam uma joia ou um herdeiro, e pela dos fundos o resto de Veridion, com o chapéu sobre os olhos. O porteiro desta última, Benth Ulm, ocupa o posto há mais tempo do que eu o meu e tem por princípio não reconhecer ninguém. Numa noite de chuva, no fim do verão de 1431, reconheceu um arquimago, sem capa, encharcado, que lhe pediu desculpas pelo horário.
 
-Alden solicitou que me chamassem, que ninguém mais entrasse na sala e que lhe atassem as mãos. Bento riu. O outro estendeu os pulsos e ficou assim até que ele parasse. Como não havia corda na portaria, usou-se o cordão da cortina, com um nó que qualquer criança desfaria. Perguntei mais tarde a Bento por que obedecera a um pedido tão extravagante, e respondeu-me que o homem parecia aliviado.
+Alden solicitou que me chamassem, que ninguém mais entrasse na sala e que lhe atassem as mãos. Benth riu. O outro estendeu os pulsos e ficou assim até que ele parasse. Como não havia corda na portaria, usou-se o cordão da cortina, com um nó que qualquer criança desfaria. Perguntei mais tarde a Benth por que obedecera a um pedido tão extravagante, e respondeu-me que o homem parecia aliviado.
 
 Eu não dormia. Naqueles meses dormia-se pouco em Veridion, e os que tinham cargo dormiam menos. O mensageiro disse-me que o arquimago Alden me esperava na sala dos interrogatórios, e entendi, naturalmente, que ele trazia um preso.
 
@@ -76,16 +76,16 @@ Isso Alden não sabia. Vi a informação chegar. Abriu a boca, e o que quer que 
 
 Aurelius não fez outras perguntas. Saiu apoiando-se ao batente, e dali em diante, pelo que sei, nunca mais pronunciou aquele nome, muito antes de alguém lhe ordenar que o esquecesse. Alguns dias mais tarde mandou buscar o livro de rendas do ano de 1405, e disseram-me que procurou nele, durante uma tarde inteira, um homem de quem não se lembrava.
 
-## 9.8. De Marta Stroud
+## 9.8. De Mareth Stroud
 
 Alden desceu para a cela por vontade própria, entre quatro magos que tinham mais medo do que ele. Fechei o corredor e saí para fazer a única visita que não podia ser adiada.
 
-Marta mora em cima de uma encadernação, na rua que desce para o canal. Escolheu continuar ali. Quando abriu a porta e me viu com a roupa da véspera, mandou a filha descer para a oficina. Durante três anos eu lhe repetira que o caso permanecia aberto, e ela tivera a delicadeza de fingir que acreditava. Disse-lhe que havia um culpado, que confessara e estava preso. Perguntou o nome. Quando o ouviu, sentou-se.
+Mareth mora em cima de uma encadernação, na rua que desce para o canal. Escolheu continuar ali. Quando abriu a porta e me viu com a roupa da véspera, mandou a filha descer para a oficina. Durante três anos eu lhe repetira que o caso permanecia aberto, e ela tivera a delicadeza de fingir que acreditava. Disse-lhe que havia um culpado, que confessara e estava preso. Perguntou o nome. Quando o ouviu, sentou-se.
 
 "Ele jantou aqui na semana do aniversário da menina", disse.
 
 Contou-me que Alden não faltara a nenhum, desde o enterro. Trazia livros. Consertara o telhado no inverno anterior. A bolsa que lhe entregara no cemitério, em nome dos colegas, ela gastara no aprendizado da filha, e queria saber se era obrigada a devolvê-la. Respondi que não. Quis saber também se o marido tinha sofrido, e respondi que não, embora ainda não houvesse feito essa pergunta.
 
-Eu levara o caderno para lhe mostrar. Era prova, e tive de trazê-lo de volta. Marta segurou-o durante algum tempo, sem o abrir, passou o dedo sobre o barbante e observou que aquele nó não era dele. Disse-lhe que era meu.
+Eu levara o caderno para lhe mostrar. Era prova, e tive de trazê-lo de volta. Mareth segurou-o durante algum tempo, sem o abrir, passou o dedo sobre o barbante e observou que aquele nó não era dele. Disse-lhe que era meu.
 
 Voltei à casa dos investigadores no meio da tarde para ordenar os papéis. A lâmpada da sala, das que a escola carrega de mana e que duram uma estação inteira, estava quase apagada, e terminei o registro à luz da vela que Alden havia acendido. Na manhã seguinte pedi ao zelador que trocasse a lâmpada. Respondeu-me que a trocara na véspera.
