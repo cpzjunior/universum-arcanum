@@ -34,6 +34,8 @@ Demorou a responder. Durante aquela noite, falou dos outros mortos com voz igual
 
 Estava na casa dele, atrás da terceira tábua do armário de livros. Mandei dois homens, que não sabiam o que buscavam nem de quem era a casa, e voltaram em menos de uma hora com o caderno dentro de um lenço. O barbante conservava o nó, um nó de pescador que Emeric aprendera com o pai. Alden nunca o desatara, ou aprendera a refazê-lo. Desatei-o eu. Li a lista, contei as catorze linhas, li a frase que estava embaixo e tornei a dar o nó, que me saiu malfeito, e assim está.
 
+Perguntei-lhe por que não o queimara. Era a única prova que havia contra ele em toda a cidade, e bastaria uma vela. Respondeu que acendera a vela duas vezes. Depois lembrara-se de que Emeric lhe ensinara, no primeiro mês de ofício, que um investigador não destrói provas.
+
 Não sei quanto tempo passou. Quando levantei os olhos, ele continuava com as mãos sobre a mesa, e percebi que esperava, sem impaciência, que eu fizesse a pergunta seguinte. Ocorreu-me que Emeric nos ensinara isso, a ele e a mim.
 
 ## 9.4. Da vela

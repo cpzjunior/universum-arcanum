@@ -18,7 +18,7 @@ Tiberian foi encontrado no fim do verão de 1424, no escritório de um dos armaz
 
 Alden falou com ele antes. Fez questão de o contar, e com alguma repugnância, porque nenhuma parte da cena correspondera ao que imaginara. Supusera que Tiberian negaria, ou suplicaria, ou se justificaria. O homem ouviu a lista dos seus crimes com atenção, corrigiu uma data e perguntou quanto o visitante queria. Quando compreendeu que não se tratava de dinheiro, pareceu, mais do que assustado, perplexo, como alguém a quem se dirigisse a palavra numa língua que não estudou.
 
-Quando tudo terminou, Alden ficou ainda um momento na sala e falou ao estivador. Disse-lhe que a mulher já podia vestir o preto. Contou-me isso com mais embaraço do que me contara a morte, e acrescentou que, dali em diante, o fez sempre. Dizia uma frase a quem aquele homem houvesse destruído. Não supunha que o ouvissem. Parecia-lhe apenas que alguém devia avisá-los.
+Quando tudo terminou, Alden ficou ainda um momento na sala e falou ao estivador. Disse-lhe que a sua família já podia viver em paz. Contou-me isso com mais embaraço do que me contara a morte, e acrescentou que, dali em diante, o fez sempre. Dizia uma frase a quem aquele homem houvesse destruído. Não supunha que o ouvissem. Parecia-lhe apenas que alguém devia avisá-los.
 
 A notícia correu a margem baixa antes do meio-dia. Não houve festa. As mulheres do porto varreram as calçadas, e a viúva do estivador, que já não esperava notícias do marido, mandou os filhos à escola pela primeira vez em um ano. Alden soube de tudo isso à noite. Dormiu bem, e não tentarei explicar de novo por quê.
 
@@ -28,13 +28,15 @@ O costume de deixar as provas junto do morto começou ali. Alden não o fazia po
 
 Entre 1425 e 1426 morreram quatro homens que vou nomear juntos. Baltar Skarn e Orvo Skarn, irmãos, donos de barcos, transportavam pessoas em porões construídos para sal. Hurgan Lamar comprava nas aldeias as dívidas dos lavradores e revendia às minas os devedores. Alden processara os três, em regra, por meios lícitos, e os três haviam saído livres, um por prescrição, outro por morte das testemunhas e o terceiro porque o juiz adoecera na véspera e o substituto não encontrara os autos.
 
-Mais do que a lembrança do que fizeram, convém registrar o que se achou depois deles. Num barco dos irmãos Skarn, ancorado fora do porto, havia trinta e uma pessoas vivas. Alden mandara para lá uma patrulha com um pretexto qualquer, na mesma madrugada em que os matara. Entre os papéis de Lamar estavam mil e duzentas escrituras de dívida, que ele deixou sobre a mesa, abertas, para que a nossa casa não pudesse ignorá-las. Aos que os Skarn haviam lançado ao mar, quando a carga pesava demais, disse que o porão estava aberto. Aos de Lamar, que não deviam mais nada. Quem quiser defender Alden deve apoiar-se nesse ano. Trinta e uma pessoas dormiram em terra firme porque ele não esperou por nós, e nós, eu sei a que horas chegaríamos.
+Mais do que a lembrança do que fizeram, convém registrar o que se achou depois deles. Num barco dos irmãos Skarn, ancorado fora do porto, havia trinta e uma pessoas vivas. Alden mandara para lá uma patrulha com um pretexto qualquer, na mesma madrugada em que os matara. Entre os papéis de Lamar estavam mil e duzentas escrituras de dívida, que ele deixou sobre a mesa, abertas, para que a nossa casa não pudesse ignorá-las. Aos que os Skarn haviam lançado ao mar, quando a carga pesava demais, disse que os grilhões estavam soltos. Aos de Lamar, que não deviam mais nada. Quem quiser defender Alden deve apoiar-se nesse ano. Trinta e uma pessoas dormiram em terra firme porque ele não esperou por nós, e nós, eu sei a que horas chegaríamos.
 
-O quarto foi Lucian Dorvanus. Alden entrou-lhe em casa pela quinta vez no inverno de 1426 e encontrou-o na biblioteca, atrás de doze barreiras, revendo as provas da segunda edição do seu tratado. Não conversou com ele. Quando terminou, subiu ao último andar, quebrou o instrumento e sentou-se na cadeira que tinha pó. O rapaz de uniforme escreveu ainda por algum tempo e parou. Passou então a repetir outro gesto, muito breve, que Alden levou parte da noite para compreender. Protegia o rosto com o braço. Alden disse-lhe que já podia baixá-lo, e esperou, como se ele pudesse obedecer. Para fazê-lo descansar era preciso o ritual, que Alden acompanhara durante quatro noites no cemitério e que não sabia conduzir. Deixou aberta a porta do último andar e uma lâmpada acesa na escada.
+O quarto foi Lucian Dorvanus. Alden procurara longamente uma forma de abrir investigação contra ele, uma carroça sem licença, um recibo, uma queixa de vizinho, qualquer coisa que o conduzisse por meios lícitos até o último andar. Não havia nenhuma. No inverno de 1426 acabou-se-lhe a paciência, e decidiu-se por uma abordagem mais direta. Entrou na casa pela quinta vez e encontrou-o na biblioteca, atrás de doze barreiras, revendo as provas da segunda edição do seu tratado. Não teve vontade de conversar. Tratou apenas de garantir que o último momento daquele homem fosse de puro horror, e, a julgar pelo rosto que encontramos, conseguiu-o. Quando terminou, subiu ao último andar, quebrou o instrumento e sentou-se na cadeira que tinha pó. O rapaz de uniforme escreveu ainda por algum tempo e parou. Passou então a repetir outro gesto, muito breve, que Alden levou parte da noite para compreender. Protegia o rosto com o braço. Alden disse-lhe que já podia baixá-lo, e esperou, como se ele pudesse obedecer. Para fazê-lo descansar era preciso o ritual, que Alden acompanhara durante quatro noites no cemitério e que não sabia conduzir. Deixou aberta a porta do último andar e uma lâmpada acesa na escada.
 
 Encontramos o rapaz antes de encontrarmos o dono da casa. Mandei vir a mesma mestra, que trabalhou outras quatro noites, e ele fechou os olhos na última. Ninguém soube dizer como se chamava. Nos livros da casa constava que se despedira sem aviso, com um mês de salário por receber.
 
 As provas estavam todas ali, como das outras vezes, e foi a única em que o conselho preferiu não as publicar. Dorvanus foi sepultado poucos dias depois, com as honras devidas a um arquimago. O elogio fúnebre mencionou a sua dedicação aos mortos.
+
+Deu-se então um fato curioso. No mês que se seguiu ao enterro, os outros três instrumentos extraviados foram recuperados. O primeiro apareceu na nossa portaria, embrulhado em pano, sem que Benth Ulm reconhecesse quem o deixara. O segundo estava numa sala de aula, dentro de um armário que se abria todos os dias. O terceiro voltou à prateleira de onde sumira, e onde já se havia procurado duas vezes. Corrigiram-se os inventários sem comentário. Os curiosos, ao que parece, haviam entendido o recado.
 
 ## 7.4. Da conta de Marrel
 
@@ -90,9 +92,13 @@ Emeric perguntou-lhe numa noite de outono, depois do jantar. Estavam à mesa os 
 
 Diante das tinturarias, Emeric mostrou-lhe a página. Disse que não havia falado com ninguém, nem com Mareth, nem comigo, pois não achava correto fazê-lo antes de o ouvir. Pediu desculpas pela lista. Tinha a certeza de que existia uma razão que não lhe ocorrera, e que ficaria contente em saber qual era.
 
-Depois esperou, como fazia sempre, e Alden não disse nada.
+Depois esperou, como fazia sempre.
 
-Disse-o depois. Das outras vezes falara a quem o morto havia destruído, e procurou, por hábito, a quem falar. Emeric não destruíra ninguém. Restava ele próprio, e foi a ele que Alden se dirigiu.
+Alden contou-lhe tudo. Foi a única vez que o fez antes daquela noite de chuva em que bateu à nossa porta. Deu-lhe os nomes, um por um, e tentou explicar-se. Falou-lhe do poço de Marrel e de Anneth Vess, das testemunhas que mudavam de casa, dos autos que desapareciam de um depósito com uma só porta. Falou do barco dos Skarn e do rapaz que protegia o rosto. Emeric ouviu até o fim, sem o interromper, e fez depois três perguntas, sobre duas datas e uma porta. Anotou as respostas. Disse que acreditava em tudo, que lamentava, e que na manhã seguinte iriam os dois falar comigo. Era melhor que Alden se apresentasse por vontade própria, porque isso pesaria a seu favor.
+
+Alden pediu-lhe que esperasse. Pediu um ano, depois um mês. Emeric respondeu que lhe dava até o amanhecer. Não o disse com dureza. Queria-lhe bem, como a poucos, e em vinte anos de ofício nunca deixara de entregar um culpado. Alden conhecia-o o bastante para saber qual das duas coisas falava mais alto. A decisão estava tomada, e nenhuma explicação a mudaria. Emeric atou o barbante do caderno, guardou-o no bolso e voltou-se para o caminho de casa.
+
+Das outras vezes, quando tudo terminava, Alden falava a quem o morto havia destruído, e procurou, por hábito, a quem falar. Emeric não destruíra ninguém. Restava ele próprio, e foi a ele que Alden se dirigiu.
 
 "Sinto muito, mas Veridion ainda precisa de mim."
 
@@ -102,7 +108,7 @@ O berço continua na casa. A menina guarda nele os livros.
 
 ## 7.7. Do que fiz então
 
-Os leitores não acharam coisa alguma, e o médico escreveu que Emeric escorregara. A cidade aceitou a explicação sem dificuldade, porque o justiceiro deixava sempre as provas à vista, e junto de Emeric não havia nenhuma. Ele nascera num barco e não escorregava. Notei também que o caderno não estava com o corpo nem na casa. Deixei essa falta fora dos autos e não a comentei com ninguém, porque um caderno de investigador só interessa a outro investigador, e eu começava a temer que o assassino comesse à nossa mesa. Foi a melhor dedução da minha carreira.
+Os leitores não acharam coisa alguma, e o médico escreveu que Emeric escorregara. A cidade aceitou a explicação sem dificuldade, porque o justiceiro deixava sempre as provas à vista, e junto dele não havia nenhuma. Emeric, porém, nascera num barco e não escorregava. Notei também que o caderno não estava com o corpo nem na casa. Deixei essa falta fora dos autos e não a comentei com ninguém, porque um caderno de investigador só interessa a outro investigador, e eu começava a temer que o assassino comesse à nossa mesa. Foi a melhor dedução da minha carreira.
 
 Levei-a a Alden naquele inverno. Não lhe falei do caderno, por hábito e não por desconfiança, mas disse-lhe que Emeric fora morto e pedi-lhe que me ajudasse a pensar. Ouviu-me com atenção e fez boas perguntas. Uma delas conduziu-me a um tintureiro que discutira com Emeric por causa de uma dívida. Mantive-o preso quatro dias. Chamava-se Symon Vash, não tinha feito nada, e ao sair já não tinha emprego. Alden arranjou-lhe outro.
 
@@ -111,6 +117,16 @@ Perguntei-lhe, no quarto dia do depoimento, se se arrependia. Esperara três ano
 Explicou-me a conta porque eu lha pedi. Se Emeric falasse, cairiam por terra os dezenove processos, e os catorze condenados voltariam para casa. As minas tornariam a encher-se. As escrituras de Hurgan Lamar recuperariam o valor. De um lado havia um homem e do outro algumas centenas, e Alden aprendera cedo, diante de uma folha bem calculada, como se decide entre uma coluna e a outra. Fizera o que podia ser feito. Não mencionou quem lhe mostrara a folha, e não creio que o calasse por cortesia. Supunha que eu soubesse.
 
 Observei-lhe que Emeric não era uma coluna. Respondeu que os de Marrel também não eram.
+
+Perdi então a compostura, o que não me acontecia naquela casa desde os tempos de aprendiz. Disse-lhe que Emeric lhe dera a mesa, o ofício e o casaco, que me pedira para ele o caso de Thekla Moor, a fim de que tivesse uma vitória sua, e que morrera por ter tido a delicadeza de o ouvir primeiro. Levantei-me. Creio que gritei. Alden levantou-se também. Perguntou-me quem havia arquivado o processo de Tiberian, quem havia vendido o de Reth, quem lhe mostrara a folha e lhe ensinara a fazer a conta. A cada porta que eu fechava, disse, ele tivera de abrir outra, e Emeric fora achar-se diante da última.
+
+"Se o senhor tivesse feito o seu trabalho uma única vez, ele estaria vivo."
+
+Respondi que quem o lançara ao canal não fora eu. Havia entre nós uma mesa pregada ao chão, e não sei o que teria acontecido sem ela.
+
+Foi ele quem parou. Calou-se no meio de uma palavra, com a cabeça um pouco inclinada, como quem ouve passos no quarto ao lado, sentou-se e pôs as duas mãos abertas sobre a mesa. Respirou muitas vezes, contando. A lâmpada, que se trocara de manhã, baixara até quase se apagar. Disse-me por fim, em voz muito baixa, que aquela raiva não era dele. Conhecia a sua, vivia com ela desde menino, e saberia reconhecê-la no escuro. Essa chegara pronta. Pediu-me que me sentasse e que não o fizesse gritar outra vez, porque alguém estava gostando da conversa.
+
+Sentei-me. A minha raiva era minha, e eu não tinha a quem a atribuir.
 
 Um homem que se desculpasse teria sido fácil de desprezar, e outro, que chorasse, talvez não fosse impossível de perdoar. Alden não me concedeu nenhum dos dois. Tinha amado Emeric e tinha-o matado, e pôs os dois fatos sobre a mesa, um ao lado do outro, sem pedir que o primeiro atenuasse o segundo. Contou-me que, depois do canal, esperara pelo sossego a que se acostumara e que durante três meses não sentira coisa alguma. Continuara trabalhando, porque, se parasse, Emeric teria morrido por nada.
 
