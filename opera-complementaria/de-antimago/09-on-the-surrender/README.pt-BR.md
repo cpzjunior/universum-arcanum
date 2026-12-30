@@ -82,7 +82,7 @@ Alden desceu para a cela por vontade própria, entre quatro magos que tinham mai
 
 Mareth mora em cima de uma encadernação, na rua que desce para o canal. Escolheu continuar ali. Quando abriu a porta e me viu com a roupa da véspera, mandou a filha descer para a oficina. Durante três anos eu lhe repetira que o caso permanecia aberto, e ela tivera a delicadeza de fingir que acreditava. Disse-lhe que havia um culpado, que confessara e estava preso. Perguntou o nome. Quando o ouviu, sentou-se.
 
-"Ele jantou aqui na semana do aniversário da menina", disse.
+"Ele jantou aqui no aniversário da menina", disse.
 
 Contou-me que Alden não faltara a nenhum, desde o enterro. Trazia livros. Consertara o telhado no inverno anterior. A bolsa que lhe entregara no cemitério, em nome dos colegas, ela gastara no aprendizado da filha, e queria saber se era obrigada a devolvê-la. Respondi que não. Quis saber também se o marido tinha sofrido, e respondi que não, embora ainda não houvesse feito essa pergunta.
 

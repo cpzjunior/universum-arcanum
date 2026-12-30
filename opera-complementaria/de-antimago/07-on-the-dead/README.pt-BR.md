@@ -30,7 +30,7 @@ O quarto foi Lucian Dorvanus. Alden entrou-lhe em casa pela quinta vez no invern
 
 Encontramos o rapaz antes de encontrarmos o dono da casa. Mandei vir a mesma mestra, que trabalhou outras quatro noites, e ele fechou os olhos na última. Ninguém soube dizer como se chamava. Nos livros da casa constava que se despedira sem aviso, com um mês de salário por receber.
 
-Dorvanus foi sepultado na mesma semana, com as honras devidas a um arquimago. O elogio fúnebre mencionou a sua dedicação aos mortos.
+Dorvanus foi sepultado poucos dias depois, com as honras devidas a um arquimago. O elogio fúnebre mencionou a sua dedicação aos mortos.
 
 ## 7.4. Da conta de Marrel
 
@@ -92,6 +92,6 @@ Procurei naquele raciocínio um erro, como se procura num processo, linha por li
 
 O oitavo foi um escrivão do porto. Chamava-se Tobin Pell, tinha cinquenta e três anos e uma coleção de conchas. Numa madrugada de 1429, viu Alden sair de um prédio em que não devia ter estado, e no dia seguinte cumprimentou-o na rua.
 
-Era possível que o cumprimento não quisesse dizer nada. Alden refletiu sobre isso durante uma semana. Depois do que fizera a Emeric, explicou-me, teria sido absurdo hesitar por causa de um desconhecido, e reconheceu que nesse raciocínio estava tudo o que eu desejava saber. Quem mata um amigo para guardar um segredo aumenta o valor do segredo, e fica obrigado a pagar por ele, daí em diante, qualquer preço menor.
+Era possível que o cumprimento não quisesse dizer nada. Alden refletiu sobre isso durante vários dias. Depois do que fizera a Emeric, explicou-me, teria sido absurdo hesitar por causa de um desconhecido, e reconheceu que nesse raciocínio estava tudo o que eu desejava saber. Quem mata um amigo para guardar um segredo aumenta o valor do segredo, e fica obrigado a pagar por ele, daí em diante, qualquer preço menor.
 
 Pell consta do registro dos afogados, com uma linha. Não tinha família. A senhoria vendeu-lhe os móveis e ficou com as conchas. Fui vê-las. Estão numa caixa de madeira, cada uma com uma etiqueta que diz onde foi achada, em que dia e se fazia sol.
