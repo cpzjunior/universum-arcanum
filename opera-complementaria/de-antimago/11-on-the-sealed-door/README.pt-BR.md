@@ -18,7 +18,7 @@ Partimos seis. O conselho designou dois representantes, para que houvesse testem
 
 Nenhum dos dois me perguntou o que Alden fizera. Sabiam-no pelas folhas. Yvar quis saber apenas se ele estava sozinho.
 
-Viajamos cinco dias, primeiro de trem, depois a cavalo e por fim a pé. Os representantes conversavam entre si. Na terceira noite, junto ao fogo, Sabeth me disse que tinha uma coisa a declarar e perguntou se era preciso escrevê-la. Fora ela, em 1416, quem lhe falara da ruína. Recebera uma carta em que ele pedia trabalho, e respondera por gracejo, para o fazer rir, que o único serviço disponível era um buraco de onde os magos saíam sem conseguir acender um cachimbo. Entregara a carta a um carroceiro e esquecera-se dela durante quinze anos. Agora lembrava-se de cada palavra. Queria saber em que coluna se lançava uma coisa dessas.
+Viajamos cinco dias, quatro a cavalo e o último a pé. Os representantes conversavam entre si. Na terceira noite, junto ao fogo, Sabeth me disse que tinha uma coisa a declarar e perguntou se era preciso escrevê-la. Fora ela, em 1416, quem lhe falara da ruína. Recebera uma carta em que ele pedia trabalho, e respondera por gracejo, para o fazer rir, que o único serviço disponível era um buraco de onde os magos saíam sem conseguir acender um cachimbo. Entregara a carta a um carroceiro e esquecera-se dela durante quinze anos. Agora lembrava-se de cada palavra. Queria saber em que coluna se lançava uma coisa dessas.
 
 Procurei uma resposta nos tratados que conheço, e são muitos. Yvar adiantou-se. Disse-lhe que ela indicara um caminho a um homem que sabia andar, e que ele próprio, que tinha uma só mão por culpa do mesmo homem, nunca pensara em lançá-la na conta do pedreiro que fizera o corredor. Sabeth riu, chorou um pouco e foi ver os cavalos. Não escrevi a declaração. Escrevo-a agora por me parecer que lhe devo ao menos a testemunha.
 
@@ -30,7 +30,7 @@ Descrevi este caminho com as palavras de Alden e acreditava tê-lo compreendido.
 
 Os dois representantes do conselho detiveram-se ali. Alegaram a necessidade de assegurar a retaguarda. Hedda continuou, muito pálida, segurando a ponta da corda. Sabeth ia à frente com a lanterna, uma mulher corpulenta de quase cinquenta anos, dona de estalagem, e indicava-nos onde pôr os pés com a paciência de quem conduz crianças.
 
-Os mortos que Alden mencionara deixaram-nos passar. Estavam de pé ao longo das paredes, voltados todos para o lado de baixo.
+Contávamos com os mortos. Sabeth levava um machado, Yvar um gancho atado ao braço que não tinha mão, e haviam-nos explicado, na véspera, em que ordem deveríamos fugir. Não foi preciso. Estavam de pé ao longo das paredes, dos dois lados, em fileiras tão regulares como as de uma guarnição, voltados todos para o lado de baixo. Vi insígnias de três escolas, aventais de lavrador, um vestido de noiva. Passamos entre eles durante horas, e nenhum se moveu. Sabeth disse-me, sem tirar os olhos do degrau, que teria preferido que nos atacassem.
 
 Seguíamos as marcas de carvão. Havia três espécies delas. As mais recentes eram firmes e espaçadas, e indicavam somente a descida. As de 1416, já esmaecidas, marcavam a ida e a volta. As outras, muito antigas, corriam entre umas e outras, e Alden notara que não haviam sido feitas no sentido da saída. Notara bem. Não observou, ou não me disse, que não estavam todas à mesma altura. A maior parte se achava ao nível do ombro de um homem. Outras estavam mais embaixo. À medida que descíamos, iam ficando raras as altas, e perto do fim só restavam as que uma criança teria traçado, na altura da minha cintura e depois do meu joelho, muito juntas, como se a mão se apressasse. Continuavam até a última porta.
 
@@ -60,7 +60,7 @@ Eram nomes. Haviam sido gravados com a ponta de um prego, por mãos diferentes, 
 
 Yvar soletrou alguns em voz baixa. Notou que a última linha estava muito embaixo e continha somente a primeira letra. Acompanhei-lhe o olhar até a laje que fechava a sala. As marcas de carvão passavam por nós e iam naquela direção.
 
-O nome acompanha cada exemplar, na folha lacrada. Não o escrevo aqui porque não me pertence, e porque receio que ainda haja quem o procure com uma lâmina.
+O nome acompanha cada exemplar, em folha separada e lacrada. Não o escrevo aqui porque não me pertence, e porque receio que ainda haja quem o procure com uma lâmina.
 
 ## 11.6. Da porta
 
