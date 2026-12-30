@@ -16,9 +16,9 @@ Convém explicar o mecanismo, que era perfeito. A destituição de um arquimago 
 
 Aurelius Aurelian Septimus não inscrevia o assunto na pauta. Também não o recusava, visto que uma recusa teria de ser fundamentada e poderia ser contestada. Quando algum conselheiro mais jovem perguntava pelo processo Valerian, o presidente agradecia a lembrança. Não mentia, não violava estatuto algum e não devia explicações, porque a regra, redigida por homens que confiavam no presidente, não previra que alguém as pedisse.
 
-Os motivos de Aurelius só me foram revelados nove anos mais tarde, por ele próprio. O filho mais velho contraíra dívidas de jogo, e alguém as comprara todas, com discrição, e as guardava numa gaveta. O leitor conhece o processo. Nós o aplicávamos aos vizinhos, e Tiberian, que era homem prático, não vira razão para deixar o método aos funcionários.
+Os motivos de Aurelius só me foram revelados nove anos mais tarde, por ele próprio. O seu filho mais velho contraíra dívidas de jogo, em quantidade suficiente para envergonhar a Casa, e Tiberian comprara-as todas, uma a uma, com discrição. Não pretendia cobrá-las. Mandou a Aurelius uma cópia da lista, sem carta que a acompanhasse, e Aurelius compreendeu. Enquanto o processo Valerian não chegasse à pauta, ninguém saberia do filho. Era o mesmo negócio que a nossa casa propunha às cidades vizinhas, e Tiberian, que tantas vezes o aprovara em conselho, não vira razão para deixar o método aos funcionários.
 
-Alden nada sabia da gaveta. Sabia apenas o que via da sua cadeira baixa: um criminoso conhecido de todos, provas reunidas, juízes dispostos a julgar e uma regra legítima no meio do caminho. Lembrou-se da nona cláusula. Contou-me que, na última sessão daquele inverno, um conselheiro voltou a perguntar pelo processo, Aurelius voltou a agradecer, e ele se surpreendeu contando os botões do casaco emprestado, para não se levantar.
+Alden nada sabia dessas dívidas. Sabia apenas o que via da sua cadeira baixa: um criminoso conhecido de todos, provas reunidas, juízes dispostos a julgar e uma regra legítima no meio do caminho. Lembrou-se da nona cláusula. Contou-me que, na última sessão daquele inverno, um conselheiro voltou a perguntar pelo processo, Aurelius voltou a agradecer, e ele se surpreendeu contando os botões do casaco emprestado, para não se levantar.
 
 ## 5.3. Do pavilhão de caça
 
