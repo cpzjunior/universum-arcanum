@@ -46,13 +46,13 @@ A mana da rocha bastava para não morrer. Para viver, a criatura necessitava de 
 
 Em troca, oferecia-lhe uma capacidade que atribuía a uma linhagem extinta, a de agir sem que a ação guardasse a memória do seu autor. Convém compreender bem o que se oferecia, porque o vulgo imagina que o anti-mago perde a magia ou a destrói, e não é assim. A arte de Alden permaneceu intacta, e ele continuaria a praticá-la diante de todos, deixando em cada feitiço a assinatura que era sua e que li inúmeras vezes. O que recebeu foi a faculdade de escolher. Quando quisesse, o laço entre o ato e quem o praticou deixava de se formar. A distinção parecerá sutil a quem nunca investigou um crime. Um homem que não deixasse marcas em circunstância alguma seria descoberto em uma semana, por ser o único mago da cidade de quem não se acharia nenhuma.
 
-Alden perguntou o preço. Tinha aprendido a perguntá-lo, e a criatura elogiou a pergunta. Queria a raiva. Não toda, acrescentou, apenas a que ele produzisse, e poderia recolhê-la de longe, sem lhe causar dor e sem que ele desse pela falta.
+Alden perguntou o preço. Tinha aprendido a perguntá-lo, e a criatura elogiou a pergunta. Queria a raiva. Ele continuaria a senti-la, acrescentou, e ela se alimentaria do que sentisse, sem lhe causar dor e sem que ele desse pela falta.
 
-Alden conhecia as histórias de homens ocupados por dentro, que os aprendizes contam à noite uns aos outros, e recuou um passo antes de dizer qualquer coisa. A criatura pressentiu o receio e adiantou-se a ele. Não entraria no seu corpo, nem precisava disso. Continuaria naquela sala, de onde não podia sair, e ele iria para onde quisesse, senhor de si. Entre os dois haveria somente uma passagem estreita, por onde a raiva desceria até ela. Repetiu-o, com a paciência de quem tranquiliza uma criança, e Alden tranquilizou-se. Era verdade, como tudo o que ela disse. Ele não perguntou se a passagem servia nos dois sentidos, e ela, que lhe elogiara a pergunta anterior, não observou que faltava essa.
+Alden conhecia as histórias de homens ocupados por dentro, que os aprendizes contam à noite uns aos outros, e recuou um passo antes de dizer qualquer coisa. A criatura pressentiu o receio e respondeu-lhe antes que ele o confessasse. Não entraria no seu corpo, nem precisava disso. Ela permaneceria naquela sala, de onde não podia sair, e ele iria para onde quisesse, senhor de si. Entre os dois haveria somente uma conexão, que a distância não enfraquecia, e por ela lhe chegaria a raiva, estivesse ele onde estivesse. Repetiu-o, com a paciência de quem tranquiliza uma criança, e Alden tranquilizou-se. Era verdade, como tudo o que ela disse. Ele não perguntou o que mais podia passar por uma conexão, nem em que sentido, e ela, que lhe elogiara a pergunta anterior, não observou que faltava essa.
 
 Relatou-me esse trecho no segundo dia, e perguntei-lhe o que pensara ao ouvi-lo.
 
-"Que era barato", respondeu.
+"Que era barato", respondeu, e logo achou que dissera pouco. Era a moeda perfeita. A raiva que havia acumulado parecia-lhe não ter fim, e o filho de um homem que passara a vida devendo encontrava, enfim, um credor que aceitava aquilo que ele tinha de sobra.
 
 ## 3.5. Do que a criatura não escondeu
 
