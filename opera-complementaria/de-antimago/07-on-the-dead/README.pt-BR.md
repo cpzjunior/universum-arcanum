@@ -26,9 +26,11 @@ Entre 1425 e 1426 morreram quatro homens que vou nomear juntos. Baltar Skarn e O
 
 Mais do que a lembrança do que fizeram, convém registrar o que se achou depois deles. Num barco dos irmãos Skarn, ancorado fora do porto, havia trinta e uma pessoas vivas. Alden mandara para lá uma patrulha com um pretexto qualquer, na mesma madrugada em que os matara. Entre os papéis de Lamar estavam mil e duzentas escrituras de dívida, que ele deixou sobre a mesa, abertas, para que a nossa casa não pudesse ignorá-las. Quem quiser defender Alden deve apoiar-se nesse ano. Trinta e uma pessoas dormiram em terra firme porque ele não esperou por nós, e nós, eu sei a que horas chegaríamos.
 
-O quarto foi Lucian Dorvanus. Alden entrou-lhe em casa pela quinta vez no inverno de 1426 e encontrou-o na biblioteca, atrás de doze barreiras, revendo as provas da segunda edição do seu tratado. Não conversou com ele. Quando terminou, subiu ao último andar, quebrou o instrumento e sentou-se na cadeira que tinha pó. O rapaz de uniforme escreveu ainda por algum tempo e parou. Passou então a repetir outro gesto, muito breve, que Alden levou parte da noite para compreender. Protegia o rosto com o braço.
+O quarto foi Lucian Dorvanus. Alden entrou-lhe em casa pela quinta vez no inverno de 1426 e encontrou-o na biblioteca, atrás de doze barreiras, revendo as provas da segunda edição do seu tratado. Não conversou com ele. Quando terminou, subiu ao último andar, quebrou o instrumento e sentou-se na cadeira que tinha pó. O rapaz de uniforme escreveu ainda por algum tempo e parou. Passou então a repetir outro gesto, muito breve, que Alden levou parte da noite para compreender. Protegia o rosto com o braço. Para fazê-lo descansar era preciso o ritual, que Alden acompanhara durante quatro noites no cemitério e que não sabia conduzir. Deixou aberta a porta do último andar e uma lâmpada acesa na escada.
 
-Mandei sepultar Dorvanus com as honras devidas a um arquimago. O elogio fúnebre mencionou a sua dedicação aos mortos.
+Encontramos o rapaz antes de encontrarmos o dono da casa. Mandei vir a mesma mestra, que trabalhou outras quatro noites, e ele fechou os olhos na última. Ninguém soube dizer como se chamava. Nos livros da casa constava que se despedira sem aviso, com um mês de salário por receber.
+
+Dorvanus foi sepultado na mesma semana, com as honras devidas a um arquimago. O elogio fúnebre mencionou a sua dedicação aos mortos.
 
 ## 7.4. Da conta de Marrel
 
