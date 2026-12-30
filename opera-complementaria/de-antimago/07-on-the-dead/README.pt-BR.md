@@ -1,6 +1,6 @@
 # 7. Dos Mortos
 
-Alden confessou nove mortes. Trato de oito neste capítulo e deixo a última para o seguinte, por pertencer a outra época e talvez a outra vontade. Dou os nomes de todos, inclusive dos que não merecem ser lembrados, porque a lista de um assassino costuma ser lida depressa, e quem a lê depressa detém-se nos culpados e supõe que os outros se lhes pareçam.
+Alden confessou nove mortes. Trato de sete neste capítulo e deixo as duas últimas para o seguinte, por pertencerem a outra época e talvez a outra vontade. Dou os nomes de todos, inclusive dos que não merecem ser lembrados, porque a lista de um assassino costuma ser lida depressa, e quem a lê depressa detém-se nos culpados e supõe que os outros se lhes pareçam.
 
 ## 7.1. Do processo que não veio
 
@@ -14,35 +14,59 @@ Já ouvi sustentar que, se aquele processo tivesse seguido o seu curso, ninguém
 
 ## 7.2. Do primeiro
 
-Tiberian foi encontrado no fim do verão de 1424, no escritório de um dos armazéns, sentado à mesa, com a pena na mão e uma soma por terminar. Não apresentava ferimento. As barreiras estavam fechadas por dentro, os leitores nada acharam, e os médicos, que não gostam de deixar uma linha em branco, escreveram que o coração lhe parara. Era exato. Limito-me a dizer que não parara sozinho.
+Tiberian foi encontrado no fim do verão de 1424, no escritório de um dos armazéns, sentado à mesa, com a pena na mão e uma soma por terminar. Não apresentava ferimento. As barreiras estavam fechadas por dentro, os leitores nada acharam, e os médicos, que não gostam de deixar uma linha em branco, escreveram que o coração lhe parara. Era exato. Limito-me a dizer que não parara sozinho. Diante dele, abertos na página que convinha, estavam os livros desaparecidos do nosso depósito, que Alden achara no cofre do próprio morto, e por cima dos livros o depoimento do estivador.
 
 Alden falou com ele antes. Fez questão de o contar, e com alguma repugnância, porque nenhuma parte da cena correspondera ao que imaginara. Supusera que Tiberian negaria, ou suplicaria, ou se justificaria. O homem ouviu a lista dos seus crimes com atenção, corrigiu uma data e perguntou quanto o visitante queria. Quando compreendeu que não se tratava de dinheiro, pareceu, mais do que assustado, perplexo, como alguém a quem se dirigisse a palavra numa língua que não estudou.
 
+Quando tudo terminou, Alden ficou ainda um momento na sala e falou ao estivador. Disse-lhe que a mulher já podia vestir o preto. Contou-me isso com mais embaraço do que me contara a morte, e acrescentou que, dali em diante, o fez sempre. Dizia uma frase a quem aquele homem houvesse destruído. Não supunha que o ouvissem. Parecia-lhe apenas que alguém devia avisá-los.
+
 A notícia correu a margem baixa antes do meio-dia. Não houve festa. As mulheres do porto varreram as calçadas, e a viúva do estivador, que já não esperava notícias do marido, mandou os filhos à escola pela primeira vez em um ano. Alden soube de tudo isso à noite. Dormiu bem, e não tentarei explicar de novo por quê.
+
+O costume de deixar as provas junto do morto começou ali. Alden não o fazia por vaidade. Queria que ninguém pudesse abrir um inquérito sobre aquela morte sem ler primeiro o processo sobre aquele homem. O resultado excedeu o que esperava. O conselho, a quem cumpre tranquilizar a cidade, pôde anunciar que se descobrira um criminoso, e deixou para o fim do comunicado, em letra menor, que ele estava morto. Quem nada devia nada tinha a temer, dizia-se, e naquele tempo era verdade. O texto serviu, com pequenas alterações, para os que vieram depois. Entre a gente da margem baixa, o desconhecido tornou-se um benfeitor. As folhas compararam-no ao incendiário de 1422, com mais acerto do que supunham, e nas tabernas bebia-se à sua saúde. Procurávamos um assassino a quem metade da cidade teria escondido em casa.
 
 ## 7.3. Dos que ninguém chorou
 
 Entre 1425 e 1426 morreram quatro homens que vou nomear juntos. Baltar Skarn e Orvo Skarn, irmãos, donos de barcos, transportavam pessoas em porões construídos para sal. Hurgan Lamar comprava nas aldeias as dívidas dos lavradores e revendia às minas os devedores. Alden processara os três, em regra, por meios lícitos, e os três haviam saído livres, um por prescrição, outro por morte das testemunhas e o terceiro porque o juiz adoecera na véspera e o substituto não encontrara os autos.
 
-Mais do que a lembrança do que fizeram, convém registrar o que se achou depois deles. Num barco dos irmãos Skarn, ancorado fora do porto, havia trinta e uma pessoas vivas. Alden mandara para lá uma patrulha com um pretexto qualquer, na mesma madrugada em que os matara. Entre os papéis de Lamar estavam mil e duzentas escrituras de dívida, que ele deixou sobre a mesa, abertas, para que a nossa casa não pudesse ignorá-las. Quem quiser defender Alden deve apoiar-se nesse ano. Trinta e uma pessoas dormiram em terra firme porque ele não esperou por nós, e nós, eu sei a que horas chegaríamos.
+Mais do que a lembrança do que fizeram, convém registrar o que se achou depois deles. Num barco dos irmãos Skarn, ancorado fora do porto, havia trinta e uma pessoas vivas. Alden mandara para lá uma patrulha com um pretexto qualquer, na mesma madrugada em que os matara. Entre os papéis de Lamar estavam mil e duzentas escrituras de dívida, que ele deixou sobre a mesa, abertas, para que a nossa casa não pudesse ignorá-las. Aos que os Skarn haviam lançado ao mar, quando a carga pesava demais, disse que o porão estava aberto. Aos de Lamar, que não deviam mais nada. Quem quiser defender Alden deve apoiar-se nesse ano. Trinta e uma pessoas dormiram em terra firme porque ele não esperou por nós, e nós, eu sei a que horas chegaríamos.
 
-O quarto foi Lucian Dorvanus. Alden entrou-lhe em casa pela quinta vez no inverno de 1426 e encontrou-o na biblioteca, atrás de doze barreiras, revendo as provas da segunda edição do seu tratado. Não conversou com ele. Quando terminou, subiu ao último andar, quebrou o instrumento e sentou-se na cadeira que tinha pó. O rapaz de uniforme escreveu ainda por algum tempo e parou. Passou então a repetir outro gesto, muito breve, que Alden levou parte da noite para compreender. Protegia o rosto com o braço. Para fazê-lo descansar era preciso o ritual, que Alden acompanhara durante quatro noites no cemitério e que não sabia conduzir. Deixou aberta a porta do último andar e uma lâmpada acesa na escada.
+O quarto foi Lucian Dorvanus. Alden entrou-lhe em casa pela quinta vez no inverno de 1426 e encontrou-o na biblioteca, atrás de doze barreiras, revendo as provas da segunda edição do seu tratado. Não conversou com ele. Quando terminou, subiu ao último andar, quebrou o instrumento e sentou-se na cadeira que tinha pó. O rapaz de uniforme escreveu ainda por algum tempo e parou. Passou então a repetir outro gesto, muito breve, que Alden levou parte da noite para compreender. Protegia o rosto com o braço. Alden disse-lhe que já podia baixá-lo, e esperou, como se ele pudesse obedecer. Para fazê-lo descansar era preciso o ritual, que Alden acompanhara durante quatro noites no cemitério e que não sabia conduzir. Deixou aberta a porta do último andar e uma lâmpada acesa na escada.
 
 Encontramos o rapaz antes de encontrarmos o dono da casa. Mandei vir a mesma mestra, que trabalhou outras quatro noites, e ele fechou os olhos na última. Ninguém soube dizer como se chamava. Nos livros da casa constava que se despedira sem aviso, com um mês de salário por receber.
 
-Dorvanus foi sepultado poucos dias depois, com as honras devidas a um arquimago. O elogio fúnebre mencionou a sua dedicação aos mortos.
+As provas estavam todas ali, como das outras vezes, e foi a única em que o conselho preferiu não as publicar. Dorvanus foi sepultado poucos dias depois, com as honras devidas a um arquimago. O elogio fúnebre mencionou a sua dedicação aos mortos.
 
 ## 7.4. Da conta de Marrel
 
 Cassander Reth comandava, em 1427, a guarnição de uma fortaleza a quatro dias de Veridion. Foi o sexto. Alden pediu licença para visitar a família e levou doze dias para voltar.
 
-Reth não foi achado na fortaleza. Um pastor deu com ele em Marrel, sentado no chão da antiga praça, com as costas apoiadas na laje do poço, vestido com o uniforme de gala. De todas as mortes, disse-me Alden, foi a única em que se preocupou com o lugar. Perguntei-lhe se Reth o reconhecera. Não o conhecia. Tivera de explicar-lhe quem era Anneth Vess, e notara que o nome não lhe dizia nada, embora o tivesse lido uma vez, em nossa casa, num processo cujo silêncio a sua cidade ainda pagava em mana.
+Na noite de uma festa, Reth recolheu-se tarde, ainda em uniforme de gala, entrou no quarto às escuras e deu um passo. Alguém abrira ali um portal, rente à soleira, e do outro lado estava o fundo do poço de Marrel. De todas as mortes, disse-me Alden, foi a única em que se preocupou com o lugar.
 
-Dos doze anos combinados faltavam três, e a parte que segue não figura nas gravuras. A cidade de Reth possuía bons leitores, que não encontraram marca alguma no corpo, e bons políticos, que tiraram disso a conclusão mais próxima. Somente Veridion tinha as provas do que se fizera em Marrel, e o morto fora deixado junto delas. Nada disseram. No começo do inverno, a mana dos nossos hospitais deixou de vir.
+Abrir um portal entre dois lugares de Arcania é arte antiga, e quase nunca praticada. Consome o vigor de um círculo inteiro, e exige que se conheçam ambos os lugares palmo a palmo, no escuro, como se conhece a própria cama. A maioria de nós prefere o cavalo. O quarto, Alden visitara-o no ano anterior, à sua maneira. Quanto ao poço, não havia em Arcania outro homem que o conhecesse assim. Descera nele trinta vezes, numa só tarde, e de cada vez subira com alguém.
 
-Os curadores haviam feito um cálculo em 1418, e ninguém pôde queixar-se de que estivesse errado. Morreram naquela estação trezentas e oitenta pessoas que no inverno anterior não teriam morrido. Eram, na maioria, da margem baixa, onde se adoece mais cedo. Alden pediu-me a folha com os números, a mesma que eu lhe mostrara nove anos antes, e levou-a para a sua sala. Encontrei-a entre os seus papéis. No verso, na letra que usava para as coisas que não eram destinadas a ninguém, escreveu o número trinta e um, embaixo o número trezentos e oitenta, traçou uma linha e não fez a operação.
+O vigor não era seu. Contou-me que se preparara para pagar aquele portal com meses de doença, e que, ao erguer a mão, a força lhe chegou de fora, pronta, como se estivesse guardada para isso. Ocorreu-lhe que, depois de tantos anos de ódio, ele a merecia. Tomou o pensamento por seu, e só muito mais tarde estranhou que viesse na terceira pessoa.
 
-Interroguei-o sobre aquela folha. Quis saber se, tornando a encontrar-se diante de Reth e conhecendo o resultado, teria procedido de outro modo. Durante os seis dias do depoimento, foi a única pergunta a que se recusou a responder. Disse que eu tinha feito a mesma conta antes dele, com os mesmos números, e perguntou-me o que eu havia decidido.
+A laje estava no lugar. Haviam-na recolocado sobre a boca do poço em honra dos mortos, e alguém ainda lhe punha flores na primavera. Alden ajoelhou-se junto dela e disse, através da pedra, o nome de Anneth Vess. Reth perguntou quem era. O nome não lhe dizia nada, embora o tivesse lido uma vez, em nossa casa, num processo cujo silêncio a sua cidade ainda pagava em mana. Alden supôs que nunca houvesse significado coisa alguma, e não se preocupou em saber se tinha diante de si o autor daquela morte ou apenas o mandante.
+
+Traçou o fogo à volta do poço, de fora para dentro, com método, e ferveu Reth ali como Reth fervera os outros trinta. Era um mago de guerra, dos melhores, e conjurou contra o calor tudo o que sabia. Um contrafeitiço, porém, procura no feitiço a mão de quem o fez, e naquele não havia mão alguma. Não durou muito.
+
+Quando se fez silêncio, Alden inclinou-se sobre a laje e falou aos trinta, em voz baixa, um por um, na ordem em que os trouxera para cima. Não lhes sabia os nomes e lembrava-se de todos. À mulher que segurava uma chave, disse que a casa já não precisava ser trancada. Ao velho descalço, que o chão estava frio e que não se levantasse. Aos dois que tivera de separar para os poder carregar, que os haviam enterrado juntos. À que tinha um sapato de criança no bolso, que a criança não estava ali. Repetiu-me as trinta frases na cela, sem hesitar em nenhuma.
+
+"Estejam vingados", disse, por fim, a todos.
+
+Apagou as pegadas, recolheu as cinzas e repôs sobre a laje as flores secas, que tivera o cuidado de afastar antes do fogo. Faltava a trigésima primeira, que não morrera no poço. Desceu até o moinho, parou diante da lápide e não leu a homenagem, que conhecia. Prometera a Anneth Vess, nove anos antes, que Reth responderia por aquilo. Disse-lhe que havia respondido. Naquela noite dormiu bem.
+
+Quem descobriu o morto foi um pastor. Estranhou, de manhã, que as ovelhas se tivessem deitado todas em volta da laje, num dia de geada, e pôs a mão na pedra. Ainda estava morna. Alden não deixara papéis dessa vez. O lugar bastava.
+
+Dos doze anos combinados faltavam três, e a parte que segue não figura nas gravuras. A cidade de Reth possuía bons leitores, que não encontraram assinatura alguma na pedra nem no corpo, e bons políticos, que tiraram disso a conclusão mais próxima. Somente Veridion tinha as provas do que se fizera em Marrel, e o morto fora deixado junto delas. Nada disseram.
+
+Um contrato não pode ser rompido, e aquele não o foi. O que havíamos vendido, porém, era o silêncio a respeito de um homem, e, morto o homem, qualquer das partes tinha o direito de pedir a revisão do preço. A cidade de Reth pediu-a no meio do inverno, com toda a cortesia. Queria quatro vezes o valor anterior, e fechou-se em três. As negociações duraram sete dias, o que se considerou rápido. Enquanto duraram, o contrato esteve suspenso, e os carregamentos de mana cessaram.
+
+Os curadores haviam calculado, em 1418, que aquela mana salvava cerca de quatrocentas pessoas em cada inverno, e ninguém pôde queixar-se de que o cálculo estivesse errado. Nos sete dias da suspensão morreram trinta e uma. Mandei contar de novo, e eram trinta e uma. Viviam, na maioria, na margem baixa, onde se adoece mais cedo. Alden pediu-me a folha com os números, a mesma que eu lhe mostrara nove anos antes, e levou-a para a sua sala. Encontrei-a entre os seus papéis. No verso, na letra que usava para as coisas que não eram destinadas a ninguém, escreveu o número trinta e um, embaixo dele outra vez o número trinta e um, traçou uma linha e não fez a operação.
+
+Confessou-me depois que o número parecia persegui-lo. Eram trinta e um no barco dos Skarn, trinta e um em Marrel, trinta e um nos hospitais. Incomodava-o às vezes, disse, como incomoda a um investigador a testemunha que aparece em processos demais.
+
+Interroguei-o sobre aquela folha. Quis saber se, tornando a encontrar-se diante de Reth e conhecendo o resultado, teria procedido de outro modo. Não hesitou. Faria o mesmo, respondeu, porque os mortos mereciam o descanso, e ele também. Perguntei-lhe pelos trinta e um dos hospitais, que não haviam pedido descanso algum. Respondeu que já tirara outros tantos do barco dos Skarn, e que, pelo método de colunas que eu lhe mostrara, aquilo era um empate. Lembrou-me então de que, em 1418, eu tivera diante de mim os mortos de Marrel e os doentes de Veridion, e escolhera os doentes. Ele escolhera os mortos. Quis saber em que a minha escolha era melhor do que a sua. Depois esperou. Calei-me, com raiva, e reconheci naquela espera o ofício de Emeric, que o treinara bem até demais.
 
 ## 7.5. Dos autos particulares
 
@@ -68,17 +92,21 @@ Diante das tinturarias, Emeric mostrou-lhe a página. Disse que não havia falad
 
 Depois esperou, como fazia sempre, e Alden não disse nada.
 
+Disse-o depois. Das outras vezes falara a quem o morto havia destruído, e procurou, por hábito, a quem falar. Emeric não destruíra ninguém. Restava ele próprio, e foi a ele que Alden se dirigiu.
+
+"Sinto muito, mas Veridion ainda precisa de mim."
+
 O corpo foi retirado do canal pela manhã. Naquele dia a água corria azul. Alden estava entre os que o tiraram, e foi ele quem reparou que faltava um botão no casaco e que o procurou na margem até achá-lo. Era o casaco que Emeric lhe emprestara para a primeira sessão do conselho. Carregou o caixão do lado esquerdo, à minha frente. Entregou a Mareth uma bolsa com dinheiro, que disse vir dos colegas, e que nenhum colega havia oferecido.
 
 O berço continua na casa. A menina guarda nele os livros.
 
 ## 7.7. Do que fiz então
 
-Os leitores não acharam coisa alguma, e o médico escreveu que Emeric escorregara. Ele nascera num barco e não escorregava. Notei também que o caderno não estava com o corpo nem na casa. Deixei essa falta fora dos autos e não a comentei com ninguém, porque um caderno de investigador só interessa a outro investigador, e eu começava a temer que o assassino comesse à nossa mesa. Foi a melhor dedução da minha carreira.
+Os leitores não acharam coisa alguma, e o médico escreveu que Emeric escorregara. A cidade aceitou a explicação sem dificuldade, porque o justiceiro deixava sempre as provas à vista, e junto de Emeric não havia nenhuma. Ele nascera num barco e não escorregava. Notei também que o caderno não estava com o corpo nem na casa. Deixei essa falta fora dos autos e não a comentei com ninguém, porque um caderno de investigador só interessa a outro investigador, e eu começava a temer que o assassino comesse à nossa mesa. Foi a melhor dedução da minha carreira.
 
 Levei-a a Alden naquele inverno. Não lhe falei do caderno, por hábito e não por desconfiança, mas disse-lhe que Emeric fora morto e pedi-lhe que me ajudasse a pensar. Ouviu-me com atenção e fez boas perguntas. Uma delas conduziu-me a um tintureiro que discutira com Emeric por causa de uma dívida. Mantive-o preso quatro dias. Chamava-se Symon Vash, não tinha feito nada, e ao sair já não tinha emprego. Alden arranjou-lhe outro.
 
-Perguntei-lhe, no quarto dia do depoimento, se se arrependia. Esperara três anos sem saber a quem fazer essa pergunta, e havia imaginado todas as respostas, menos a que recebi. Disse que não. Não ergueu a voz nem baixou os olhos, e tampouco me pediu que o compreendesse.
+Perguntei-lhe, no quarto dia do depoimento, se se arrependia. Esperara três anos sem saber a quem fazer essa pergunta, e havia imaginado todas as respostas, menos a que recebi. Disse que não. Sentia muito, dissera-o a Emeric e era verdade, mas não se arrependia, e as duas coisas não lhe pareciam contrárias. Não ergueu a voz nem baixou os olhos, e tampouco me pediu que o compreendesse.
 
 Explicou-me a conta porque eu lha pedi. Se Emeric falasse, cairiam por terra os dezenove processos, e os catorze condenados voltariam para casa. As minas tornariam a encher-se. As escrituras de Hurgan Lamar recuperariam o valor. De um lado havia um homem e do outro algumas centenas, e Alden aprendera cedo, diante de uma folha bem calculada, como se decide entre uma coluna e a outra. Fizera o que podia ser feito. Não mencionou quem lhe mostrara a folha, e não creio que o calasse por cortesia. Supunha que eu soubesse.
 
@@ -87,11 +115,3 @@ Observei-lhe que Emeric não era uma coluna. Respondeu que os de Marrel também 
 Um homem que se desculpasse teria sido fácil de desprezar, e outro, que chorasse, talvez não fosse impossível de perdoar. Alden não me concedeu nenhum dos dois. Tinha amado Emeric e tinha-o matado, e pôs os dois fatos sobre a mesa, um ao lado do outro, sem pedir que o primeiro atenuasse o segundo. Contou-me que, depois do canal, esperara pelo sossego a que se acostumara e que durante três meses não sentira coisa alguma. Continuara trabalhando, porque, se parasse, Emeric teria morrido por nada.
 
 Procurei naquele raciocínio um erro, como se procura num processo, linha por linha, e não achei nenhum que não fosse meu. É por isso, mais do que pelo resto, que não lho perdoo.
-
-## 7.8. De Pell
-
-O oitavo foi um escrivão do porto. Chamava-se Tobin Pell, tinha cinquenta e três anos e uma coleção de conchas. Numa madrugada de 1429, viu Alden sair de um prédio em que não devia ter estado, e no dia seguinte cumprimentou-o na rua.
-
-Era possível que o cumprimento não quisesse dizer nada. Alden refletiu sobre isso durante vários dias. Depois do que fizera a Emeric, explicou-me, teria sido absurdo hesitar por causa de um desconhecido, e reconheceu que nesse raciocínio estava tudo o que eu desejava saber. Quem mata um amigo para guardar um segredo aumenta o valor do segredo, e fica obrigado a pagar por ele, daí em diante, qualquer preço menor.
-
-Pell consta do registro dos afogados, com uma linha. Não tinha família. A senhoria vendeu-lhe os móveis e ficou com as conchas. Fui vê-las. Estão numa caixa de madeira, cada uma com uma etiqueta que diz onde foi achada, em que dia e se fazia sol.

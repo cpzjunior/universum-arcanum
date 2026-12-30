@@ -16,7 +16,7 @@ Encontrei-o na cadeira dos interrogados. Conhecia bem a sala, por ter ocupado du
 
 "Eu pedi", respondeu. "Matei nove pessoas. Emeric foi uma delas. Preciso que o senhor escreva isso antes que eu mude de ideia."
 
-Escrevi. A mão obedece ao ofício mesmo quando o resto da pessoa ainda está na porta. Tenho a folha diante de mim, e a letra das primeiras linhas é perfeitamente firme. Alden disse os nomes devagar, na ordem das mortes, esperando que a minha pena o alcançasse, e o leitor já os conhece. Chegado ao nono, explicou-me que não sabia por que matara aquela mulher, e que as contas dela eram muito boas. Perguntei se eram todos. Disse que eram os que sabia dizer.
+Escrevi. A mão obedece ao ofício mesmo quando o resto da pessoa ainda está na porta. Tenho a folha diante de mim, e a letra das primeiras linhas é perfeitamente firme. Alden disse os nomes devagar, na ordem das mortes, esperando que a minha pena o alcançasse, e o leitor já os conhece. Chegado ao nono, explicou-me que não sabia por que matara aquela mulher, e que os registros dela eram muito bons. Perguntei se eram todos. Disse que eram os que sabia dizer.
 
 Anotei a resposta como me foi dada, e só dois dias depois me dei conta de que não era uma evasiva. Mandei rever, nos meses seguintes, os registros de óbito dos últimos três anos, à procura de mortes sem explicação. São cento e quatorze. Uma cidade grande produz esse número sem o auxílio de ninguém, e não sei dizer mais do que isso.
 

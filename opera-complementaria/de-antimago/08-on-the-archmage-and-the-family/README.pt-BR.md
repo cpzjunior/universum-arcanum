@@ -1,6 +1,6 @@
 # 8. Do Arquimago e da Família
 
-No verão de 1429, os arquimagos de Veridion reconheceram Alden como seu igual, e durante pouco mais de um ano ele foi o melhor de nós. Escrevo a frase sabendo o que me custa e o que custará a quem a ler depois do capítulo anterior. Os homens não têm a delicadeza de ser uma coisa só, e o biógrafo que os arruma em ordem crescente de culpa facilita a leitura à custa da verdade. Entre a morte de Tobin Pell e a de Adela Brandt decorreram quase dois anos, em que Alden não matou, não queimou nem invadiu casa alguma, e em que fez mais pela gente de quem descendia do que o conselho fizera em três gerações. Tratarei desse tempo e do modo como acabou.
+No verão de 1429, os arquimagos de Veridion reconheceram Alden como seu igual, e durante pouco mais de um ano ele foi o melhor de nós. Escrevo a frase sabendo o que me custa e o que custará a quem a ler depois do capítulo anterior. Os homens não têm a delicadeza de ser uma coisa só, e o biógrafo que os arruma em ordem crescente de culpa facilita a leitura à custa da verdade. Entre a morte de Emeric Stroud e a seguinte decorreram dois anos, em que Alden não matou ninguém e em que fez mais pela gente de quem descendia do que o conselho fizera em três gerações. Tratarei desse tempo e do modo como acabou.
 
 ## 8.1. Da cidade enfraquecida
 
@@ -36,7 +36,7 @@ Contra o parecer dos colegas, que temiam pela dignidade do grau, abriu a porta d
 
 Vinham pelas razões de sempre: uma parede que ameaçava cair, um filho preso, um patrão que não pagava. Thekla Moor foi agradecer outra vez e aproveitou para se queixar da sobrinha. Lydia Farr levou-lhe um manuscrito restaurado. A filha de Emeric ia com a mãe, sentava-se no último degrau da escada e fazia as lições, e Alden, entre um requerente e outro, tomava-lhe a tabuada. Tenho o registro dessas manhãs, em que anotava o pedido, a providência e a data em que a coisa ficara resolvida. São seiscentos e doze pedidos. A terceira coluna está quase toda preenchida.
 
-Fui lá uma vez, por curiosidade, e fiquei junto à porta. Um pedreiro explicava-lhe um assunto complicado de medidas, enganava-se e recomeçava. Alden não o apressou. Quando o homem saiu, vi-o recostar-se e olhar para a fila que restava, e julguei reconhecer no seu rosto o cansaço de quem está fazendo aquilo para que nasceu. Se me tivessem pedido, naquele momento, que indicasse o homem mais feliz de Veridion, eu não teria hesitado. Perguntei-lhe sobre isso, na cela. Contou-me que era verdade, e que justamente por isso contava os que entravam, todas as manhãs, e pensava que faltavam oito.
+Fui lá uma vez, por curiosidade, e fiquei junto à porta. Um pedreiro explicava-lhe um assunto complicado de medidas, enganava-se e recomeçava. Alden não o apressou. Quando o homem saiu, vi-o recostar-se e olhar para a fila que restava, e julguei reconhecer no seu rosto o cansaço de quem está fazendo aquilo para que nasceu. Se me tivessem pedido, naquele momento, que indicasse o homem mais feliz de Veridion, eu não teria hesitado. Perguntei-lhe sobre isso, na cela. Contou-me que era verdade, e que justamente por isso contava os que entravam, todas as manhãs, e pensava que faltavam sete.
 
 ## 8.5. Das duas colunas
 
@@ -48,15 +48,37 @@ Alden era investigador e tratou o assunto como tal. Comprou um caderno e dividiu
 
 Os colegas atribuíram a mudança ao excesso de trabalho. Tornara-se cortante nas sessões, interrompia, não suportava ser contrariado, e já houvera arquimagos assim, muitos deles excelentes. Recomendei-lhe que descansasse. Alden olhou para mim com uma expressão que, na época, tomei por gratidão, e perguntou-me se eu fazia sempre o mesmo caminho para casa.
 
-## 8.6. De Adela Brandt
+## 8.6. De Titus Pellian
 
-Adela Brandt tinha quarenta e um anos e fazia a escrita de uma tecelagem. Vivia com uma irmã e com o pai de ambas, um velho cego a quem lia as folhas em voz alta. Morreu na primavera de 1431, numa segunda ou terceira hora da noite, no caminho entre a oficina e a rua onde morava. Os vizinhos fizeram uma coleta para o enterro.
+Titus Pellian tinha setenta e um anos, era arquimago havia trinta e guardava uma das chaves do Compacto que tinham sido de Dorvanus. Não se lhe conheciam inimigos. Falava pouco nas sessões, ouvia muito e colecionava conchas. Fora dos primeiros a apoiar o ingresso de Alden entre nós, e nas manhãs de audiência mandava-lhe às vezes uma, embrulhada em papel, para a filha de Emeric.
 
-Alden não sabia por que a matara. Sabia que havia um motivo, claríssimo, que na hora lhe parecera superior a qualquer discussão, e que se desfizera assim que chegou a casa, como se desfaz ao acordar a lógica de um sonho. Seguiu-lhe os passos nos dias posteriores, à procura do que ela tivesse feito. Pediu os livros da tecelagem, sob o pretexto de uma inspeção, e examinou dois anos de contas linha por linha. Não havia um erro. Contou-me que, ao fechar o último volume, ficou com a mão sobre a capa, admirando a letra.
+No fim daquele inverno, Alden convenceu-se de que Pellian o descobrira. O velho cumprimentara-o com uma cordialidade que lhe pareceu excessiva, perguntara se dormia bem e dissera que precisavam conversar. Era possível que nada disso quisesse dizer coisa alguma. Alden redigiu a acusação, como sempre fizera, e, ao chegar às provas, deixou a página em branco, para a preencher depois. Quem mata um amigo para guardar um segredo aumenta o valor do segredo, e fica obrigado a pagar por ele, daí em diante, qualquer preço. Reconheceu, ao contar-me, que nesse raciocínio estava tudo o que eu desejava saber, e que na ocasião o julgara seu.
+
+Entrou na casa de madrugada, servindo-se do dom pela primeira vez em um ano e meio. Quando tudo terminou, abriu a boca para dizer ao morto o mesmo que dissera a Emeric, e o que saiu foi outra coisa, numa língua que nunca estudara, longa, bem pronunciada, com a sua própria voz. Enquanto falava, compreendia cada palavra. Quando se calou, já não compreendia nenhuma.
+
+Procurou então as provas, para as deixar sobre a mesa. Procurou-as até quase de manhã. Achou as conchas, numa caixa de madeira, cada uma com uma etiqueta que dizia onde fora apanhada, em que dia e se fazia sol. Achou também um bilhete por enviar, com o seu nome. Pellian convidava-o para cear, explicava que estava velho e que a chave não devia morrer com ele, e propunha-se a ensinar-lhe o seu uso, por não conhecer ninguém mais digno de confiança.
+
+Foi então tentado a fabricar o que não achara. Ninguém em Veridion o faria melhor. Bastavam duas cartas e uma hora de trabalho, o conselho teria o seu comunicado, e a cidade continuaria dormindo. Chegou a sentar-se à mesa do morto, a escolher o papel e a molhar a pena. Pousou-a. Já tirara a vida àquele homem, disse-me, e considerava indigno tirar-lhe também a honra. Deixou a mesa vazia.
+
+Alden, que descera sozinho entre os mortos e conversara com o que estava no fundo, voltou para casa pelo meio da rua, com a mão sobre a boca, e deixou a lâmpada acesa até que fosse dia.
+
+## 8.7. Do que não se achou
+
+O conselho começou a redigir o comunicado habitual, em que se anunciava a descoberta de um criminoso, e somente na segunda linha deu pela falta do crime. Adiou-se a publicação. Durante muitos dias procurou-se na vida de Titus Pellian alguma coisa que o justificasse, com um empenho que não se tivera com nenhum dos culpados. Abrimos-lhe os cofres, interrogamos os criados, lemos quarenta anos de correspondência. Um conselheiro propôs que se publicasse assim mesmo o texto de costume, sem especificar. Verificou-se por fim que o homem era inocente, e ninguém soube como dizê-lo.
+
+Não foi preciso. A cidade esperou o comunicado, viu que não vinha e compreendeu. Dormira em paz durante quase sete anos ao lado de um assassino, por acreditar que ele só matava quem o merecia, e descobria que a garantia nunca lhe fora dada por escrito. Nas tabernas deixou-se de beber à saúde de quem quer que fosse. Mudaram-se fechaduras que nada poderiam contra ele. Homens honestos puseram-se a examinar a própria vida, à noite, à procura do que lhes pudessem censurar, e quase todos acharam alguma coisa.
+
+## 8.8. De Adelia Brantia
+
+Adelia Brantia tinha quarenta e um anos e era a mais nova dos nossos arquimagos, depois de Alden. Quando o exílio de Marenus deixou as barreiras do norte sem quem as soubesse manter, estudou os papéis dele e aprendeu o trabalho sozinha, errando e recomeçando. Não ensinara ninguém, por falta de tempo. Vivia com uma irmã e com o pai de ambas, um velho cego a quem lia as folhas em voz alta. Morreu na primavera de 1431, numa segunda ou terceira hora da noite, no caminho entre a sala das runas e a rua onde morava. Antes do amanhecer, as barreiras do norte apagaram-se uma por uma, e os homens de guarda viram-nas apagar-se.
+
+Alden não sabia por que a matara. Sabia que havia um motivo, claríssimo, que na hora lhe parecera superior a qualquer discussão, e que se desfizera assim que chegou a casa, como se desfaz ao acordar a lógica de um sonho. Seguiu-lhe os passos nos dias posteriores, à procura do que ela tivesse feito. Pediu os registros das barreiras, sob o pretexto de uma inspeção, e examinou dois anos de anotações linha por linha. Não havia um erro. Contou-me que, ao fechar o último volume, ficou com a mão sobre a capa, admirando a letra. A tentação voltou, e dessa vez era mais fácil, porque tinha os registros consigo e bastaria alterar um número. Devolveu-os como os recebera.
 
 Procurou então, no caderno, a data. A anotação estava na coluna da esquerda.
 
-## 8.7. Da mesa
+O conselho atribuiu as duas mortes à cidade de Reth, que tinha tropas perto da fronteira e a quem elas aproveitavam. A dedução era boa. Perguntara-se, como mandam os manuais, quem ganhava com aquilo, e parara-se na primeira resposta satisfatória.
+
+## 8.9. Da mesa
 
 A família percebeu antes de nós. A mãe, que não sabia nada do que contei até aqui, disse a Nessa, no inverno que passaram em Veridion, que o filho estava com febre, e como lhe objetassem que a testa estava fria, respondeu que não era na testa. Alden já não terminava as frases. Falava com brusquidão ao pai e pedia-lhe desculpa logo em seguida, com um exagero que assustava mais. Quando o contradiziam em alguma ninharia, calava-se e olhava para a pessoa com uma atenção que Nessa conhecia da infância, e que ele reservava, naquele tempo, para o que se movia no mato.
 
