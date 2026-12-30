@@ -44,11 +44,11 @@ Alden não se tinha por criminoso, e seria um erro supor que mentia quando o diz
 
 É frequente que um homem, verificando que a sua violência não produziu efeito, conclua que ela foi insuficiente. A outra conclusão possível ocorre a poucos e tarde.
 
-No fim do verão, Alden decidiu atacar a residência principal dos Aurelian, na colina, onde viviam dezenove pessoas. Sabia que a decisão era de outra ordem, pois nenhum daqueles parentes havia protegido Tiberian. Recorreu então a um argumento que eu desejaria poder atribuir à criatura, e que ele, com honestidade, reivindicou como seu: viviam todos do que Aurelius possuía, e quem desfruta dos benefícios de uma posição não pode declarar-se estranho a ela. Há nisso alguma verdade. Notei-lhe que, pela mesma lógica, poderia ter queimado os hospitais que recebiam a mana de Marrel, e ele respondeu que havia pensado nisso.
+No fim do verão, Alden decidiu atacar a residência principal dos Aurelian, na colina, onde viviam dezenove pessoas. Sabia que a decisão era de outra ordem, pois nenhum daqueles parentes havia protegido Tiberian. Recorreu então a um argumento que eu desejaria poder atribuir à criatura, e que ele, com honestidade, reivindicou como seu: viviam todos do que Aurelius possuía, e quem desfruta dos benefícios de uma posição não pode declarar-se estranho a ela. Há nisso alguma verdade. Notei-lhe que, pela mesma lógica, poderia ter queimado os hospitais que recebiam a mana de Marrel, e ele respondeu que havia pensado nisso. Desistira porque, sem os hospitais, os de Marrel teriam sido sacrificados em vão, e isso seria um desrespeito às suas mortes.
 
 Entrou depois da meia-noite e ateou o fogo no último andar, que estava desabitado, para que os moradores tivessem tempo de sair. Esperou entre as árvores, onde ninguém o veria, e contou-os à medida que apareciam. Saíram todos. O último foi o neto mais novo, de cinco anos, no colo da ama, que demorara a encontrá-lo.
 
-O menino não falou durante um mês. Quando voltou a falar, perguntou à ama se podia dormir calçado.
+O menino não falou durante alguns dias. Quando voltou a falar, perguntou à ama se podia dormir calçado.
 
 ## 5.6. Do remorso
 
