@@ -17,10 +17,11 @@ LANGUAGES = ["pt-BR", "es", "en", "it"]
 
 # Project directories.
 PROJECT_DIR = Path(__file__).resolve().parent.parent
-BOOKS_DIR = PROJECT_DIR / "opera-canonica" / "codex-existentiae"
+CODEX_DIR = PROJECT_DIR / "opera-canonica" / "codex-existentiae"
+ANTIMAGO_DIR = PROJECT_DIR / "opera-complementaria" / "de-antimago"
 
-# Output filename prefix.
-PROJECT_NAME = "codex-existentiae"
+# Page about the project, placed before the introduction of every book.
+ABOUT_DIR = PROJECT_DIR / "about"
 
 # PDF page size. It matches the 1410x2250 px cover proportion,
 # so the cover fills the page without distortion.
@@ -74,6 +75,26 @@ BOOKS = {
         "07-on-the-duties-and-customs-of-the-arcane-community",
         "conclusion",
     ],
+    "commentarii-inquisitoris": [
+        "introduction",
+        "01-on-the-boy-from-the-countryside",
+        "02-on-the-academy",
+        "03-on-the-pact",
+        "04-on-the-promising-investigator",
+        "05-on-the-fires",
+        "06-on-the-investigator-of-his-own-crimes",
+        "07-on-the-dead",
+        "08-on-the-archmage-and-the-family",
+        "09-on-the-surrender",
+        "10-on-the-failed-prison",
+        "11-on-the-sealed-door",
+        "conclusion",
+    ],
+}
+
+# Directory of the work each book belongs to. The default is the Codex.
+WORK_DIRS = {
+    "commentarii-inquisitoris": ANTIMAGO_DIR,
 }
 
 
@@ -81,16 +102,23 @@ BOOKS = {
 # Configuration helpers
 # ============================================================
 
+def get_work_dir(book):
+    """Return the directory of the work a book belongs to."""
+    return WORK_DIRS.get(book, CODEX_DIR)
+
+
 def get_language_paths(book, language):
     """Build all file paths for a language edition of a book."""
-    book_dir = BOOKS_DIR / book
+    work_dir = get_work_dir(book)
+    book_dir = work_dir / book
     output_dir = book_dir / "output"
+    output_name = f"{work_dir.name}-{book}"
 
     return {
         "metadata": book_dir / "metadata" / f"{language}.yaml",
         "cover": book_dir / "cover" / f"{language}.jpg",
-        "pdf": output_dir / f"{PROJECT_NAME}-{book}-{language}.pdf",
-        "epub": output_dir / f"{PROJECT_NAME}-{book}-{language}.epub",
+        "pdf": output_dir / f"{output_name}-{language}.pdf",
+        "epub": output_dir / f"{output_name}-{language}.epub",
     }
 
 
@@ -130,7 +158,7 @@ def get_cover_path(metadata, book, language):
         f"cover/{language}.jpg"
     )
 
-    cover_path = (BOOKS_DIR / book / cover_value).resolve()
+    cover_path = (get_work_dir(book) / book / cover_value).resolve()
 
     if not cover_path.is_file():
         raise FileNotFoundError(
@@ -141,7 +169,7 @@ def get_cover_path(metadata, book, language):
 
 
 def get_chapter_paths(book, language):
-    """Resolve chapter Markdown files in publication order."""
+    """Resolve the about page and the chapter files in publication order."""
 
     filename_by_language = {
         "pt-BR": "README.pt-BR.md",
@@ -153,11 +181,15 @@ def get_chapter_paths(book, language):
     if language not in filename_by_language:
         raise ValueError(f"Unsupported language: {language}")
 
+    book_dir = get_work_dir(book) / book
+    chapter_dirs = [ABOUT_DIR]
+    chapter_dirs += [book_dir / chapter for chapter in BOOKS[book]]
+
     chapter_paths = []
 
-    for chapter in BOOKS[book]:
+    for chapter_dir in chapter_dirs:
         chapter_path = (
-            BOOKS_DIR / book / chapter / filename_by_language[language]
+            chapter_dir / filename_by_language[language]
         ).resolve()
 
         # Prevent chapter paths from escaping the project directory.
@@ -431,7 +463,7 @@ def build_language_edition(book, language):
 def parse_arguments():
     """Read the optional book and language filters."""
     parser = argparse.ArgumentParser(
-        description="Generate the PDF and EPUB editions of the Codex Existentiae."
+        description="Generate the PDF and EPUB editions of the Universum Arcanum books."
     )
     parser.add_argument(
         "--book",

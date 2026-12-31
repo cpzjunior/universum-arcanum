@@ -64,11 +64,11 @@ The four books are available in English for download:
 
 These bring together documents that explore specific aspects of the universe in greater depth, expand its context, and present particular perspectives. They include legends, chronicles, travel accounts, correspondence, studies, and other records that enrich the collection, without necessarily representing established or consensual knowledge. Unlike the canonical works, they do not follow a predetermined plan of titles: the collection grows as texts are written, and each is presented as the work of its own author, with a voice, interests, and limitations of its own.
 
-### De Antimago: Commentarii Inquisitoris (On the Anti-Mage: Notes of the Investigator)
+### De Antimago (On the Anti-Mage)
 
 Written in 1433 of the Fourth Age by Marcian Corvinus, archmage and chief investigator of Veridion, in three copies that ought not to exist. The author was ordered to erase from the records the name of Alden, a farmers' son who became an investigator, an archmage, and a murderer, and he copied the case files before burning them. The account follows the condemned man from the fields where he was born to the door he sealed before he died, and lets one see, in the margins of the crimes, the city that made them possible.
 
-- [De Antimago](./opera-complementaria/de-antimago/README.md): childhood in Orvel and the Academy; the pact in the Hypogeum; the craft of the investigator; the fires, the deaths, and the inquiry conducted by the culprit; the dignity of archmage; the surrender, the prison, and the sealed door.
+- [Commentarii Inquisitoris (Notes of the Investigator)](./opera-complementaria/de-antimago/commentarii-inquisitoris/README.md): childhood in Orvel and the Academy; the pact in the Hypogeum; the craft of the investigator; the fires, the deaths, and the inquiry conducted by the culprit; the dignity of archmage; the surrender, the prison, and the sealed door.
 
 ## Languages
 

@@ -64,11 +64,11 @@ Os quatro livros estão disponíveis para download em português brasileiro:
 
 Reúnem documentos que aprofundam aspectos específicos do universo, ampliam seu contexto e apresentam perspectivas particulares. Incluem lendas, crônicas, relatos de viagem, correspondências, estudos e outros registros que enriquecem o acervo, sem necessariamente representar conhecimento consolidado ou consensual. Diferentemente das obras canônicas, não seguem um plano prévio de títulos: o acervo cresce conforme os textos são escritos, e cada um é apresentado como obra de seu próprio autor, com a voz, os interesses e os limites que lhe são próprios.
 
-### De Antimago: Commentarii Inquisitoris (Do Anti-mago: Apontamentos do Investigador)
+### De Antimago (Do Anti-mago)
 
 Escrito em 1433 da Quarta Era por Marcian Corvinus, arquimago e investigador-chefe de Veridion, em três exemplares que não deveriam existir. O autor recebeu ordem de apagar dos registros o nome de Alden, filho de lavradores que se tornou investigador, arquimago e assassino, e copiou os autos antes de os queimar. O relato acompanha o condenado desde os campos em que nasceu até a porta que selou antes de morrer, e deixa ver, à margem dos crimes, a cidade que os tornou possíveis.
 
-- [De Antimago](./opera-complementaria/de-antimago/README.pt-BR.md): infância em Orvel e a Academia; o pacto no Hypogeum; o ofício de investigador; os incêndios, as mortes e o inquérito conduzido pelo culpado; a dignidade de arquimago; a entrega, a prisão e a porta selada.
+- [Commentarii Inquisitoris (Apontamentos do Investigador)](./opera-complementaria/de-antimago/commentarii-inquisitoris/README.pt-BR.md): infância em Orvel e a Academia; o pacto no Hypogeum; o ofício de investigador; os incêndios, as mortes e o inquérito conduzido pelo culpado; a dignidade de arquimago; a entrega, a prisão e a porta selada.
 
 ## Idiomas
 

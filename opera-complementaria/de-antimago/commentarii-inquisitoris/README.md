@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
 |---|---|---|---|---|
 
-# De Antimago: Commentarii Inquisitoris (On the Anti-Mage: Notes of the Investigator)
+# Commentarii Inquisitoris (Notes of the Investigator)
 
 ## Index
 
