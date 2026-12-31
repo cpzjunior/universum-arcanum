@@ -76,9 +76,9 @@ A outra era a dos incêndios. Li o primeiro endereço e depois o segundo. Aureli
 
 Alden disse que esperara até que todos saíssem. Aurelius respondeu que o menino tinha catorze anos e ainda dormia calçado.
 
-Isso Alden não sabia. Vi a informação chegar. Abriu a boca, e o que quer que fosse dizer ficou por ali. O velho contemplou-o por algum tempo, sem cólera, com uma espécie de curiosidade cansada, e perguntou-lhe se era verdade que a família vivia em Orvel. Era. Perguntou-lhe então de quem eram as terras, e Alden disse que eram dele. Acrescentou que se haviam conhecido no outono de 1405, no pátio, quando ele tinha dez anos e estava na fila ao lado do pai.
+Isso Alden não sabia. Vi a informação chegar. Abriu a boca, e o que quer que fosse dizer ficou por ali. O velho contemplou-o por algum tempo, sem cólera, com uma espécie de curiosidade cansada, e perguntou-lhe o que lhe fizera. Foi a única pergunta daquela noite que Alden deixou sem resposta. Compreendi-o, porque Orvel ficava nas terras da Casa Aurelian.
 
-Aurelius não fez outras perguntas. Saiu apoiando-se ao batente, e dali em diante, pelo que sei, nunca mais pronunciou aquele nome, muito antes de alguém lhe ordenar que o esquecesse. Alguns dias mais tarde mandou buscar o livro de rendas daquele ano. Queria saber o que fizera ao pai para que o filho lhe queimasse a casa. Leu os vinte e três nomes durante uma tarde inteira, disseram-me, e não conseguiu lembrar-se de nenhum.
+Aurelius não insistiu. Saiu apoiando-se ao batente, e dali em diante, pelo que sei, nunca mais pronunciou aquele nome, muito antes de alguém lhe ordenar que o esquecesse. O resto ouvi-o do administrador da Casa. Alguns dias mais tarde, Aurelius mandou buscar os livros de rendas de Orvel e não disse para quê. Supus que quisesse saber o que fizera ao pai para que o filho lhe queimasse a casa. Felicitara aquele homem dois anos antes, na cerimônia, sem lhe perguntar o nome, e receei o que faria se o encontrasse. Passou uma tarde inteira lendo, contou-me o administrador, e devolveu os livros sem apontar ninguém.
 
 ## 9.8. De Mareth Stroud
 
