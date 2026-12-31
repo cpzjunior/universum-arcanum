@@ -34,7 +34,7 @@ Demorou a responder. Durante aquela noite, falou dos outros mortos com voz igual
 
 "O caderno. O senhor nunca escreveu que faltava. Procurei nos autos todos os meses, durante um ano, para ver se escrevia."
 
-Estava na casa dele, atrás da terceira tábua do armário de livros. Mandei dois homens, que não sabiam o que buscavam nem de quem era a casa, e voltaram em menos de uma hora com o caderno dentro de um lenço. O barbante conservava o nó, um nó de pescador que Emeric aprendera com o pai. Alden nunca o desatara, ou aprendera a refazê-lo. Desatei-o eu. Li a lista, contei as catorze linhas, li a frase que estava embaixo e tornei a dar o nó, que me saiu malfeito, e assim está.
+Estava na casa dele, atrás da terceira tábua do armário de livros. Mandei dois homens, que não sabiam o que buscavam nem de quem era a casa, e voltaram em menos de uma hora com o caderno dentro de um lenço. O barbante conservava o nó, um nó de pescador que Emeric aprendera com o pai. Cada mão dá os nós à sua maneira, na mesma ordem e para o mesmo lado, e aquele era dele. Alden nunca o desatara. Desatei-o eu. Li a lista, contei as catorze linhas, li a frase que estava embaixo e tornei a dar o nó, que me saiu malfeito, e assim está.
 
 Perguntei-lhe por que não o queimara. Era a única prova que havia contra ele em toda a cidade, e bastaria uma vela. Respondeu que acendera a vela duas vezes. Depois lembrara-se de que Emeric lhe ensinara, no primeiro mês de ofício, que um investigador não destrói provas.
 
@@ -46,7 +46,7 @@ Ignorávamos ainda como nove mortes podiam não ter deixado uma assinatura. A ju
 
 Tirei-as da minha própria gaveta, examinei-as e desatei-lhe as mãos, contra a vontade dele. Alden olhou para a primeira, a dois passos de distância, e o pavio acendeu-se. Vi mil velas acesas daquele modo, e em todas senti o que sente quem está habituado a viver entre magos, um leve repuxar no ar, como quando alguém passa por trás da nossa cadeira. Olhou depois para a segunda. Dessa vez não passou ninguém. Havia uma vela apagada, e depois havia uma vela acesa.
 
-Pus a mão perto da primeira chama e li o que lera tantas vezes, a marca forte, um pouco rústica, que os aprendizes escolhiam para treinar. Pus a mão perto da segunda. Ardia como a outra, dava a mesma luz, e ninguém a tinha acendido.
+Uma marca isolada não prova coisa alguma. É preciso outra, de origem certa, com que a comparar, e compreendi por que ele pedira duas velas. Pus a mão perto da primeira chama e li o que lera tantas vezes, a marca forte, um pouco rústica, que os aprendizes escolhiam para treinar. Pus a mão perto da segunda. Ardia como a outra, dava a mesma luz, e ninguém a tinha acendido.
 
 A regra manda que as leituras sejam três. Não chamei ninguém. Pensei nas sentenças que eu ajudara a escrever com a frase "não há resíduo que indique autoria", e na quantidade de casos que a frase havia encerrado. Alden estendeu os pulsos. Refiz o nó com o cordão da cortina, sabendo os dois que não prendia nada.
 

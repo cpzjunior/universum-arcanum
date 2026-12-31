@@ -68,6 +68,10 @@ O conselho começou a redigir o comunicado habitual, em que se anunciava a desco
 
 Não foi preciso. A cidade esperou o comunicado, viu que não vinha e compreendeu. Dormira em paz durante quase sete anos ao lado de um assassino, por acreditar que ele só matava quem o merecia, e descobria que a garantia nunca lhe fora dada por escrito. Nas tabernas deixou-se de beber à saúde de quem quer que fosse. Mudaram-se fechaduras que nada poderiam contra ele. Homens honestos puseram-se a examinar a própria vida, à noite, à procura do que lhes pudessem censurar, e quase todos acharam alguma coisa.
 
+Sustentou-se que o autor era outro. Não o creio, e já então não o cria. Lembrei-me do que Emeric dissera sobre a assinatura, e reconheci-a. Estavam ali a porta fechada por dentro, o corpo sem ferimento, a mesa arrumada e a cadeira posta no lugar. Faltava somente aquilo que ia em cima da mesa. Era o que eu temia havia anos, sem o dizer a ninguém. Quem escolhe os seus mortos por uma razão pode um dia ficar sem ela e conservar o hábito.
+
+Anotei ainda um pormenor. Pellian tinha um cão velho, que ladrava a quem quer que entrasse, e os vizinhos juraram que naquela noite não ladrara. Emeric teria parado nesse ponto. Eu passei ao seguinte.
+
 ## 8.8. De Adelia Brantia
 
 Adelia Brantia tinha quarenta e um anos e era a mais nova dos nossos arquimagos, depois de Alden. Quando o exílio de Marenus deixou as barreiras do norte sem quem as soubesse manter, estudou os papéis dele e aprendeu o trabalho sozinha, errando e recomeçando. Não ensinara ninguém, por falta de tempo. Vivia com uma irmã e com o pai de ambas, um velho cego a quem lia as folhas em voz alta. Morreu na primavera de 1431, já noite alta, no caminho entre a sala das runas e a rua onde morava. Antes do amanhecer, as barreiras do norte apagaram-se uma por uma, e os homens de guarda viram-nas apagar-se.

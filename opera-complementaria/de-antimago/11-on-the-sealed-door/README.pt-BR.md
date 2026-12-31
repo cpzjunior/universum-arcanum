@@ -38,9 +38,11 @@ Seguíamos as marcas de carvão. Havia três espécies delas. As mais recentes e
 
 ## 11.4. Do corpo
 
-Estava na antessala, sentado no chão, com as costas na parede e o rosto voltado para a porta fechada. A lanterna ao seu lado ardera até o fim. Morrera por sua própria decisão, e não direi mais do que isso, porque nada mais importa ao caso e porque existem pormenores que só servem a quem os procura. Sabeth, que vira muitos mortos, pôs-lhe a mão no rosto e calculou que chegáramos onze horas depois. Eu assinara a ordem de busca com onze horas de atraso. Fiz essa conta no caminho de volta e tornei a fazê-la outras vezes, e dá sempre o mesmo resultado.
+Fiz que todos parassem na soleira. Quem entra num lugar desses apaga, por mais cuidado que tenha, uma parte do que veio ver, e olhei primeiro.
 
-Sabeth fechou-lhe os olhos. Yvar permaneceu de pé, com o chapéu na única mão, e perguntou-me ao fim de algum tempo se ele já se havia justificado. Levei um instante para perceber o que queria dizer. Respondi que sim, que eu o ouvira durante seis dias. Quis saber então se tinha havido voto. Não tinha. O conselho ainda deliberava.
+Estava na antessala, sentado no chão, com as costas na parede e o rosto voltado para a porta fechada. A lanterna ao seu lado ardera até o fim. Morrera por sua própria decisão, e não direi mais do que isso, porque nada mais importa ao caso e porque existem pormenores que só servem a quem os procura. Sabeth, que vira muitos mortos, experimentou-lhe o braço, que já não se dobrava, pôs-lhe a mão no peito, que ainda não tomara de todo o frio da pedra, e calculou que chegáramos onze horas depois. Eu assinara a ordem de busca com onze horas de atraso. Fiz essa conta no caminho de volta e tornei a fazê-la outras vezes, e dá sempre o mesmo resultado.
+
+Sabeth quis fechar-lhe os olhos, e já não se deixavam fechar. Cobriu-os com um lenço. Yvar permaneceu de pé, com o chapéu na única mão, e perguntou-me ao fim de algum tempo se ele já se havia justificado. Levei um instante para perceber o que queria dizer. Respondi que sim, que eu o ouvira durante seis dias. Quis saber então se tinha havido voto. Não tinha. O conselho ainda deliberava.
 
 Votamos ali mesmo. Eu trazia a lista comigo e li os dez nomes, na ordem das mortes, e a minha voz soou mal naquele lugar. Yvar contou-os nos dedos da mão que tinha e recomeçou. Os mortos sempre acusam, lembrou-me, e eram dez votos antes que algum de nós abrisse a boca. Olhou para Alden e corrigiu-se. Eram onze. Da outra vez, acrescentou, ele também votara contra si.
 
