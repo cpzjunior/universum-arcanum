@@ -6,7 +6,7 @@ Core canon in brief: the Logos is the totality of Existence, divided into Domini
 
 Languages: canonical source is Brazilian Portuguese (README.pt-BR.md); README.md is English, README.es.md Spanish, README.it.md Italian, README.ai.md this English AI consolidation. Each folder holds the same set.
 
-Book editions: each book folder under opera-canonica/codex-existentiae/ holds metadata/<lang>.yaml, cover/<lang>.jpg and output/codex-existentiae-<book-folder>-<lang>.pdf and .epub, with lang en, pt-BR, es or it; scripts/create-book.py generates the editions from the chapter files.
+Book editions: each book folder under opera-canonica/codex-existentiae/ holds metadata/<lang>.yaml, cover/<lang>.jpg and output/codex-existentiae-<book-folder>-<lang>.pdf and .epub, with lang en, pt-BR, es or it; opera-complementaria/de-antimago/commentarii-inquisitoris/ follows the same layout, with output/de-antimago-commentarii-inquisitoris-<lang>.pdf and .epub; scripts/create-book.py generates the editions from the chapter files.
 
 Repository AI skills: .skills/worldbuilding/SKILL.md activates the worldbuilding workflow (canon research, consistency checks, concept development, fictional writing); .skills/worldbuilding/references/ holds style references. Load it before working with lore or canon; consult the Portuguese README.pt-BR.md files as canonical references and keep their relative paths. Skill files are working instructions, not canon and not substitutes for README.pt-BR.md; unless the user explicitly requests a repository edit, worldbuilding proposals stay in conversation and must state their relation to canon.
 

@@ -70,6 +70,14 @@ Scritto nel 1433 della Quarta Era da Marcian Corvinus, arcimago e inquirente cap
 
 - [Commentarii Inquisitoris (Appunti dell'Inquirente)](./opera-complementaria/de-antimago/commentarii-inquisitoris/README.it.md): l'infanzia a Orvel e l'Accademia; il patto nell'Hypogeum; il mestiere di inquirente; gli incendi, le morti e l'inchiesta condotta dal colpevole; la dignità di arcimago; la consegna, la prigione e la porta sigillata.
 
+#### Edizioni in PDF ed EPUB
+
+Il libro è disponibile per il download in italiano:
+
+| Libro | PDF | EPUB |
+|---|---|---|
+| Commentarii Inquisitoris | [PDF](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-it.pdf) | [EPUB](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-it.epub) |
+
 ## Lingue
 
 I contenuti sono scritti originariamente in portoghese brasiliano.

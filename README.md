@@ -70,6 +70,14 @@ Written in 1433 of the Fourth Age by Marcian Corvinus, archmage and chief invest
 
 - [Commentarii Inquisitoris (Notes of the Investigator)](./opera-complementaria/de-antimago/commentarii-inquisitoris/README.md): childhood in Orvel and the Academy; the pact in the Hypogeum; the craft of the investigator; the fires, the deaths, and the inquiry conducted by the culprit; the dignity of archmage; the surrender, the prison, and the sealed door.
 
+#### PDF and EPUB Editions
+
+The book is available in English for download:
+
+| Book | PDF | EPUB |
+|---|---|---|
+| Commentarii Inquisitoris | [PDF](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-en.pdf) | [EPUB](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-en.epub) |
+
 ## Languages
 
 The contents are originally written in Brazilian Portuguese.

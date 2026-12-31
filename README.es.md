@@ -70,6 +70,14 @@ Escrito en 1433 de la Cuarta Era por Marcian Corvinus, archimago e investigador 
 
 - [Commentarii Inquisitoris (Apuntes del Investigador)](./opera-complementaria/de-antimago/commentarii-inquisitoris/README.es.md): infancia en Orvel y la Academia; el pacto en el Hypogeum; el oficio de investigador; los incendios, las muertes y la investigación conducida por el culpable; la dignidad de archimago; la entrega, la prisión y la puerta sellada.
 
+#### Ediciones en PDF y EPUB
+
+El libro está disponible para descarga en español:
+
+| Libro | PDF | EPUB |
+|---|---|---|
+| Commentarii Inquisitoris | [PDF](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-es.pdf) | [EPUB](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-es.epub) |
+
 ## Idiomas
 
 Los contenidos están escritos originalmente en portugués brasileño.
