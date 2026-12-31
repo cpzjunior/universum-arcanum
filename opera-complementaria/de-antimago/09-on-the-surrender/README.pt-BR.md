@@ -18,7 +18,9 @@ Encontrei-o na cadeira dos interrogados. Conhecia bem a sala, por ter ocupado du
 
 Escrevi. A mão obedece ao ofício mesmo quando o resto da pessoa ainda está na porta. Tenho a folha diante de mim, e a letra das primeiras linhas é perfeitamente firme. Alden disse os nomes devagar, na ordem das mortes, esperando que a minha pena o alcançasse, e o leitor já os conhece. Chegado ao nono, explicou-me que não sabia por que matara aquela mulher, e que os registros dela eram muito bons. Perguntei se eram todos. Disse que eram os que sabia dizer.
 
-Anotei a resposta como me foi dada, e só dois dias depois me dei conta de que não era uma evasiva. Mandei rever, nos meses seguintes, os registros de óbito dos últimos três anos, à procura de mortes sem explicação. São cento e quatorze. Uma cidade grande produz esse número sem o auxílio de ninguém, e não sei dizer mais do que isso.
+Anotei a resposta como me foi dada, e só dois dias depois me dei conta de que não era uma evasiva. Mandei rever, nos meses seguintes, os registros de óbito a partir do inverno de 1430, quando a memória começara a falhar-lhe, à procura de mortes sem explicação. São trinta. Uma cidade grande pode produzir esse número sem o auxílio de ninguém, mas pareceu-me maior do que o dos anos anteriores, e crescia para o fim. Nada havia que permitisse provar coisa alguma, nem inocentar quem quer que fosse.
+
+Achei-me, assim, na situação dos que outrora conviveram com os anti-magos. Qualquer daquelas trinta mortes podia ser obra dele, e nenhuma tinha de o ser. Os homens que escreveram o caderno das doenças dos cavalos tiveram diante de si uma lista semelhante e resolveram-na à sua maneira. A minha não tinha solução, e o único que talvez a pudesse esclarecer já estava morto. Dei de ombros, mandei arquivá-la e passei ao assunto seguinte.
 
 ## 9.3. Do valor de uma confissão
 
@@ -36,17 +38,17 @@ Estava na casa dele, atrás da terceira tábua do armário de livros. Mandei doi
 
 Perguntei-lhe por que não o queimara. Era a única prova que havia contra ele em toda a cidade, e bastaria uma vela. Respondeu que acendera a vela duas vezes. Depois lembrara-se de que Emeric lhe ensinara, no primeiro mês de ofício, que um investigador não destrói provas.
 
-Não sei quanto tempo passou. Quando levantei os olhos, ele continuava com as mãos sobre a mesa, e percebi que esperava, sem impaciência, que eu fizesse a pergunta seguinte. Ocorreu-me que Emeric nos ensinara isso, a ele e a mim.
+Não sei quanto tempo passou. Quando levantei os olhos, ele continuava com as mãos sobre a mesa, e percebi que esperava, sem impaciência, que eu fizesse a pergunta seguinte. Aprendera aquilo com Emeric.
 
 ## 9.4. Da vela
 
-Ignorávamos ainda como nove mortes podiam não ter deixado uma assinatura. A justiça das cidades arcanas descansa há mais de mil anos sobre a certeza de que todo mago se inscreve no que faz, e perguntei a Alden como a contornara. Esperava ouvir falar de um artefato ou de um leitor comprado. Pediu uma vela e um leitor.
+Ignorávamos ainda como nove mortes podiam não ter deixado uma assinatura. A justiça das cidades arcanas descansa há mais de mil anos sobre a certeza de que todo mago se inscreve no que faz, e perguntei a Alden como a contornara. Esperava ouvir falar de um artefato ou de um leitor comprado. Pediu duas velas.
 
-Respondi que não aceitaria menos de três, e que nenhum saberia dos outros. Mandei acordá-los, distribuí-os por salas diferentes e desatei-lhe as mãos, contra a vontade dele, para observar tudo o que fizesse com elas. Não fez nada. Olhou para o pavio, a dois passos de distância, e o pavio acendeu-se. Vi mil velas acesas daquele modo, e em todas senti o que sente quem está habituado a viver entre magos, um leve repuxar no ar, como quando alguém passa por trás da nossa cadeira. Dessa vez não passou ninguém. Havia uma vela apagada, e depois havia uma vela acesa.
+Tirei-as da minha própria gaveta, examinei-as e desatei-lhe as mãos, contra a vontade dele. Alden olhou para a primeira, a dois passos de distância, e o pavio acendeu-se. Vi mil velas acesas daquele modo, e em todas senti o que sente quem está habituado a viver entre magos, um leve repuxar no ar, como quando alguém passa por trás da nossa cadeira. Olhou depois para a segunda. Dessa vez não passou ninguém. Havia uma vela apagada, e depois havia uma vela acesa.
 
-O primeiro leitor, jovem e sonolento, disse que fora acesa com fósforo e perguntou se era só isso. O segundo não encontrou nada, repetiu duas vezes a leitura e sugeriu que talvez estivesse adoecendo. A terceira era Hedda Lorne. Ficou muito tempo com a mão perto da chama, e depois limpou-a na saia, embora não houvesse o que limpar. Disse que um fósforo deixa sempre alguma coisa, a mão de quem o riscou, a caixa de onde veio, e que aquilo parecia ter sido lavado. Então perguntou, sem olhar para mim, quem tinha morrido.
+Pus a mão perto da primeira chama e li o que lera tantas vezes, a marca forte, um pouco rústica, que os aprendizes escolhiam para treinar. Pus a mão perto da segunda. Ardia como a outra, dava a mesma luz, e ninguém a tinha acendido.
 
-A regra das três leituras foi criada para que não se condenasse um inocente. Naquela noite, as três concordavam, e o que atestavam era que ninguém havia feito aquilo. Pensei nas sentenças que eu ajudara a escrever com a frase "não há resíduo que indique autoria", e na quantidade de portas que a frase havia fechado. Alden saiu de trás do biombo e estendeu os pulsos. Refiz o nó com o cordão da cortina, sabendo os dois que não prendia nada.
+A regra manda que as leituras sejam três. Não chamei ninguém. Pensei nas sentenças que eu ajudara a escrever com a frase "não há resíduo que indique autoria", e na quantidade de casos que a frase havia encerrado. Alden estendeu os pulsos. Refiz o nó com o cordão da cortina, sabendo os dois que não prendia nada.
 
 ## 9.5. Do motivo
 
@@ -74,9 +76,9 @@ A outra era a dos incêndios. Li o primeiro endereço e depois o segundo. Aureli
 
 Alden disse que esperara até que todos saíssem. Aurelius respondeu que o menino tinha catorze anos e ainda dormia calçado.
 
-Isso Alden não sabia. Vi a informação chegar. Abriu a boca, e o que quer que fosse dizer ficou por ali. O velho contemplou-o por algum tempo, sem cólera, com uma espécie de curiosidade cansada, e perguntou-lhe se era verdade que a família vivia em Orvel. Era. Perguntou-lhe então de quem eram as terras, e Alden disse que eram dele.
+Isso Alden não sabia. Vi a informação chegar. Abriu a boca, e o que quer que fosse dizer ficou por ali. O velho contemplou-o por algum tempo, sem cólera, com uma espécie de curiosidade cansada, e perguntou-lhe se era verdade que a família vivia em Orvel. Era. Perguntou-lhe então de quem eram as terras, e Alden disse que eram dele. Acrescentou que se haviam conhecido no outono de 1405, no pátio, quando ele tinha dez anos e estava na fila ao lado do pai.
 
-Aurelius não fez outras perguntas. Saiu apoiando-se ao batente, e dali em diante, pelo que sei, nunca mais pronunciou aquele nome, muito antes de alguém lhe ordenar que o esquecesse. Alguns dias mais tarde mandou buscar o livro de rendas do ano de 1405, e disseram-me que procurou nele, durante uma tarde inteira, um homem de quem não se lembrava.
+Aurelius não fez outras perguntas. Saiu apoiando-se ao batente, e dali em diante, pelo que sei, nunca mais pronunciou aquele nome, muito antes de alguém lhe ordenar que o esquecesse. Alguns dias mais tarde mandou buscar o livro de rendas daquele ano. Queria saber o que fizera ao pai para que o filho lhe queimasse a casa. Leu os vinte e três nomes durante uma tarde inteira, disseram-me, e não conseguiu lembrar-se de nenhum.
 
 ## 9.8. De Mareth Stroud
 
@@ -90,4 +92,4 @@ Contou-me que Alden não faltara a nenhum, desde o enterro. Trazia livros. Conse
 
 Eu levara o caderno para lhe mostrar. Era prova, e tive de trazê-lo de volta. Mareth segurou-o durante algum tempo, sem o abrir, passou o dedo sobre o barbante e observou que aquele nó não era dele. Disse-lhe que era meu.
 
-Voltei à casa dos investigadores no meio da tarde para ordenar os papéis. A lâmpada da sala, das que a escola carrega de mana e que duram uma estação inteira, estava quase apagada, e terminei o registro à luz da vela que Alden havia acendido. Na manhã seguinte pedi ao zelador que trocasse a lâmpada. Respondeu-me que a trocara na véspera.
+Voltei à casa dos investigadores no meio da tarde para ordenar os papéis. A lâmpada da sala, das que a escola carrega de mana e que duram uma estação inteira, estava quase apagada, e terminei o registro à luz da vela que Alden havia acendido. Tinham-nos oferecido, um ano antes, das lâmpadas de óleo que hoje iluminam as ruas, e a casa recusara-as. Os magos desconfiam de uma luz que qualquer pessoa pode acender, embora comecemos a habituar-nos a ela. Na manhã seguinte pedi ao zelador que trocasse a lâmpada. Respondeu-me que a trocara na véspera.
