@@ -26,7 +26,7 @@ Achei-me, assim, na situação dos que outrora conviveram com os anti-magos. Qua
 
 Uma confissão vale menos do que se imagina. Em dezessete anos de chefia, eu ouvira treze homens confessarem crimes que não haviam cometido, por medo, por dinheiro, por loucura e, uma vez, por amor. A prudência manda, por isso, procurar na boca do confesso alguma coisa que somente o culpado saiba, e com Alden a prudência não servia de nada. Lera os autos de quase todas aquelas mortes, e alguns fora ele quem os escrevera. Podia descrever cada porta e cada testemunha sem ter estado em nenhum dos lugares. Era o único homem em Veridion cujo conhecimento perfeito dos crimes não significava coisa alguma.
 
-Reparei em mim, e registro-o, uma pressa considerável de o desmentir. Podia estar doente. Podia estar sob coação de uma Casa, ou sofrer de uma dessas maldições que põem na memória de um homem lembranças de outro. Apresentei-lhe as hipóteses uma a uma, sob a forma de perguntas. Deixou-me terminar e observou, com brandura, que eu as fazia na ordem errada, pois começava pelas que o inocentavam. Eu lhe ensinara a regra. A observação irritou-me o bastante para que eu voltasse a trabalhar.
+Reparei em mim, e registro-o, uma pressa considerável de o desmentir. Podia estar doente. Podia estar sob coação de uma Casa, ou sofrer de uma dessas maldições que põem na memória de um homem lembranças de outro. Apresentei-lhe as hipóteses uma a uma, sob a forma de perguntas. Deixou-me terminar e observou, com brandura, que eu as fazia na ordem errada, pois começava pelas que o inocentavam. A regra era de Emeric. A observação irritou-me o bastante para que eu voltasse a trabalhar.
 
 Restava Emeric, e nos autos de Emeric faltava uma coisa que só eu sabia que faltava. Perguntei-lhe o que era.
 
