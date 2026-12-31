@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 2. Da Academia
 
 As academias costumam atribuir-se o mérito dos discípulos que as honram e descobrir, a respeito dos outros, que já chegaram formados. A Academia Arcana Militaris Imperialis serviu-se das duas doutrinas no caso de Alden, com dois anos de intervalo e a mesma convicção. Formei-me naquela casa e devo-lhe quase tudo o que sei, inclusive o hábito de examinar declarações como essas. Tratarei do que ela lhe ensinou, do que deixou de lhe ensinar e, antes disso, dos dois anos que ele passou nas estradas, período que os documentos oficiais resumem na expressão "ocupações diversas" e que me parece ter sido o mais instrutivo da sua vida.

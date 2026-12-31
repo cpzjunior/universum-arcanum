@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 5. Dos Incêndios
 
 Os crimes de que tratei até aqui foram cometidos por outros, e Alden limitou-se a descobri-los, a calá-los ou a sofrê-los. Os que se seguem são seus. Disponho a respeito deles de uma documentação abundante, porque os incêndios de 1422 foram investigados por onze pessoas durante dois anos, sob a minha direção, e produziram quatro volumes de autos em que se examinam todas as hipóteses, com exceção de uma. Usei-os com proveito. Um processo que não chega à verdade conserva, ainda assim, os fatos de que ela se compõe, e basta saber o fim para que as páginas comecem a falar.

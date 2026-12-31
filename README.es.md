@@ -64,6 +64,12 @@ Los cuatro libros están disponibles para descarga en español:
 
 Reúnen documentos que profundizan en aspectos específicos del universo, amplían su contexto y presentan perspectivas particulares. Incluyen leyendas, crónicas, relatos de viaje, correspondencias, estudios y otros registros que enriquecen el acervo, sin representar necesariamente un conocimiento consolidado o consensuado. A diferencia de las obras canónicas, no siguen un plan previo de títulos: el acervo crece a medida que se escriben los textos, y cada uno se presenta como obra de su propio autor, con la voz, los intereses y los límites que le son propios.
 
+### De Antimago: Commentarii Inquisitoris (Del Antimago: Apuntes del Investigador)
+
+Escrito en 1433 de la Cuarta Era por Marcian Corvinus, archimago e investigador jefe de Veridion, en tres ejemplares que no deberían existir. El autor recibió la orden de borrar de los registros el nombre de Alden, hijo de labradores que llegó a ser investigador, archimago y asesino, y copió los autos antes de quemarlos. El relato acompaña al condenado desde los campos en que nació hasta la puerta que selló antes de morir, y deja ver, al margen de los crímenes, la ciudad que los hizo posibles.
+
+- [De Antimago](./opera-complementaria/de-antimago/README.es.md): infancia en Orvel y la Academia; el pacto en el Hypogeum; el oficio de investigador; los incendios, las muertes y la investigación conducida por el culpable; la dignidad de archimago; la entrega, la prisión y la puerta sellada.
+
 ## Idiomas
 
 Los contenidos están escritos originalmente en portugués brasileño.

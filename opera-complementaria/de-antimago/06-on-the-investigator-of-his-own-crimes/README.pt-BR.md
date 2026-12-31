@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 6. Do Investigador dos Próprios Crimes
 
 Durante nove anos, a cidade de Veridion pagou a um homem para que procurasse a si mesmo. A situação presta-se ao riso, e ouvi quem risse dela, depois que se tornou possível fazê-lo sem perigo. Eu a considero, antes de tudo, um problema de método. Um investigador competente que não deseja encontrar o culpado, e que precisa, não obstante, parecer que o procura, terá de conduzir uma investigação quase perfeita, com uma única lacuna, e de saber a cada momento onde a lacuna se encontra. Ninguém trabalhou naquela casa com tanto rigor como Alden no caso dos incêndios. Os autos que organizou são os mais completos do nosso arquivo, e sirvo-me deles ainda hoje quando quero mostrar a um novato o que é uma página bem escrita.

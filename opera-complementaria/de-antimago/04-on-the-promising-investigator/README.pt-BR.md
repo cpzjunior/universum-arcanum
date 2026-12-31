@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 4. Do Investigador Promissor
 
 A partir deste ponto, deixo de ser apenas o autor do relato e passo a figurar nele, situação que recomendo a poucos. Alden entrou para o corpo dos investigadores no inverno de 1416, sob a minha chefia, e o leitor suporá que eu tenha muito a contar dos cinco anos de que agora me ocupo. Tenho pouco. Ele viajava com frequência e, quando estava na cidade, trabalhava com outro. Eu lia os seus relatórios, assinava as suas ordens e cumprimentava-o nos corredores. Vi-o muitas vezes e observei-o raramente, distinção que ensino aos novatos no primeiro dia. O que se segue provém, por isso, dos autos, do depoimento e dos colegas que lhe prestaram mais atenção do que o seu chefe.

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 10. Da Prisão que Falhou
 
 O relatório oficial sobre a prisão de Alden tem nove páginas e conclui que todas as medidas cabíveis foram tomadas. É verdadeiro. Escrevi-o eu. Um relatório responde às perguntas que lhe fazem, e a comissão que recebeu o meu fez poucas, porque o prisioneiro já estava morto e a questão perdera, no entender dela, o interesse prático. Aqui acrescentarei o que não me perguntaram.

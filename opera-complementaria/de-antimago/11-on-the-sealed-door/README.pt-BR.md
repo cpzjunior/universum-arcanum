@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 11. Da Porta Selada
 
 Dispondo dos papéis de Alden, ninguém precisava segui-lo para saber aonde ia. Indicara o vale, a aldeia, a estalagem e a distância em passos entre a entrada e o primeiro degrau. A viagem de um homem que quer fugir não se parece com essa, e os conselheiros que mais tarde falaram em evasão não haviam lido o que eu lhes entregara.

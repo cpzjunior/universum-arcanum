@@ -1,0 +1,19 @@
+Recognized as archmage in summer 1429, Alden was for just over a year the best of them. Two years without killing separate Emeric's death from the next.
+
+Weakened city: archmages proved irreplaceable. Exiled Marenus alone knew the northern barriers, Dorvanus died without teaching the use of two keys of the Compact, and Tiberian knew the enemy landing places. Neighbors haggled over mana, Reth massed troops and Houses suspected each other. Alden publicly said that a man may deserve punishment and his absence still kill people he never harmed.
+
+Recognition: Aurelius, wanting a successor indebted to no one, staked his reputation on him. Marcian voted and spoke in favor. At the ceremony Joren did not uncover his head; Aurelius congratulated the parents without asking their names, and Joren did not say they had met.
+
+Reforms: no longer needing the gift, Alden renounced it, without repentance. Tenancy contracts had to be read aloud to farmers, cutting debts by a third; his revenues went to hospitals; his attempt to end the trade in silence failed by two votes after Marcian's adverse opinion. His main reform lets four councilors place an accusation against an archmage on the agenda without the president, achieving in half a page what eight fires had sought. The rule survives, credited to the ancients, its author's name scraped out.
+
+Audiences: one morning in ten he received anyone, recording 612 requests, almost all resolved. He seemed the happiest man in Veridion and avoided looking at the stairs where Emeric's daughter did her lessons.
+
+Two columns: in winter 1430 irritations persisted and turned to stalking thoughts. The creature, after thirteen years of ready-made anger, faced a resting field. He kept a notebook with his own thoughts on the left and doubtful ones on the right; the columns equalized, exchanged entries and finally merged. When Marcian advised rest, Alden asked whether he always took the same way home.
+
+Titus Pellian: archmage of seventy-one, holder of a Compact key, shell collector and supporter, asked cordially to talk. Alden concluded he was discovered, wrote an accusation with blank evidence and killed him at the end of that winter. Trying to address the dead man, he spoke fluently in an unknown language he then could not understand. He found only labeled shells and an unsent invitation to learn the key's use. Tempted to forge evidence, he refused to take the man's honor as well.
+
+What was not found: the council searched for a crime and established innocence. The city understood that its safety had never been guaranteed. Marcian recognized the signature with only the evidence missing: one who chooses his dead for a reason may lose it and keep the habit. From the three names he deduced Alden, but no accusation against an archmage is heard without proof, he had himself left the missing notebook out of the files, and he could trust no colleague, half trained by Alden and half his friends. He reopened the files alone at night and varied his way home. He noted that Pellian's dog had not barked and passed on.
+
+Adelia Brantia: archmage of forty-one, self-taught keeper of the northern barriers, who read the news to her blind father, killed in spring 1431; the barriers went out. Alden had a motive that dissolved like a dream, and her records held no error. The date was in the column of his own thoughts. The council blamed Reth by asking who benefited. Marcian, on the fifth file, had not worked fast enough.
+
+Family: they noticed before the council did. At Orvel at the end of summer, offered bread at table, Alden caught himself with a complete plan to kill the person, unnamed because alive and unaware. He slept barred in the stable; on the seventh morning the bar was intact, the bolt open and he sat at the threshold not knowing whether he had gone out. He asked his father to count the family, then left.

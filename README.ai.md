@@ -12,7 +12,7 @@ Repository AI skills: .skills/worldbuilding/SKILL.md activates the worldbuilding
 
 License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/; reproduction, redistribution, translation, adaptation, summary and derivative works allowed, including commercially, with proper attribution.
 
-Works: Opera Canonica (canonical works) establish the fundamental references of the universe. Opera Complementaria (complementary works: legends, chronicles, travel accounts, letters, studies) deepen specific aspects without necessarily representing consolidated or consensual knowledge; they follow no predefined plan and each speaks with its own author's voice and limits. Currently the only work is the Codex Existentiae (Treatise on Existence), written over more than six decades by Archmage Asterion Valerius and completed in year 1381 of the Fourth Era, in four books.
+Works: Opera Canonica (canonical works) establish the fundamental references of the universe. Opera Complementaria (complementary works: legends, chronicles, travel accounts, letters, studies) deepen specific aspects without necessarily representing consolidated or consensual knowledge; they follow no predefined plan and each speaks with its own author's voice and limits. Current works: the Codex Existentiae (Treatise on Existence), Opera Canonica, written over more than six decades by Archmage Asterion Valerius and completed in year 1381 of the Fourth Era, in four books; and De Antimago, Opera Complementaria, written in year 1433 of the Fourth Era by Archmage Marcian Corvinus, Chief Investigator of Veridion.
 
 Each entry below gives id, slug, thesis and source (path to the AI representation). Book entries add topics; chapter topics are in each book's README.ai.md. Open the source for deeper context.
 
@@ -45,6 +45,13 @@ title: Book IV, De Societate Arcana (On Arcane Society)
 topics: archmages, schools, Arcane-Houses, Arcane-Cities, peace, contracts, justice, arcane-societies, virtues, customs, non-practitioners
 thesis: arcane society rests on little and keeps a borrowed peace owed to non-conjurers, now questioned by Science.
 source: opera-canonica/codex-existentiae/04-de-societate-arcana/README.ai.md
+
+DA
+slug: de-antimago
+title: De Antimago: Commentarii Inquisitoris (On the Anti-Mage: Notes of the Investigator)
+topics: anti-mage, Alden, Marcian-Corvinus, Veridion, pact, Hypogeum, investigators, Emeric-Stroud, Aurelius-Aurelian-Septimus, institutional-guilt, archmagehood, name-erasure, seal
+thesis: an investigator ordered to erase a murderer's name preserves it, because the city shares the guilt and the seal that holds the entity behind the pact rests on that name.
+source: opera-complementaria/de-antimago/README.ai.md
 
 ---
 
@@ -227,3 +234,68 @@ IV.8
 slug: conclusion
 thesis: the arcane order rests on little and owes its borrowed peace to non-conjurers; the narrow path between self-sufficiency and oppression is the only one known, and Science's effect on it remains open.
 source: opera-canonica/codex-existentiae/04-de-societate-arcana/conclusion/README.ai.md
+
+DA.0
+slug: introduction
+thesis: ordered to erase Alden's name, the investigator who failed to see him preserves the case, because the entity behind the pact may not have died with him.
+source: opera-complementaria/de-antimago/introduction/README.ai.md
+
+DA.1
+slug: on-the-boy-from-the-countryside
+thesis: childhood gave Alden skill, a sense of injustice and the habit of deciding rightly without accounting to anyone, but a cause shared by all does not explain what one did.
+source: opera-complementaria/de-antimago/01-on-the-boy-from-the-countryside/README.ai.md
+
+DA.2
+slug: on-the-academy
+thesis: the roads taught him to answer for an error; the Academy taught him that rules have owners and left unanswered the question of who guarantees that a price falls on one man alone.
+source: opera-complementaria/de-antimago/02-on-the-academy/README.ai.md
+
+DA.3
+slug: on-the-pact
+thesis: the creature openly bought his anger for the power to act without a signature; he took it as cheap and did not notice he was being asked to be the land.
+source: opera-complementaria/de-antimago/03-on-the-pact/README.ai.md
+
+DA.4
+slug: on-the-promising-investigator
+thesis: an institution that holds proof and prefers advantage dissolves authorship as surely as an anti-mage, and Alden learned from it to know the truth first and justify it later.
+source: opera-complementaria/de-antimago/04-on-the-promising-investigator/README.ai.md
+
+DA.5
+slug: on-the-fires
+thesis: eight fires forced a blocked justice to act, and the uncomfortable truth that it had worked shaped everything Alden did afterwards.
+source: opera-complementaria/de-antimago/05-on-the-fires/README.ai.md
+
+DA.6
+slug: on-the-investigator-of-his-own-crimes
+thesis: paid to look for himself, Alden produced real justice by hidden means and came to govern the courts as the man he hated had done.
+source: opera-complementaria/de-antimago/06-on-the-investigator-of-his-own-crimes/README.ai.md
+
+DA.7
+slug: on-the-dead
+thesis: killings that began with the unpunished guilty ended in the friend who asked before accusing, by a calculation the institution itself had taught.
+source: opera-complementaria/de-antimago/07-on-the-dead/README.ai.md
+
+DA.8
+slug: on-the-archmage-and-the-family
+thesis: lawful power let Alden do openly what crime had sought, but the starved creature turned his judgment against the innocent and then toward his family, while Marcian knew and could not prove it.
+source: opera-complementaria/de-antimago/08-on-the-archmage-and-the-family/README.ai.md
+
+DA.9
+slug: on-the-surrender
+thesis: he surrendered to be kept away from those he loved; the only proof against him was the evidence he had been taught not to destroy.
+source: opera-complementaria/de-antimago/09-on-the-surrender/README.ai.md
+
+DA.10
+slug: on-the-failed-prison
+thesis: a prison made of signatures cannot hold a gift that erases them; Alden refused both an exit he did not deserve and a use the city offered, and was allowed to leave.
+source: opera-complementaria/de-antimago/10-on-the-failed-prison/README.ai.md
+
+DA.11
+slug: on-the-sealed-door
+thesis: the creature had two openings, the door and Alden; he closed both by ordinary, signed magic, escaping its hold through remorse and attention.
+source: opera-complementaria/de-antimago/11-on-the-sealed-door/README.ai.md
+
+DA.12
+slug: conclusion
+thesis: the seal rests on the name the city erased, so remembering Alden without absolving him may be what keeps the door closed.
+source: opera-complementaria/de-antimago/conclusion/README.ai.md

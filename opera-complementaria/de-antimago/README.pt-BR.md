@@ -1,7 +1,12 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # De Antimago: Commentarii Inquisitoris (Do Anti-mago: Apontamentos do Investigador)
 
 ## Índice
 
+- [Metadata](metadata/pt-BR.yaml)
+- [Capa](cover/pt-BR.jpg)
 - [Introdução](introduction/README.pt-BR.md)
 - [1. Do Menino do Campo](01-on-the-boy-from-the-countryside/README.pt-BR.md)
 - [2. Da Academia](02-on-the-academy/README.pt-BR.md)

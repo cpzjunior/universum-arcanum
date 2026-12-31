@@ -1,0 +1,17 @@
+In-world document written in 1433 of the Fourth Age by Marcian Corvinus, Archmage of the Arcane Order of Aurelion, Chief Investigator of Veridion and Master of the Reading of Signatures, in three copies that ought not to exist. First-person, educated, ironic and partial narrator; he is author, witness, former superior of the subject and an implicated party.
+
+Origin of the text: in autumn 1431, less than a month after Alden's body was found, the council of the Houses of Veridion sentenced him to name erasure, the penalty for those who use in crime the ability to sever the bond between an act and its author. The name leaves annals, genealogies and archives, and the sentence then vanishes too. Marcian had to execute it because he knew the papers best; he did so zealously but copied the case files before burning them, an act he calls disobedience committed with method.
+
+Anti-mage defined: treatises say little (Asterion Valerius gives a few lines in the Codex Existentiae and says the matter is discussed in a low voice). The popular term is imprecise. An anti-mage practices ordinary magic with ordinary effects; only the mark identifying the author is missing, which defeats a justice founded on marks for over a thousand years.
+
+Reason for writing: Alden's ability was neither innate nor learned but granted by an entity from another Dominium, by pact, in a chamber of a Hypogeum he later sealed before dying. Colleagues inferred, without verifying, that the entity died with him. It fed on surrounding mana and weakened the art nearby; had it died, mana would have returned. Marcian examined the site four times in two years and it had not. He offers this not as proof but as reason to preserve the only account that can warn others.
+
+Collective failure: for almost ten years Alden was an investigator, was decorated, sat on the council and became archmage while committing the crimes he was asked to solve. Educated men noticed nothing; blaming his cunning spares them self-examination. Marcian was among them and proposed the decoration.
+
+Sources: Alden's six-day deposition after voluntary surrender (richest, least safe, since he knew interrogation and could no longer reliably separate his thoughts from suggested ones); testimonies of family, masters, colleagues and the council president, who was at different times his lord, victim and protector; the records Alden left; Marcian's own observation. Between Alden's last written line and the body before a sealed door no person testified; only the door did.
+
+Method: chronological order, from the birthplace through the Academy, the pact, the investigators, the fires, crimes investigated by their author, the deaths, archmagehood, the family, the surrender, the failed prison and the sealed door, because the aim is to understand how a culprit was formed, not to find him.
+
+Judgment: humble origin and sincere first intentions are true; the claimed innocence of accepting the offer is not. Alden knew the maxim never to accept a gift from an entity that knows exactly what it is worth and supposed the price would fall only on him, disposing of what belonged to others. Pacts with Dominium Inferioris powers rarely end with the signatory. Marcian reserves pity for those who will pay without having seen the contract. He discloses that one victim, investigator Emeric Stroud, was his subordinate and friend.
+
+Destination: three copies for three cities, to be kept and opened if mana ever withdraws from a place without known cause.

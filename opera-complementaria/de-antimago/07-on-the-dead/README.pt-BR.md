@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 7. Dos Mortos
 
 Alden confessou nove mortes. Trato de sete neste capítulo e deixo as duas últimas para o seguinte, por pertencerem a outra época e talvez a outra vontade. Uma décima deu-se depois da confissão, e dela falarei a seu tempo. Dou os nomes de todos, inclusive dos que não merecem ser lembrados, porque a lista de um assassino costuma ser lida depressa, e quem a lê depressa detém-se nos culpados e supõe que os outros se lhes pareçam.

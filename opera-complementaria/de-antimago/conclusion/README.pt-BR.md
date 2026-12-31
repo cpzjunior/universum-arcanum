@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Conclusão
 
 Um processo termina quando se sabe quem fez o quê. Este terminou há dois anos, e os que o encerraram dormem com a consciência em ordem. Cabe-me, para concluir, enumerar o que não sei, exercício que os tratados reservam ao prefácio, quando o autor ainda espera ser desculpado, e que prefiro deixar para o fim, quando já não há remédio.

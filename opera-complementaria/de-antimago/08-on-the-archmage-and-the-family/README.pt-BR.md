@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 8. Do Arquimago e da Família
 
 No verão de 1429, os arquimagos de Veridion reconheceram Alden como seu igual, e durante pouco mais de um ano ele foi o melhor de nós. Escrevo a frase sabendo o que me custa e o que custará a quem a ler depois do capítulo anterior. Os homens não têm a delicadeza de ser uma coisa só, e o biógrafo que os arruma em ordem crescente de culpa facilita a leitura à custa da verdade. Entre a morte de Emeric Stroud e a seguinte decorreram dois anos, em que Alden não matou ninguém e em que fez mais pela gente de quem descendia do que o conselho fizera em três gerações. Tratarei desse tempo e do modo como acabou.
@@ -86,7 +89,7 @@ O conselho atribuiu as duas mortes à cidade de Reth, que tinha tropas perto da 
 
 ## 8.9. Da mesa
 
-A família percebeu antes de nós. A mãe, que não sabia nada do que contei até aqui, disse a Nessa, no inverno que passaram em Veridion, que o filho estava com febre, e como lhe objetassem que a testa estava fria, respondeu que não era na testa. Alden já não terminava as frases. Falava com brusquidão ao pai e pedia-lhe desculpa logo em seguida, com um exagero que assustava mais. Quando o contradiziam em alguma ninharia, calava-se e olhava para a pessoa com uma atenção que Nessa conhecia da infância, e que ele reservava, naquele tempo, para o que se movia no mato.
+A família percebeu antes do conselho. A mãe, que não sabia nada do que contei até aqui, disse a Nessa, no inverno que passaram em Veridion, que o filho estava com febre, e como lhe objetassem que a testa estava fria, respondeu que não era na testa. Alden já não terminava as frases. Falava com brusquidão ao pai e pedia-lhe desculpa logo em seguida, com um exagero que assustava mais. Quando o contradiziam em alguma ninharia, calava-se e olhava para a pessoa com uma atenção que Nessa conhecia da infância, e que ele reservava, naquele tempo, para o que se movia no mato.
 
 Nunca lhe perguntaram se fizera alguma coisa. Perguntaram-lhe se comia, se dormia, se não queria passar uns tempos em Orvel. Interpretou a preocupação como cerco, e uma tarde disse à mãe que ela o vigiava. Hilde concordou. Disse que o vigiava desde que nascera.
 

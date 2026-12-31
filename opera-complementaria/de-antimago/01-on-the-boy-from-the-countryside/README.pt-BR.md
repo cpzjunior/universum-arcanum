@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 1. Do Menino do Campo
 
 É costume, quando um homem de posição se revela criminoso, procurar-lhe na infância o sinal que todos deveriam ter visto. O exercício consola os que não viram nada, pois sugere que o sinal existia e estava apenas mal colocado. Não me proponho a praticá-lo. A infância de Alden não contém o seu crime, e quem a examinar com esse propósito encontrará o que procura, como sempre encontra quem já decidiu o que há de achar. Contém, porém, o aprendizado de certas habilidades e a formação de certo modo de julgar, e sem conhecer uma coisa e outra ninguém entenderá por que, entre tantos que receberam ofertas semelhantes, foi este a aceitar a sua.

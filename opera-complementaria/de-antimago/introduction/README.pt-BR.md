@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # Introdução
 
 Escrito por Marcian Corvinus, Arquimago da Ordem Arcana de Aurelion, Investigador-Chefe de Veridion e Mestre da Leitura de Assinaturas, no ano de 1433 da Quarta Era, em três exemplares, nenhum dos quais deveria existir.

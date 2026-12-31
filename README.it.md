@@ -64,6 +64,12 @@ I quattro libri sono disponibili per il download in italiano:
 
 Riuniscono documenti che approfondiscono aspetti specifici dell'universo, ne ampliano il contesto e presentano prospettive particolari. Includono leggende, cronache, resoconti di viaggio, corrispondenze, studi e altri documenti che arricchiscono il patrimonio, senza rappresentare necessariamente una conoscenza consolidata o condivisa. A differenza delle opere canoniche, non seguono un piano prestabilito di titoli: il patrimonio cresce man mano che i testi vengono scritti, e ciascuno è presentato come opera del proprio autore, con la voce, gli interessi e i limiti che gli sono propri.
 
+### De Antimago: Commentarii Inquisitoris (Dell'Antimago: Appunti dell'Inquirente)
+
+Scritto nel 1433 della Quarta Era da Marcian Corvinus, arcimago e inquirente capo di Veridion, in tre esemplari che non dovrebbero esistere. L'autore ricevette l'ordine di cancellare dai registri il nome di Alden, figlio di contadini divenuto inquirente, arcimago e assassino, e copiò gli atti prima di bruciarli. Il racconto accompagna il condannato dai campi in cui nacque fino alla porta che sigillò prima di morire, e lascia vedere, ai margini dei crimini, la città che li rese possibili.
+
+- [De Antimago](./opera-complementaria/de-antimago/README.it.md): l'infanzia a Orvel e l'Accademia; il patto nell'Hypogeum; il mestiere di inquirente; gli incendi, le morti e l'inchiesta condotta dal colpevole; la dignità di arcimago; la consegna, la prigione e la porta sigillata.
+
 ## Lingue
 
 I contenuti sono scritti originariamente in portoghese brasiliano.

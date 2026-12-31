@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 3. Do Pacto
 
 Chego à parte deste relato em que disponho de menos provas, e o leitor fará bem em redobrar a atenção que, espero, já vinha concedendo. Do que se passou no fundo daquele Avernum existe uma única testemunha humana, que tinha interesse em ser compreendida e cuja memória esteve depois, por quinze anos, em companhia suspeita. Verifiquei tudo quanto se podia verificar, até a porta da última sala, que encontrei fechada. O restante apoia-se no segundo e no quinto dias do depoimento, em que pedi a Alden que contasse a mesma história em ordem inversa. Quem inventa uma história ensaia-a numa só direção e tropeça quando a obrigam a voltar por onde veio. Era artifício que ele próprio ensinava aos novatos, e suportou-o com paciência. As duas versões coincidem, salvo num ponto, que indicarei.

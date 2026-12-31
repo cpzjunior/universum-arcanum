@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
 # 9. Da Entrega
 
 Chego à noite em que Alden se entregou. Eu possuía mortes sem autor, um amigo afogado e um colega de quem me orgulhara, e havia meses que os reunira na mesma frase, sem a dizer a ninguém. Faltava-me a prova, e nunca supus que ela viesse bater à nossa porta.

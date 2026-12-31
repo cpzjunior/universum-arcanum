@@ -1,0 +1,32 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
+# Conclusione
+
+Un processo finisce quando si sa chi ha fatto che cosa. Questo è finito due anni fa, e quelli che l'hanno chiuso dormono con la coscienza in ordine. Mi spetta, per concludere, enumerare ciò che non so, esercizio che i trattati riservano alla prefazione, quando l'autore spera ancora di essere scusato, e che preferisco lasciare per la fine, quando non c'è più rimedio.
+
+Non so da dove sia venuta la creatura, né che cosa siano, per lei, un patto e un prezzo. Non so che cosa Alden abbia fatto, o che cosa gli abbiano fatto, nei tre giorni che il locandiere contò e che lui non contava. Non so se i morti siano stati undici. Conto i dieci che Alden mi nominò, e conto lui. I miei colleghi ne contano dodici, perché includono la creatura, ed è di quella dodicesima morte che dubito. Ignoro che ne sia stato delle trentasette persone che incisero il nome su quella parete, se siano scese fuggendo da chi ne aveva paura o incontro a ciò che aveva dato loro quello che gli altri temevano, e perché le scodelle siano rimaste impilate. Per due anni ho letto e riletto il quaderno in cui si registrano quelli che furono trovati, e non mi ero mai domandato, finché non misi piede su quella scala, dove fossero andati a finire quelli che non lo furono.
+
+Non so, infine, se la creatura sia morta. Su questo punto, posso almeno dire ciò che ho osservato.
+
+Sono stato nell'Avernum quattro volte. La prima, quando trovammo il corpo, il mana cominciò a mancare dopo un'ora di discesa, nel luogo esatto che Alden aveva segnato nel 1416. La seconda, sei mesi dopo, mi mancò al primo gradino. La terza, lo sentii diminuire a metà della valle, all'aria aperta, in un giorno di sole, tra le pecore. La quarta, quest'autunno, non riuscii ad accendere il fuoco nel camino della locanda, e il padrone, che per questo non ha mai avuto bisogno dell'arte, mi prestò i suoi fiammiferi e osservò che i signori maghi erano molto raffreddati di questi tempi.
+
+Della porta dirò quanto segue. La firma che Hedda e io leggemmo era la più nitida che Alden abbia lasciato. Alla seconda visita, non vi si distingueva più la scuola. Alla terza, non avrei saputo affermare se appartenesse a un uomo o a una donna. All'ultima, Hedda rimase a lungo con le mani sulla pietra e disse che lo riconosceva, ma che forse era perché sapeva chi cercava. La lastra è ancora intera. Non presenta fenditura, logorio né segno di violenza.
+
+Comunicai tutto questo al consiglio, per iscritto, in tre occasioni. Mi risposero che la materia sarebbe stata esaminata a tempo opportuno.
+
+Ho chiesto al lettore di tenere a mente ciò che Hedda disse dei sigilli della nostra cella, ed è ora di spiegargli perché. Un sigillo dura finché conserva il segno di chi l'ha fatto. Quelli dimenticarono i loro autori e smisero di trattenere. Qualcuno, dall'altra parte di quella porta, ha imparato per quindici anni, in buona compagnia, l'arte di separare un atto da chi l'ha compiuto, e dispone di tutto il tempo di cui ha bisogno. Può darsi che questo basti a spiegare ciò che ho visto. Temo, tuttavia, che le abbiamo dato qualche aiuto. Nello stesso inverno in cui la firma cominciò a spegnersi sulla pietra, dodici uomini ai miei ordini la cancellavano dappertutto. Raschiammo pareti, fondemmo strumenti, bruciammo verbali, togliemmo un nome da ogni libro in cui figurava, con uno zelo che ci fu lodato, affinché si compisse una sentenza che consiste nello spezzare per sempre il legame tra un uomo e ciò che ha fatto. Il lettore giudicherà se vi sia tra i due fatti qualche relazione. Non posso dimostrarla. So soltanto che la città punì l'antimago facendogli ciò che lui faceva, che l'unico atto per cui gli dobbiamo qualcosa si regge sul suo nome, e che lo abbiamo condannato a non avere nome.
+
+È questa la ragione intera di questo libro. Nell'introduzione ne ho data soltanto metà, perché un lettore assennato l'avrebbe chiuso. Se mi sbaglio, ho disobbedito a un ordine legittimo e ho speso due anni a conservare la memoria di un assassino. Se non mi sbaglio, ogni persona che lo sappia a memoria tiene un poco quella porta.
+
+Si sarà già notato che non lo assolvo. Ho riletto le pagine in cui ho descritto il bambino del fiume, il ragazzo che portava denaro a Yvar Marsk ogni mese, l'uomo che difese Lydia Farr per quattro ore, e non ho nulla da ritirarne. Ho riletto anche le altre. Alden ebbe davanti a sé, più di una volta, una via in cui nessuno si perdeva, e tutte le volte la vide, perché vedeva bene, e proseguì per l'altra. Che la via fosse stretta, che chi doveva allargarla fosse occupato, che alcuni di noi vi fossero seduti in mezzo, sono circostanze che spiegano molto e che dovrò, per parte mia, spiegare a un'altra persona. Titus Pellian collezionava conchiglie. Adelia Brantia leggeva per il padre. Emeric Stroud volle ascoltare prima di accusare. L'innocenza con cui si accettò un dono non allevia nessuno di loro, e può darsi che quelli che verranno a pagare l'ultima parte del debito non siano ancora nati.
+
+Yvar Marsk mi ha scritto quest'autunno. L'ha fatto per mano di Sabeth, che ha una grafia migliore, e chiedeva se quest'anno il conto si potesse chiudere. Risposi di no. Aggiunsi, perché era vero, che lo ringraziavo della domanda e che ci contavo per l'anno seguente.
+
+Tornai a Orvel prima di cominciare a scrivere. Avrei dovuto ritirare da molto tempo la decorazione, e questa volta portavo la carta che lo ordinava. Joren arava. Hilde mi offrì della minestra, e mi sedetti senza che nessuno me ne desse il permesso né me lo chiedesse. La medaglia era sulla mensola, lucidata. Mi parlarono dell'inverno, della mula, del prezzo del grano, e di Alden, come si parla dei figli che abitano lontano. Dissero il suo nome non so quante volte, senza abbassare la voce e senza alzarla. Mi raccontarono che i bambini del villaggio lo conoscono, e che il figlio più piccolo di Nessa si chiama così. Pensai di avvertirli che era proibito. Pensai poi alla porta.
+
+Lasciai la carta in tasca e chiesi altra minestra.
+
+I tre esemplari sono pronti. Sono di mia mano, con la data, il sigillo e la firma, perché si sappia a chi chiedere conto. Chiedo a chi ne riceverà uno di conservarlo lontano dall'umidità e, di tanto in tanto, anche se non lo apre, di dire ad alta voce come si chiamava l'uomo di cui tratta. Non si tratta di omaggio, ma di conservazione.
+
+Si chiamava Alden, figlio di Joren e di Hilde, contadini, di Orvel.

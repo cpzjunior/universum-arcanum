@@ -1,0 +1,94 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) | 🇪🇸 [es](README.es.md) | 🇮🇹 [it](README.it.md) | 🤖 [ai](README.ai.md) |
+|---|---|---|---|---|
+
+# 5. On the Fires
+
+The crimes I have treated so far were committed by others, and Alden did no more than discover them, keep silent about them or suffer them. Those that follow are his. I have abundant documentation concerning them, because the fires of 1422 were investigated by eleven people for two years, under my direction, and produced four volumes of files in which every hypothesis is examined, with the exception of one. I have used them to advantage. A case that does not reach the truth still preserves the facts of which the truth is composed, and it is enough to know the ending for the pages to begin to speak.
+
+## 5.1. On the observer's chair
+
+For a year Alden attended the sessions of the council without being able to open his mouth, and I know of no better school. He who speaks hears above all himself. He who is obliged to silence ends by noticing at what moment the others change the subject.
+
+Veridion is governed by the Houses in the name of the school, and the council exists to prevent them from settling their differences in an older manner. He found there what any honest observer would find. Most of the councilors did their duty, some with intelligence, and the city slept safely in part because of them. Alden acknowledged this in the deposition, without my pressing him, and added that it had been the hardest thing to understand. He was expecting an assembly of scoundrels and found reasonable men, who argued until late about the price of wheat, worried about the fevers of the lower bank and, once a month, on reaching a certain point of the agenda, all looked at the table.
+
+The point concerned Tiberian Valerian, archmage and councilor. He owned three warehouses in the harbor, through which passed what ought not to pass, and received contributions from merchants who had found out how much it cost not to pay them. Our house had proof. I myself had submitted the case to the council on three occasions, with a request for his removal, and on all three had received the reply that the matter would be examined in due course.
+
+## 5.2. On the rule
+
+It is well to explain the mechanism, which was perfect. The deposition of an archmage falls to his peers, but the peers deliberate only on what the president enters on the agenda. The rule is ancient and was born of a good reason. There was a time when the Houses deposed one another at the slightest offense, and it came to the point of losing four archmages in the same year, none of them guilty of anything graver than having voted badly. It was then decided that a single person, respected by all, would judge whether an accusation deserved to be heard. For generations, the rule protected the innocent.
+
+Aurelius Aurelian Septimus did not enter the matter on the agenda. Nor did he refuse it, seeing that a refusal would have to be justified and could be contested. When some younger councilor inquired after the Valerian case, the president thanked him for the reminder. He did not lie, did not violate any statute and owed no explanations, because the rule, drafted by men who trusted the president, had not foreseen that anyone would ask for them.
+
+Aurelius's reasons were revealed to me only nine years later, by himself. His eldest son had contracted gambling debts, in a quantity sufficient to shame the House, and Tiberian had bought them all, one by one, with discretion. He had no intention of collecting them. He sent Aurelius a copy of the list, without a letter to accompany it, and Aurelius understood. As long as the Valerian case did not reach the agenda, no one would know about the son. It was the same bargain that our house proposed to the neighboring cities, and Tiberian, who had so often approved it in council, had seen no reason to leave the method to the clerks.
+
+Alden knew nothing of those debts. He knew only what he saw from his low chair: a criminal known to all, evidence gathered, judges willing to judge and a legitimate rule standing in the way. He remembered the ninth clause. He told me that, at the last session of that winter, a councilor inquired once again after the case, Aurelius thanked him once again, and he caught himself counting the buttons of the borrowed coat, so as not to stand up.
+
+## 5.3. On the hunting lodge
+
+He concluded that Aurelius would yield if the obstacle cost him more than yielding did. The reasoning is that of a creditor, and we have already seen in which houses he had learned it. He could neither prosecute him nor denounce him, and he did not intend to wound him. He could impoverish him. The patrimony of House Aurelian was vast, scattered and badly guarded at its edges, and the first property that burned, in the spring of 1422, was the most remote of all.
+
+Alden justified the choice with arguments of prudence. The place was far from the city, had no residents in that season and would allow him to observe the owner's reaction without great risk. All this is accurate. The House possessed, however, nine properties in the same conditions, the list of which appears in the first volume of the files, and the one he chose was a hunting lodge situated in the lower wood, at Orvel. I showed him the list and asked whether he had considered the other eight. He read it with sincere interest. He said that he did not remember having considered them, and that until that moment he had been convinced of the contrary. The manuals recommend that, faced with a series, one should look for the author near the first crime, because it is there that he still feels at home. We were looking for him near the last.
+
+He waited three nights to be certain that there was no one there. He crossed the barriers, which were good, lit the fire in the trophy hall and fed it with mana until the flame was tall and white. The same flame, eleven years before and a league away, had saved his father, and had left on the stone a mark that can still be read. This time he took care that none should remain. He stayed in the wood until the roof fell in and then went down along the stream, out of habit, although he no longer needed to hide footprints from anyone.
+
+That night he slept twelve hours without a break.
+
+## 5.4. On the Pyromancer Avenger
+
+There followed, in less than four months, two barns, a storehouse in the harbor, a boathouse, a spinning mill and a wine cellar. The method did not vary. Alden would watch the place, make sure that it was empty, go in and come out, and, back in the city, report for duty. In one of the barns he found two travelers asleep, withdrew without waking them and returned only days later, when the place was empty. He was proud of this care, which his defenders still invoke today.
+
+Our readers found nothing. Since the same owner was struck everywhere, a war between Houses was supposed, conducted by foreign mercenaries with some new technique of concealment. The hypothesis was elegant and explained everything. We interrogated the enemies of Aurelius, who were many and who all declared themselves innocent with the same ill-contained satisfaction. As for the fires, I myself signed the report that recommended keeping watch on the frontier.
+
+The streets were quicker. The storehouse in the harbor served Tiberian's business, and when it burned, with the merchandise inside, the news-sheets of the lower bank gave the arsonist the name of Pyromancer Avenger. Verses were composed. An engraving was sold in which he appeared with his face covered and a torch in each hand, the work of an artist who had visibly never lit a fire. A copy was found in Alden's room, folded inside a law book. I asked him why he had kept it. He claimed that it was evidence and that it was advisable to take it out of circulation. The print run had been three thousand.
+
+Alden did not consider himself a criminal, and it would be a mistake to suppose that he lied when he said so. No one had been hurt. The owner of the property was the man who was protecting Tiberian, and every roof that fell seemed to him an installment of a debt that no court was willing to collect. For the first time, his anger served someone other than himself. Aurelius, for his part, lost money, though no more than he could afford, and went on thanking the councilors for reminding him of the Valerian case.
+
+## 5.5. On the family house
+
+It often happens that a man, on finding that his violence has produced no effect, concludes that it was insufficient. The other possible conclusion occurs to few, and late.
+
+At the end of the summer, Alden decided to attack the principal residence of the Aurelians, on the hill, where nineteen people lived. He knew that the decision was of another order, for none of those relatives had protected Tiberian. He then resorted to an argument that I should like to be able to attribute to the creature, and that he, honestly, claimed as his own: they all lived off what Aurelius possessed, and whoever enjoys the benefits of a position cannot declare himself a stranger to it. There is some truth in this. I pointed out to him that, by the same logic, he could have burned the hospitals that received the mana of Marrel, and he replied that he had thought of it. He had given it up because, without the hospitals, the people of Marrel would have been sacrificed in vain, and that would have been disrespectful to their deaths.
+
+He went in after midnight and set the fire on the top floor, which was uninhabited, so that the residents would have time to get out. He waited among the trees, where no one would see him, and counted them as they appeared. They all came out. The last was the youngest grandson, five years old, in the arms of his nurse, who had taken a long time to find him.
+
+The boy did not speak for some days. When he spoke again, he asked his nurse whether he could sleep with his shoes on.
+
+## 5.6. On remorse
+
+Alden walked home and did not sleep. He had seen much worse things at the frontier, but none of them had been his doing. The remorse was immediate, and I have no reason to doubt it. Until that night, he had imagined fear as an instrument that is applied to a man so that he will change his vote. He had now seen it in nineteen people in nightshirts, on the lawn, counting one another. The lady of the house was shouting her grandson's name, and the voice differed in nothing from the voice with which Joren, one night of snow, must have shouted his. The comparison is not mine.
+
+He added an observation that seems to me worthy of record. After all the previous fires, he had felt the next morning that replete calm of which I have spoken. That day he felt no calm at all, and he attributed the lack to the gravity of what he had done. I incline to another explanation. The creature fed on anger, and that night, in the garden, he had none to give it. He had remorse, which is no weaker a feeling and which, judging by its intensity, ought to have served. It did not serve. Anger always points to someone else. Remorse binds a man to what he has done, and the creature, whose gift consists in severing that bond, finds in it nowhere to begin eating. It is the only good thing I know about remorse.
+
+It was the moment to stop, and Alden recognized it. No blocked case justified what he had done to that family, and he resolved to light no more fires. He did not renounce, however, what the last one might yield him. He decided to wait for the next session of the council, to see whether Aurelius would give in. He repented of the means and anxiously awaited the end.
+
+## 5.7. On the agenda
+
+The session was held eight days later. Aurelius came in last, as always, with his right hand bandaged, because he had tried to climb the stairs. He read out the business of the day, and in fourth place, without altering his voice, he read the name of Tiberian Valerian.
+
+The deliberation lasted less than an hour. The councilors, who had been waiting for this for years, voted with a promptness close to relief, and Tiberian lost his grade, his seal and his seat. With the remaining part no one concerned himself. The smuggling, the extortions and three disappearances in the harbor required another trial, with witnesses, and it was given to understand that the matter would be examined in due course. Tiberian heard the decision standing, bowed to the table and left by the main door, without anyone's stopping him.
+
+Alden watched him leave and supposed that the other trial would not be long in coming. He was exhausted and happy. He thought that institutions did work after all, once they were given a reason, and that he could now leave them to do so. He went home, lay down and slept the whole night. The city had obtained, by means of eight fires, a terrified family and a mute child, what it had been entitled to since the first petition. One must acknowledge that it had obtained it. Whoever wishes to understand what Alden did afterwards must begin with this uncomfortable truth, which he never again forgot: it had worked.
+
+## 5.8. On the visit
+
+The following day, Aurelius sought him out. He did not send for him, as the rule would have been. He came down himself to the house of the investigators and asked leave to enter the narrow room where Alden worked. Alden stood up before he had decided to, and noticed that he was on his feet, motionless, his head uncovered, like his father in the courtyard at Orvel. He told me that nothing he heard that afternoon enraged him as much as that gesture, which was his own.
+
+The president asked him to sit down and remained standing, since there was only one chair. He spoke of the young investigator's reputation, of the case of the dead who wrote and of the impression it had made on him to see him attend so closely to sessions that sent the members themselves to sleep. He apologized for the observer's chair, which was low, and promised to have it changed. He called him by his name, and the name was right. Alden had waited seventeen years for that man to look at someone of his family, and he was looking at last, with interest, with sympathy, without the slightest idea of whom he was looking at.
+
+He would have borne contempt better, having prepared for it since he was ten. The kindness left him nowhere to put his anger. It was the same kindness, he noticed, with which Joren had been granted more time and Nessa had been taken to the great house, the kindness of one who has never had to ask what his favors cost, and he hated it more than he had hated the joke. He gave thanks, nevertheless, in the suitable words. He had his hands on his knees, under the table, and he kept them there. I know the conversation from both of them, and Aurelius retained from it the memory of a modest young man, a little shy.
+
+He then spoke of his grandson, who did not say a word and spent the day at the window, and at that point he had to break off. He apologized for the interruption. Alden saw that the old man was not pretending, and that the man who had protected Tiberian and the man who could not finish his sentence were the same person. He felt remorse, and the remorse did not drive out the hatred, as he had expected. The two remained, side by side, and he replied that he was very sorry, which was true.
+
+Aurelius then closed the door and said what had brought him. Eight fires, no trace, three readings at each and all of them blank. The investigators spoke of mercenaries and new techniques. He did not believe in new techniques. In his family an old story was told, which his grandfather had passed on to him as families pass on what they prefer not to write down, concerning people capable of acting without the act remembering them. It was supposed that they had come to an end. He feared that one had been left.
+
+I shall say in passing that the story had some foundation. In the notebook that Alden found among the treatises on the diseases of horses, there is a column reserved for the informers, and the name of House Aurelian appears in it eleven times.
+
+Alden thought himself discovered. He measured the distance to the door, noticed that the president had come alone and that the bandaged hand would be of no use to him, and for a moment the anger had somewhere to put itself. Aurelius, who had perceived nothing, explained that he needed someone competent, discreet and unconnected with the Houses, so that none of them could buy him. He had consulted the chief of the investigators, and the recommendation had been immediate. It is true. He asked me who was the best, and I did not need to reflect.
+
+Alden asked for a day to think and accepted before his visitor had reached the stairs. Aurelius turned round, moved, and said that he knew how to recognize a good man. He wished to know whether he had a family. He had parents and a sister. The president recommended that he visit them often, for one never knows, and asked where they lived. In Orvel, said Alden.
+
+Aurelius knew Orvel. It was a beautiful place, he observed, and he had been very fond of it. He had had a hunting lodge there. Alden replied that he had heard about it, accompanied him to the stairs, as courtesy required, and waited for his footsteps to fade away.
+
+He went back into the room and sat for a long time without lighting the lamp. He told me that he searched himself for the relief of not having been discovered and did not find it, just as he no longer found the satisfaction of the day before. He had brought down an archmage, had taken a child's voice from him and had received, from the man he hated, the trust he had wished all his life to deserve from someone like him. He did not know what to do with it. He thought of pleading illness, refusing the mission and returning to Orvel, where one could still plant. I believe that he thought of it seriously. No one was pursuing him, Tiberian had lost his office, and it would have been enough for him never again to light a fire for the first eight to join the unsolved cases he himself had classified.
+
+At nightfall, a clerk brought him the appointment, with my seal, and the first volume of the files. Emeric, who had heard the news, stopped at the door to congratulate him and offered his help, since the case seemed to him a difficult one. Alden thanked him and said that perhaps he would need it. After his friend had left, he lit the lamp by the art, in the usual way, with the mark that everyone in that house knew, and opened the case at the first page. It dealt with the lodge. Our men had worked well. They had measured the ashes, found on the wall the wedge-shaped stain that points to the place where a fire was born, heard the neighbors and recorded the hour at which it had all begun, and in the hour there was a mistake. Alden reread the line, confirmed that the mistake was in his favor and turned the page.
