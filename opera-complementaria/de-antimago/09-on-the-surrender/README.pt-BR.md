@@ -1,6 +1,6 @@
 # 9. Da Entrega
 
-Chego à noite em que este caso começou para mim. O leitor traz do que leu uma vantagem que eu não tinha, e peço-lhe que a ponha de lado por algumas páginas, a fim de avaliar com justiça o que se passou numa sala onde somente um dos dois homens sabia do que se falava. Até então eu possuía mortes sem autor, um amigo afogado e um colega de quem me orgulhava. Não me ocorrera reuni-los na mesma frase.
+Chego à noite em que Alden se entregou. Eu possuía mortes sem autor, um amigo afogado e um colega de quem me orgulhara, e havia meses que os reunira na mesma frase, sem a dizer a ninguém. Faltava-me a prova, e nunca supus que ela viesse bater à nossa porta.
 
 ## 9.1. Da porta dos fundos
 
@@ -8,7 +8,7 @@ A casa dos investigadores tem duas entradas. Pela da frente chegam as famílias 
 
 Alden solicitou que me chamassem, que ninguém mais entrasse na sala e que lhe atassem as mãos. Benth riu. O outro estendeu os pulsos e ficou assim até que ele parasse. Como não havia corda na portaria, usou-se o cordão da cortina, com um nó que qualquer criança desfaria. Perguntei mais tarde a Benth por que obedecera a um pedido tão extravagante, e respondeu-me que o homem parecia aliviado.
 
-Eu não dormia. Naqueles meses dormia-se pouco em Veridion, e os que tinham cargo dormiam menos. O mensageiro disse-me que o arquimago Alden me esperava na sala dos interrogatórios, e entendi, naturalmente, que ele trazia um preso.
+Eu não dormia. Naqueles meses dormia-se pouco em Veridion, e os que tinham cargo dormiam menos. O mensageiro disse-me que o arquimago Alden me esperava na sala dos interrogatórios, e demorei mais do que de costume a calçar-me.
 
 ## 9.2. Da lista
 
@@ -26,7 +26,7 @@ Achei-me, assim, na situação dos que outrora conviveram com os anti-magos. Qua
 
 Uma confissão vale menos do que se imagina. Em dezessete anos de chefia, eu ouvira treze homens confessarem crimes que não haviam cometido, por medo, por dinheiro, por loucura e, uma vez, por amor. A prudência manda, por isso, procurar na boca do confesso alguma coisa que somente o culpado saiba, e com Alden a prudência não servia de nada. Lera os autos de quase todas aquelas mortes, e alguns fora ele quem os escrevera. Podia descrever cada porta e cada testemunha sem ter estado em nenhum dos lugares. Era o único homem em Veridion cujo conhecimento perfeito dos crimes não significava coisa alguma.
 
-Reparei em mim, e registro-o, uma pressa considerável de o desmentir. Podia estar doente. Podia estar sob coação de uma Casa, ou sofrer de uma dessas maldições que põem na memória de um homem lembranças de outro. Apresentei-lhe as hipóteses uma a uma, sob a forma de perguntas. Deixou-me terminar e observou, com brandura, que eu as fazia na ordem errada, pois começava pelas que o inocentavam. A regra era de Emeric. A observação irritou-me o bastante para que eu voltasse a trabalhar.
+Esperara meses por aquela confissão, e reparei em mim, e registro-o, uma pressa considerável de a desmentir. Descobri que contava com estar enganado. Podia estar doente. Podia estar sob coação de uma Casa, ou sofrer de uma dessas maldições que põem na memória de um homem lembranças de outro. Apresentei-lhe as hipóteses uma a uma, sob a forma de perguntas. Deixou-me terminar e observou, com brandura, que eu as fazia na ordem errada, pois começava pelas que o inocentavam. A regra era de Emeric. A observação irritou-me o bastante para que eu voltasse a trabalhar.
 
 Restava Emeric, e nos autos de Emeric faltava uma coisa que só eu sabia que faltava. Perguntei-lhe o que era.
 
@@ -34,7 +34,7 @@ Demorou a responder. Durante aquela noite, falou dos outros mortos com voz igual
 
 "O caderno. O senhor nunca escreveu que faltava. Procurei nos autos todos os meses, durante um ano, para ver se escrevia."
 
-Estava na casa dele, atrás da terceira tábua do armário de livros. Mandei dois homens, que não sabiam o que buscavam nem de quem era a casa, e voltaram em menos de uma hora com o caderno dentro de um lenço. O barbante conservava o nó, um nó de pescador que Emeric aprendera com o pai. Cada mão dá os nós à sua maneira, na mesma ordem e para o mesmo lado, e aquele era dele. Alden nunca o desatara. Desatei-o eu. Li a lista, contei as catorze linhas, li a frase que estava embaixo e tornei a dar o nó, que me saiu malfeito, e assim está.
+Estava na casa dele, atrás da terceira tábua do armário de livros. Mandei dois homens, que não sabiam o que buscavam nem de quem era a casa, e voltaram em menos de uma hora com o caderno dentro de um lenço. O barbante conservava o nó, um nó de pescador que Emeric aprendera com o pai. Cada mão dá os nós à sua maneira, na mesma ordem e para o mesmo lado, e aquele era dele. Alden nunca o desatara. Desatei-o eu. Li a lista, contei as catorze linhas e li a frase que estava embaixo. Era o que eu procurara durante meses, em autos onde não podia estar. Tornei a dar o nó, que me saiu malfeito, e assim está.
 
 Perguntei-lhe por que não o queimara. Era a única prova que havia contra ele em toda a cidade, e bastaria uma vela. Respondeu que acendera a vela duas vezes. Depois lembrara-se de que Emeric lhe ensinara, no primeiro mês de ofício, que um investigador não destrói provas.
 
@@ -62,13 +62,13 @@ Perguntei-lhe se, ao aceitar a oferta, se lembrava do que as academias ensinam. 
 
 ## 9.6. Do selo
 
-Havia uma dificuldade que me ocorreu tarde. Eu não tinha autoridade para prendê-lo. Um arquimago somente pode ser julgado pelos pares e encarcerado por ordem do conselho, e o conselho não se reúne de madrugada. Se o retivesse, cometeria uma falta grave. Se o mandasse para casa enquanto as Casas discutiam o procedimento, devolvia-o à estrada de Orvel.
+Havia uma dificuldade que eu conhecia de cor havia meses. Eu não tinha autoridade para prendê-lo. Um arquimago somente pode ser julgado pelos pares e encarcerado por ordem do conselho, e o conselho não se reúne de madrugada. Se o retivesse, cometeria uma falta grave. Se o mandasse para casa enquanto as Casas discutiam o procedimento, devolvia-o à estrada de Orvel.
 
-Ele pensara nisso antes de mim. Pediu-me que tirasse do bolso interno do seu casaco um embrulho, e achei o selo de arquimago envolto em papel, e no papel uma renúncia ao grau, datada da véspera, por incapacidade. Sem o selo, era um cidadão que confessara nove assassinatos, e um cidadão eu podia prender. Procurei um erro na redação e não encontrei. Haviam sido precisos quase vinte anos para que o filho de um arrendatário chegasse àquele pedaço de metal, e ele o deixou sobre a minha mesa, entre o tinteiro e o caderno, como quem devolve uma ferramenta emprestada.
+Ele pensara nisso antes de eu questioná-lo. Pediu-me que tirasse do bolso interno do seu casaco um embrulho, e achei o selo de arquimago envolto em papel, e no papel uma renúncia ao grau, datada da véspera, por incapacidade. Sem o selo, era um cidadão que confessara nove assassinatos, e um cidadão eu podia prender. Procurei um erro na redação e não encontrei. Haviam sido precisos quase vinte anos para que o filho de um arrendatário chegasse àquele pedaço de metal, e ele o deixou sobre a minha mesa, entre o tinteiro e o caderno, como quem devolve uma ferramenta emprestada.
 
 ## 9.7. Do presidente
 
-Aurelius chegou com o dia. Eu lhe mandara uma única linha, e ele a entendera como eu entendera o mensageiro, de modo que entrou exigindo os nomes de quem ousara ameaçar o seu amigo. Mostrei-lhe a renúncia. Declarou que era falsa. Mostrei-lhe a lista dos mortos, e respondeu que Alden estava doente e que eu devia envergonhar-me de ter posto por escrito os delírios de um doente. Dirigia-se a mim e olhava para ele, à espera de que me desmentisse.
+Aurelius chegou com o dia. Eu lhe mandara uma única linha, e ele a entendera mal, de modo que entrou exigindo os nomes de quem ousara ameaçar o seu amigo. Mostrei-lhe a renúncia. Declarou que era falsa. Mostrei-lhe a lista dos mortos, e respondeu que Alden estava doente e que eu devia envergonhar-me de ter posto por escrito os delírios de um doente. Dirigia-se a mim e olhava para ele, à espera de que me desmentisse.
 
 "Leia a outra", disse Alden.
 

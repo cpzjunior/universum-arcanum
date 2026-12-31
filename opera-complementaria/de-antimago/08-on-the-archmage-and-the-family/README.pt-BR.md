@@ -70,6 +70,8 @@ Não foi preciso. A cidade esperou o comunicado, viu que não vinha e compreende
 
 Sustentou-se que o autor era outro. Não o creio, e já então não o cria. Lembrei-me do que Emeric dissera sobre a assinatura, e reconheci-a. Estavam ali a porta fechada por dentro, o corpo sem ferimento, a mesa arrumada e a cadeira posta no lugar. Faltava somente aquilo que ia em cima da mesa. Era o que eu temia havia anos, sem o dizer a ninguém. Quem escolhe os seus mortos por uma razão pode um dia ficar sem ela e conservar o hábito.
 
+Fiz então a conta que devia ter feito dois anos antes. Dos três nomes de que Emeric se rira comigo, um estava morto, e do segundo eu podia responder. Fi-la várias vezes, como quem confere uma soma por não gostar do resultado. Contra um arquimago nenhuma acusação se ouve sem prova, e o único indício que eu tinha, a falta do caderno, eu próprio o deixara fora dos autos. Pensei em pedir ajuda. Passei em revista os meus investigadores, um por um, à procura daquele a quem pudesse dizer o nome em voz alta. Metade aprendera o ofício com Alden, e a outra metade teria ido avisá-lo, por amizade. Aquele em quem eu mais confiava fora retirado do canal. Trabalhei sozinho. Reabri à noite os autos de todas aquelas mortes, depois que saía o último escrivão, e deixei de fazer sempre o mesmo caminho para casa.
+
 Anotei ainda um pormenor. Pellian tinha um cão velho, que ladrava a quem quer que entrasse, e os vizinhos juraram que naquela noite não ladrara. Emeric teria parado nesse ponto. Eu passei ao seguinte.
 
 ## 8.8. De Adelia Brantia
@@ -80,7 +82,7 @@ Alden não sabia por que a matara. Sabia que havia um motivo, claríssimo, que n
 
 Procurou então, no caderno, a data. A anotação estava na coluna da esquerda.
 
-O conselho atribuiu as duas mortes à cidade de Reth, que tinha tropas perto da fronteira e a quem elas aproveitavam. A dedução era boa. Perguntara-se, como mandam os manuais, quem ganhava com aquilo, e parara-se na primeira resposta satisfatória.
+O conselho atribuiu as duas mortes à cidade de Reth, que tinha tropas perto da fronteira e a quem elas aproveitavam. A dedução era boa. Perguntara-se, como mandam os manuais, quem ganhava com aquilo, e parara-se na primeira resposta satisfatória. Não os contradisse, por não ter o que lhes dar em troca. Na manhã em que me vieram falar das barreiras, eu ia no quinto processo. Trabalhara depressa, para um homem só.
 
 ## 8.9. Da mesa
 
