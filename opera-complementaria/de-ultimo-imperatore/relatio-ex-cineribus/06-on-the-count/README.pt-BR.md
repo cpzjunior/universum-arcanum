@@ -1,6 +1,6 @@
 # 6. Do Conde
 
-A guerra de Drosgard começou no décimo segundo ano do baronato e durou catorze Mensis. Ocupa, nas folhas que correm pelas estalagens, mais espaço do que os onze anos anteriores, e é natural que assim seja, porque uma batalha se conta em duas frases e um porto limpo não se conta de maneira nenhuma. Tratarei dela com a brevidade que as suas perguntas permitem, e deter-me-ei no que veio depois, que é o que interessa.
+A guerra de Drosgard começou no sétimo ano do baronato e durou catorze Mensis. Ocupa, nas folhas que correm pelas estalagens, mais espaço do que os sete anos anteriores, e é natural que assim seja, porque uma batalha se conta em duas frases e um porto limpo não se conta de maneira nenhuma. Tratarei dela com a brevidade que as suas perguntas permitem, e deter-me-ei no que veio depois, que é o que interessa.
 
 ## 6.1. Do cerco de Eldemar
 
@@ -40,7 +40,7 @@ Deixo isto assente, porque me parece de justiça e porque a senhora me paga para
 
 ## 6.4. Da concessão e do que ela custou
 
-O duque Lothar concedeu o condado de Fernoval a Eldrin no segundo Mensis de Autumnis daquele ano, preterindo os herdeiros colaterais de Orsane, que eram dois sobrinhos, dos quais um servia na própria corte ducal. A carta de concessão invoca, por esta ordem, a defesa de Eldemar, a libertação de Fernoval e a boa administração do domínio de Eldemar durante onze anos. A terceira razão é a que os nobres leram em voz alta com mais indignação, e é a única das três que diz respeito a mérito que se possa medir.
+O duque Lothar concedeu o condado de Fernoval a Eldrin no segundo Mensis de Autumnis daquele ano, preterindo os herdeiros colaterais de Orsane, que eram dois sobrinhos, dos quais um servia na própria corte ducal. A carta de concessão invoca, por esta ordem, a defesa de Eldemar, a libertação de Fernoval e a boa administração do domínio de Eldemar durante sete anos. A terceira razão é a que os nobres leram em voz alta com mais indignação, e é a única das três que diz respeito a mérito que se possa medir.
 
 Do que a nobreza de Althenor pensou disso há abundante registro, porque a nobreza, quando se ofende, escreve. Os cadernos do conselho das casas guardam onze protestos formais em quatro Mensis. Nenhum deles discute a defesa nem a batalha. Todos discutem a linhagem, e três chegam a propor, com toda a seriedade, que se concedesse ao barão uma recompensa em dinheiro e se desse o condado ao sobrinho, argumento que tem a vantagem de dizer com clareza o que os outros oito disfarçam, que é que havia ali um serviço a pagar e que se preferia pagá-lo com moeda a pagá-lo com lugar.
 
