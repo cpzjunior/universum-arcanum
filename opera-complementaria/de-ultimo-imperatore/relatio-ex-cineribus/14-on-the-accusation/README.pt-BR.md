@@ -22,7 +22,7 @@ A peça inteira foi montada sobre o que o tornara forte, e foi montada com intel
 
 O Imperador mandou prendê-lo. Foi levado às masmorras de Morneth, aguardou ali o julgamento e, lavrada a sentença, a execução.
 
-Procurei a ata da defesa e não há ata da defesa. Há a denúncia, há o despacho, há a ordem de prisão, há a sentença. Entre a denúncia e a sentença correram vinte e seis dias. Consigno o número porque é o único argumento de que preciso. Não se examinam nove cartas, quatro testemunhas e duas confirmações em vinte e seis dias, nem se examina coisa nenhuma e ainda se ouve o acusado. E as três falhas que acabo de apontar saltam aos olhos de quem ponha lado a lado duas folhas da mesma mão. Eu pus, e levei nisso uma tarde. Em vinte e seis dias, ninguém pôs.
+Procurei a ata da defesa e não há ata da defesa. Há a denúncia, há o despacho, há a ordem de prisão, há a sentença. Entre a denúncia e a sentença correram vinte e seis dias. Consigno o número porque é o único argumento de que preciso. Não se examinam nove cartas, quatro testemunhas e duas confirmações em vinte e seis dias, e muito menos se as examina e ainda se ouve o acusado. E as três falhas que acabo de apontar saltam aos olhos de quem ponha lado a lado duas folhas da mesma mão. Eu pus, e levei nisso uma tarde. Em vinte e seis dias, ninguém pôs.
 
 Há nos autos daqueles dias uma folha que me deteve mais do que todo o resto. É um pedido de audiência em favor do acusado, apresentado dois dias antes da sentença, e quem o apresentou foi a filha do Imperador. O assento registra o pedido, a hora e o deferimento, e não registra uma palavra do que ali se disse, como não registra em nenhuma audiência.
 
