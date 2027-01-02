@@ -49,17 +49,6 @@ Conceived and written by Archmage Asterion Valerius over the course of more than
 
 - [IV. De Societate Arcana (On Arcane Society)](./opera-canonica/codex-existentiae/04-de-societate-arcana/README.md): archmages and their offices (Guardianship, Magisterium, and Pontificate); traditions, schools, ranks, and training; Arcane Houses, fortresses, and familiars; arcane cities, diplomacy, the Arcane Balance, and relations with dwarves, elves, orcs, and Blood Houses; contracts, oaths, contracts with the Dominium, justice, and penalties; arcane societies, arcane virtues, and forbidden societies; duties, protections, customs, and the public memory of the arcane community.
 
-#### PDF and EPUB Editions
-
-The four books are available in English for download:
-
-| Book | PDF | EPUB |
-|---|---|---|
-| I. De Natura Existentiae | [PDF](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-en.epub) |
-| II. De Origine Creationis | [PDF](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-en.epub) |
-| III. Ars Magica | [PDF](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-en.epub) |
-| IV. De Societate Arcana | [PDF](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-en.epub) |
-
 ## Opera Complementaria (Complementary Works)
 
 These bring together documents that explore specific aspects of the universe in greater depth, expand its context, and present particular perspectives. They include legends, chronicles, travel accounts, correspondence, studies, and other records that enrich the collection, without necessarily representing established or consensual knowledge. Unlike the canonical works, they do not follow a predetermined plan of titles: the collection grows as texts are written, and each is presented as the work of its own author, with a voice, interests, and limitations of its own.
@@ -70,19 +59,24 @@ Written in 1433 of the Fourth Age by Marcian Corvinus, archmage and chief invest
 
 - [Commentarii Inquisitoris (Notes of the Investigator)](./opera-complementaria/de-antimago/commentarii-inquisitoris/README.md): childhood in Orvel and the Academy; the pact in the Hypogeum; the craft of the investigator; the fires, the deaths, and the inquiry conducted by the culprit; the dignity of archmage; the surrender, the prison, and the sealed door.
 
-#### PDF and EPUB Editions
-
-The book is available in English for download:
-
-| Book | PDF | EPUB |
-|---|---|---|
-| Commentarii Inquisitoris | [PDF](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-en.pdf) | [EPUB](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-en.epub) |
-
 ### De Ultimo Imperatore (On the Last Emperor)
 
 Written in the first years of the Fourth Age by Severin Verrow, archmage and Master of Reading at the School of Fernoval, commissioned by a lady who chose not to give her name. Engaged to establish who had killed the last emperor of Aurelion, Verrow proved in a single afternoon that no one had, and spent the following six years establishing how that man had lived. The report follows the foundling of Ravenor from the boatmen's house to the Solar Throne, and shows, alongside the rise, the political order that made it possible and that he came to dissolve.
 
 - [Relatio ex Cineribus (An Account from the Ashes)](./opera-complementaria/de-ultimo-imperatore/relatio-ex-cineribus/README.md): the hall, the cup and the door book; the orphanage of Ravenor and Garrec Tholl's workshop; the rescue and the barony of Eldemar; the siege, Fernoval and the county; the imperial crown and the two courts; the false accusation, Morneth and exile; the return, the blood and the crown; the glory, the ashes and the dissolution of the empire.
+
+## PDF and EPUB Editions
+
+The works are available in English for download.
+
+| Work | Book | PDF | EPUB |
+|---|---|---|---|
+| Codex Existentiae | I. De Natura Existentiae | [PDF](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/01-de-natura-existentiae/output/codex-existentiae-01-de-natura-existentiae-en.epub) |
+| | II. De Origine Creationis | [PDF](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/02-de-origine-creationis/output/codex-existentiae-02-de-origine-creationis-en.epub) |
+| | III. Ars Magica | [PDF](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/03-ars-magica/output/codex-existentiae-03-ars-magica-en.epub) |
+| | IV. De Societate Arcana | [PDF](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-en.pdf) | [EPUB](./opera-canonica/codex-existentiae/04-de-societate-arcana/output/codex-existentiae-04-de-societate-arcana-en.epub) |
+| De Antimago | Commentarii Inquisitoris | [PDF](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-en.pdf) | [EPUB](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-en.epub) |
+| De Ultimo Imperatore | Relatio ex Cineribus | [PDF](./opera-complementaria/de-ultimo-imperatore/relatio-ex-cineribus/output/de-ultimo-imperatore-relatio-ex-cineribus-en.pdf) | [EPUB](./opera-complementaria/de-ultimo-imperatore/relatio-ex-cineribus/output/de-ultimo-imperatore-relatio-ex-cineribus-en.epub) |
 
 ## Languages
 

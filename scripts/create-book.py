@@ -19,6 +19,7 @@ LANGUAGES = ["pt-BR", "es", "en", "it"]
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 CODEX_DIR = PROJECT_DIR / "opera-canonica" / "codex-existentiae"
 ANTIMAGO_DIR = PROJECT_DIR / "opera-complementaria" / "de-antimago"
+IMPERATORE_DIR = PROJECT_DIR / "opera-complementaria" / "de-ultimo-imperatore"
 
 # Page about the project, placed before the introduction of every book.
 ABOUT_DIR = PROJECT_DIR / "about"
@@ -90,11 +91,35 @@ BOOKS = {
         "11-on-the-sealed-door",
         "conclusion",
     ],
+    "relatio-ex-cineribus": [
+        "introduction",
+        "01-on-the-hall",
+        "02-on-the-orphan",
+        "03-on-the-merchant",
+        "04-on-the-rescue",
+        "05-on-the-baron",
+        "06-on-the-port",
+        "07-on-the-rumours",
+        "08-on-the-siege",
+        "09-on-the-count",
+        "10-on-the-imperial-crown",
+        "11-on-the-right-hand",
+        "12-on-the-old-capital",
+        "13-on-the-shadow",
+        "14-on-the-accusation",
+        "15-on-the-exile",
+        "16-on-the-return",
+        "17-on-the-blood",
+        "18-on-the-crown-of-blood",
+        "19-on-the-ashes",
+        "conclusion",
+    ],
 }
 
 # Directory of the work each book belongs to. The default is the Codex.
 WORK_DIRS = {
     "commentarii-inquisitoris": ANTIMAGO_DIR,
+    "relatio-ex-cineribus": IMPERATORE_DIR,
 }
 
 
