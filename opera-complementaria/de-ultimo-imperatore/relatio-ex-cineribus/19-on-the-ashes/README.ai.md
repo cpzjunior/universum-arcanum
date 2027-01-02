@@ -1,0 +1,15 @@
+The chapter establishes that Eldrin governed 20 years, lost those around him, purged, and dissolved the empire after concluding that its disorder lay in the institution, not in the men.
+
+Government: he inherited a territory united by force and split by 3 generations of war. Houses acknowledged him without loyalty; 12 houses weighed every appointment. The court was unstable, the state not: conspirators wanted the machine intact, taxes, roads and pay functioned, no foreign power threatened, and he was the best administrator of his generation. People remembered both fair and moat, and requisition, billeting and dead sons.
+
+Merchants: Vaylen withdrew as risk outgrew profit; minutes take 9 years to record the departure of 14 vessels and much capital without accusing the empire. In his own hand he thanked the republic for 30 years of business, named 4 houses and guaranteed their charters while he commanded anything. He never censured them.
+
+Family: Elyana Merovane having withdrawn, he married by agreement Domitia, daughter of a principal house. Elara was born in year 3 of the reign; for 5 years accounts show a mistress of letters for a 3-year-old, a pony and guards admitted to a garden. Domitia and Elara died in an attempt during a peace ceremony between houses; he arrived late.
+
+Purge: failing to find the culprit, he lowered the standard of proof. Nobles were arrested on suspicion, houses confiscated; 11 cases rest only on a self-interested third party's denunciation. All 81 death sentences have proof that holds; weak cases received prison, confiscation or banishment. No accused was heard, as he had not been in 26 days. More conspiracies and denunciations followed.
+
+Tholl: Garrec Tholl warned that punishment does not stabilize an empire; Eldrin, grieving, did not heed. Tholl was strangled in his palace apartments, guarded by his own household; culprits unknown, and Eldrin did not order it. Eldrin paid from his own purse for carriage to the upper cemetery of Ravenor and a name carved beside son, wife and infant. Twice his letters mention the curse of the Aurelians; Verrow calls it arithmetic of proximity to a disputed crown.
+
+Conclusion: frontiers ordered, armies demobilized, yet vigilance consumed road money and conspiracies continued. An 8-line draft: the crown must keep nobles interested, nobles must dispute proximity to it; one's stability depends on limiting the others; equalizing them means war. It extends the table of equal rights he posted on the Eldemar council door at 28.
+
+Dissolution: he was healthy, had army and treasury, and 3 houses had offered daughters with dowries in the last 2 years. Rulings shortened, audiences halved, no journey outside the capital in the last year. He dissolved the Empire of Aurelion, restored the old kingdoms' independence, ended the crown and denied any descendant or other a right to restore it. The palace was emptied before burning; dynastic archives burned, provincial ones went to city chambers. Neither ashes nor inventory held the ropemaker's knife with remade handle. Verrow spent 6 years on the papers.

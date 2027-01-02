@@ -1,0 +1,13 @@
+Verrow answers the commission: no one ordered Eldrin's death, the accusation was false, no heir is registered, and counselor Aldous Wren's declaration shows that Eldrin died by his own hand with aconite.
+
+Death wish: 6 houses, then 8, then those of the north wanted the same for 20 years without meeting, oath or paper, each letting the others act. The 6 instruments (commissioner of the denunciation, letter writer, payer of the 2 witnesses, consulters of Ravenor archives) were all condemned and executed in the purge for other, proved conspiracies; Eldrin unknowingly sent them to death. Their names are on a sealed paper with proving leaves.
+
+Accusation: false. 3 letters bear a seal not yet existing on their date; none abbreviates numbers as he did in over 4,000 entries or signs as he did; 2 witnesses were paid under a third house's heading on their deposition dates; 26 days to sentence, no defense minute.
+
+Heir: none of Eldrin of Eldemar appears in the imperial registers, as stated in chapter 18.
+
+Wren: the book of the door lacks 1 signature of 304. Wren left at dawn by the garden gate, not on the afternoon of the 20th. Found after 4 years, aged 47, archivist of a provincial city chamber, he signed a declaration. His house was one of 11 punished without examination; his brother died in prison untried. He served Eldrin 3 years unrecognized, meaning to kill him. Foreseeing from the courtyard order and settled accounts what Eldrin would do, he hid in the scribes' wing and ran through the burning palace (fire set in the archive wing) to the hall, finding him seated and dead, cup at hand. He felt no satisfaction, thought of drinking, drank a health to him, set the cup 2 spans from the throne (a guild mason found it 3 days later in ash), closed his eyes and left. He has old burns on both forearms. Eldrin was alone and wished it; Wren had not spoken because no one asked, the 3rd such answer. Proved: closed eyes, aconite, missing signature. In 300 years no one renounced what was owed; Wren renounced a debt the night Eldrin dissolved the empire.
+
+Unknown: who killed Lothar I; who strangled Garrec Tholl; whether the blood papers are true (possibly arranged); whether examining the 7 letters in an afternoon would have changed Eldrin's course.
+
+Your ladyship: at delivery of chapter 18 the house had been given up, no address left. Your ladyship's sole correction was abandoned to left. The 22 volumes (bought from the attorney's heirs), Morneth record copies and sealed names are held under seal at the house of Verrow's order for whoever names the corrected word. Verrow made 3 handwritten copies, deposited in 3 cities; 2 omit the patron's name and the private part. Signed Severin Verrow, archmage, sixth year of the work ended.

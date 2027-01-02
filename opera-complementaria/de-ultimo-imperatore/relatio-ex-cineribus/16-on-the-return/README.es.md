@@ -1,0 +1,43 @@
+# 16. Del Regreso
+
+El regreso no comenzó con un ejército, y es esto lo que los cronistas nunca entendieron, porque escriben como quien cuenta batallas. Comenzó con una lista de nombres, y la lista puede reconstruirse, porque las personas que la componían continuaron escribiendo cartas de negocio.
+
+## 16.1. De lo que no le quitaron
+
+La sentencia le quitó todo lo que se escribe en pergamino y no tocó lo que estaba en uso. Conviene distinguir las dos cosas, porque es la distinción de que depende todo este capítulo.
+
+Perdió los títulos, las rentas, las casas y el nombre. Le quedó, por no ser confiscable, lo siguiente: los negociantes que hacían las rutas del norte y que, con procuradores nombrados en la capital, pasaron a perder cargas y a esperar sentencias de tribunales que no decidían; los oficiales y soldados de las dos ciudades, que habían servido bajo él ocho y nueve años y que en parte se dispersaron y en parte se quedaron en el oficio; y los hombres de las provincias que administraban plazas pequeñas y que, puestos a obedecer a quien nunca había ido allá, comenzaron a hallar que la corona era cosa distante y poco útil.
+
+Hallé esto puesto en números en un lugar inesperado, que son las quejas por carga robada o perdida presentadas en Vaylen en los tres años que siguieron al confisco, que son los únicos que sirven de comparación, por ser aquellos en que las rutas estuvieron enteramente con los procuradores nombrados en la capital y en que él no estaba en parte ninguna. Del cuarto año en adelante volvió a guardar camino, y el número deja de medir la administración y pasa a medir la guerra. Pasaron de tres por año, media del decenio anterior, a once el primer año, veintitrés el segundo y treinta y seis el tercero, que es doce veces lo que era. Treinta y seis cargas perdidas en un año no arruinan una república, y es eso mismo lo que las hace probatorias: es el coste de quien gobierna peor, y no el de quien no gobierna. No es mérito suyo. Es la demostración de que lo que él hacía en las rutas era trabajo, y no fama, y que quien entró en su lugar no lo hizo.
+
+## 16.2. De las primeras plazas
+
+No esperó, y no esperó porque no había por qué esperar. La compañía estaba a la puerta desde la primera noche, pagada por quien la había puesto allí. Dinero tenía él, el que había traído y el que tres años de factor le habían rendido. Y las noticias que necesitaba estaban todas en la correspondencia de las casas de Vaylen, que saben el estado de cada puerto, de cada camino y de cada guarnición porque es de ahí de donde les viene el lucro, y que él leía por oficio hacía tres años. Un hombre en aquella posición que esperase un año más no estaría preparándose. Estaría aplazando. Se puso en camino en el mismo Mensis, y lo que en otro se llamaría preparación se hizo con los pies en el camino.
+
+No fue sobre la capital, y no fue porque sabía contar. Entró por las plazas donde aún tenía nombre y donde la administración imperial ya encontraba resistencia, que no es la misma cosa que simpatía por él: es solamente descontento disponible, y sirve. Las guarniciones locales eran pequeñas, mal pagadas y mandadas por hombres puestos allí por favor. Cayeron deprisa, y en tres de ellas ni siquiera hubo asalto, porque la guarnición negoció salida franca, lo que consta en los términos y fue cumplido.
+
+Registro el cuidado con que escogió las primeras, porque muestra al hombre entero: de las cinco plazas del primer año, cuatro eran puertos o cabezas de camino, y la quinta tenía granero. Tomó lo que alimentaba la campaña siguiente. Un capitán toma lo que le da gloria; un mercader toma lo que le da renta; él tomó lo que le daba las dos, por el orden cierto.
+
+## 16.3. De lo que sus adversarios calcularon mal
+
+La rapidez de aquellas victorias sorprendió a la capital, y las actas del consejo imperial muestran por qué razón, lo que es de las cosas más instructivas que he leído en diez años de oficio.
+
+Contaban con dos cosas. La primera era que el exilio le hubiese acabado la capacidad de movilizar gente, y aquí confundieron posición con reputación: un hombre sin título no manda a nadie, pero un hombre que pagó cierto durante veinte años es buscado por quien quiere ser pagado. La segunda era que los mercenarios, no teniendo causa, abandonarían el servicio a la primera dificultad. Es la creencia del noble sobre el hombre de sueldo, y es falsa por la razón que la vuelve cómica: un soldado de casa sirve por deber y deserta por hambre; un soldado de contrato sirve por contrato y deja de servir cuando el contrato no se cumple. En aquel primer año las hojas de la compañía no registran una sola baja por deserción en setecientos hombres, y no es milagro ninguno. Una compañía vive del nombre, y a una compañía de la que se deserta nadie vuelve a contratar, de suerte que son los propios compañeros los primeros en no consentirlo. Quien deja la hueste de un señor busca otra aldea y se pierde en ella. Quien deja una compañía la perjudica entera, y por eso la compañía lo nombra, y un hombre nombrado pierde el anonimato, que es la mitad del patrimonio de quien vive de sueldo.
+
+Añado la razón de fondo, que es mi conclusión y no la del consejo: él no pagaba solamente. Explicaba. En las instrucciones a los capitanes, que he visto, cada orden trae al lado el motivo de ella, exactamente como los asientos de los veintidós volúmenes traen el motivo al lado del gasto. Un hombre que sabe por qué razón le mandan tomar un granero en vez de una torre sirve mejor, y eso él lo aprendió a escribir a los catorce años, en un taller, y no lo desaprendió nunca.
+
+## 16.4. De lo que las ciudades hicieron con la noticia
+
+La noticia corrió por las plazas que habían conocido su administración, y corrió de manera desigual, y sería deshonesto pintar aquí a un pueblo entero a la espera de su señor.
+
+Donde lo habían tenido, hubo quien lo quisiese de vuelta, y hubo quien temiese sobre todo que la guerra recomenzase, y estos no estaban errados. Donde no lo habían tenido, fue nombre nuevo. Lo que le valió no fue amor y fue comparación, que es cosa más sólida: no necesitaba convencer a nadie de que era señor legítimo, le bastaba con que la gente de cada plaza hallase que con él la feria abría y el tribunal decidía. Eldemar, que no estaba en el camino de aquella primera campaña, hizo el único gesto que podía hacer sin ponerse en riesgo, y lo hizo con un cuidado que me obligó a admirarlo. No escribió cartas, que escribir a un condenado por traición cuesta la cabeza de quien escribe, ni mandó hombres, que no los tenía. Mandó carga. En el segundo Mensis de la campaña entra en la primera de las plazas tomadas un negociante de Eldemar con grano, sal y herraje, todo al precio corriente y todo con guía y recibo.
+
+Repare usted en la construcción, que es de gente habituada a tratar con cancillerías. La carga salió de Eldemar en día anterior a la caída de la plaza, y un carro cargado no anda más deprisa que la noticia de una guarnición que se ha rendido, de suerte que nadie puede argüir que el hombre supiese a quién iba a vender. Llegado, vendió a quien tenía la llave de la ciudad, que es lo que hace quien lleva carga y no la quiere traer de vuelta. Y el precio fue pagado, al contado y por entero, de manera que no quedó parte lesionada; y donde no hay parte lesionada no hay queja que presentar, y sin queja no se abre proceso. Quedó un abastecimiento entero en manos de una compañía recién instalada, llegado antes de que él lo pidiese, y no quedó una línea en que se apoyase una acusación. La ciudad que él había repoblado por contrato le respondió por contrato, que era la lengua que los dos tenían en común.
+
+## 16.5. De lo que la reconquista no resolvía
+
+Tomadas las primeras plazas, y puestas a rendir, llegó al punto en que la fuerza dejó de servirle, y lo percibió él antes que cualquiera de sus capitanes.
+
+Las plazas no estaban en el centro de la cosa. Lo que lo había derribado no estaba en una guarnición sino en un legajo de papeles labrados en la capital, y continuaba gobernando quien los había labrado. Mientras no supiese quién había montado la pieza, y sobre todo por qué razón aquellas casas lo habían querido no disminuido, sino muerto, estaría combatiendo efectos.
+
+Fue por eso, y no por sentimiento, por lo que puso a Fernoval en el camino de la campaña siguiente. Fernoval tenía plaza, tenía puerto y tenía la cosa que él necesitaba más que ambos, a saber, el archivo de la casa condal, los libros de la guilda y las personas que allí habían quedado calladas durante años por miedo a represalia. Fue a buscar documentos. Los halló, y halló, dentro de ellos, cosa que no buscaba y que ocupa el capítulo siguiente.

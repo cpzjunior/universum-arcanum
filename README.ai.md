@@ -53,6 +53,13 @@ topics: anti-mage, Alden, Marcian-Corvinus, Veridion, pact, Hypogeum, investigat
 thesis: an investigator ordered to erase a murderer's name preserves it, because the city shares the guilt and the seal that holds the entity behind the pact rests on that name.
 source: opera-complementaria/de-antimago/commentarii-inquisitoris/README.ai.md
 
+DUI
+slug: de-ultimo-imperatore
+title: De Ultimo Imperatore: Relatio ex Cineribus (On the Last Emperor: An Account from the Ashes)
+topics: last-emperor, Eldrin, Severin-Verrow, Lothar-Merovane, Elyana-Merovane, Garrec-Tholl, Eldemar, Fernoval, Ravenor, Vaylen, Morneth, Aldous-Wren, false-accusation, exile, dissolution-of-the-empire, pre-method-reading
+thesis: an archmage hired to find the last emperor's killer proves in one afternoon that the man killed himself, and spends six years proving that what destroyed him was an order in which every position was held at the will of someone else.
+source: opera-complementaria/de-ultimo-imperatore/relatio-ex-cineribus/README.ai.md
+
 ---
 
 I.0

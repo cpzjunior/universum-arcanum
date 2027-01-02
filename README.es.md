@@ -78,6 +78,12 @@ El libro está disponible para descarga en español:
 |---|---|---|
 | Commentarii Inquisitoris | [PDF](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-es.pdf) | [EPUB](./opera-complementaria/de-antimago/commentarii-inquisitoris/output/de-antimago-commentarii-inquisitoris-es.epub) |
 
+### De Ultimo Imperatore (Del Último Emperador)
+
+Escrito en los primeros años de la Cuarta Era por Severin Verrow, arquimago y Maestro de Lectura en la Escuela de Fernoval, por encargo de una señora que prefirió no dar su nombre. Contratado para averiguar quién había matado al último emperador de Aurelion, Verrow demostró en una sola tarde que nadie lo había matado, y dedicó los seis años siguientes a averiguar cómo había vivido aquel hombre. El informe sigue al expósito de Ravenor desde la casa de los barqueros hasta el Trono Solar, y deja ver, al margen del ascenso, el orden político que lo hizo posible y que él acabó por disolver.
+
+- [Relatio ex Cineribus (Relato de las Cenizas)](./opera-complementaria/de-ultimo-imperatore/relatio-ex-cineribus/README.es.md): el salón, la copa y el libro de la puerta; el orfanato de Ravenor y el taller de Garrec Tholl; el rescate y la baronía de Eldemar; el asedio, Fernoval y el condado; la corona imperial y las dos cortes; la denuncia falsa, Morneth y el exilio; el regreso, la sangre y la corona; la gloria, las cenizas y la disolución del imperio.
+
 ## Idiomas
 
 Los contenidos están escritos originalmente en portugués brasileño.
